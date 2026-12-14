@@ -1,0 +1,66 @@
+KELBROOK GEOTECHNICAL, INC.
+Appendix A — Boring Logs & Groundwater Monitoring
+KGI-2024-0417 — Birchwood Village Package A Prepared by Thomas Kilbray, Geotechnical Field Technician
+Page 2
+1. LOCATION PLAN (Schematic)
+The schematic below shows the plan location of Borings B-01 through B-09 relative to the Package A footprint (Blocks A, B
+and C, the shared podium outline, the basement mat beneath Blocks A and B, and the Block B plant-room excavation
+footprint). North is up. Not to scale.
+                          LARCHWOOD AVENUE (north boundary)
+   IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII
+        +-------------------------+-------------------------+
+        |                         |                         |
+        |        BLOCK A          |        BLOCK C          |
+        |      (El. ~750.0)       |      (El. ~750.0)       |
+        |                         |                         |
+        |   * B-01                |                         |
+        |   (NE corner)           |        * B-09           |
+        |                         |        (center,         |
+        |                         |         Block C)        |
+        |       * B-02            |                         |
+        |       (SW corner)       |                         |
+        |                         |                         |
+        |- - - - - - - - - - - - -|                         |
+        |  Basement mat perimeter |                         |
+        |  (top of mat El. 734.5) |                         |
+        |                         |                         |
+        |       * B-07 (adj. mat) |                         |
+        |                         |                         |
+        +---+---------------------+-------------------------+
+            |
+            |   * B-03 (Block A / Block B transition,
+            |      podium bay 3, El. ~745.4)
+            |
+        +---+-----------------------------------------+
+        |                                             |
+        |              BLOCK B                        |
+        |        (existing El. ~738.0 —               |
+        |        engineered fill to El. 750.0)        |
+        |                                             |
+        |              * B-08 (adj. mat)              |
+        |                                             |
+        |        +------------------------+           |
+        |        |  BLOCK B PLANT-ROOM    |           |
+        |        |  EXCAVATION FOOTPRINT  |           |
+        |        |  (subgrade El. 726.0)  |           |
+        |        |                        |           |
+        |        |   * B-04 (inside)      |           |
+        |        |                        |           |
+        |        |        * B-06 (inside) |           |
+        |        |                        |           |
+        |        +------------------------+           |
+        |                                             |
+        |            * B-05 (west edge)               |
+        |                                             |
+        +---------------------------------------------+
+                      (western property line)
+Legend:
+  •  *   Boring location, ground surface
+  •  - -   Basement mat perimeter (top of mat El. 734.5; underside El. 731.5)
+  •  Solid outer line: Block A / Block B / Block C footprint at podium level
+  •  Inner box within Block B: Plant-room excavation footprint (planned subgrade El. 726.0)
+Location notes (per companion Report, Section 4.1):
+  •  B-04 and B-06 fall INSIDE the Block B plant-room excavation footprint — placed to characterize plant-room
+subgrade conditions and the confined aquifer directly beneath the plant-room.
+  •  B-07 and B-08 are adjacent to the basement mat perimeter — placed to characterize the bearing stratum and the
+exterior mat wall condition.

@@ -1,0 +1,42 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 19
+SECTION 13 — CONSTRUCTION SEQUENCE AND MONITORING
+13.1 Sequence
+1. Site preparation, layout of sheet-pile line, and pre-drilling for tip clearance where required.
+2. Contractor's dewatering system (Submittal 31-DW-A) started and confirmed operating at least 14 days prior to
+excavation, per that submittal's Article 3.3.
+3. Sheet piles driven from working grade El. 750.0 to tip El. 722.0 in continuous perimeter sequence.
+4. Excavate first lift to El. 745.0 (5 ft below working grade); expose tieback horizon at El. 745.5.
+5. Drill, install, grout, and proof-test tieback anchors on a 6-ft-o.c. horizontal pattern. Lock off each anchor at
+75% of design (75 kips per anchor).
+6. Continue excavation in maximum 4-ft vertical lifts to subgrade El. 726.0.
+7. Continuous monitoring of wall deflection (Section 13.2) during excavation.
+8. Construct plant-room mat and walls per structural documents (by others).
+9. Remove tieback anchors and detension per specification prior to backfill; sheet piling to be extracted or cut off
+at the elevation of the completed plant-room slab, per Contractor's option and coordination with the Owner's
+Representative.
+13.2 Monitoring
+During all active excavation and until the plant-room floor and walls are complete:
+Instrument
+Location
+Frequency
+Optical survey targets on wall
+Every 25 ft along wall, at top
+Twice daily
+Inclinometer casings behind wall
+3 locations, extending 10 ft below toe
+Twice weekly
+Piezometers (Contractor's dewatering system)Per Submittal 31-DW-A
+Per that submittal
+Anchor load-cell (proof-test hold anchors)
+4 selected anchors
+Daily
+Visual inspection
+Full wall perimeter
+Continuous during excavation
+Action levels:
+• Wall deflection ≥ 0.75 in at any target → notify Engineer, review
+• Wall deflection ≥ 1.20 in at any target → stop excavation, engineering review
+• Wall deflection ≥ 1.44 in at any target → suspend and mitigate

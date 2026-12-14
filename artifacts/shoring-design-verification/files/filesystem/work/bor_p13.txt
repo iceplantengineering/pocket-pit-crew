@@ -1,0 +1,245 @@
+KELBROOK GEOTECHNICAL, INC.
+Appendix A — Boring Logs & Groundwater Monitoring
+KGI-2024-0417 — Birchwood Village Package A Prepared by Thomas Kilbray, Geotechnical Field Technician
+Page 13
+3. PIEZOMETER COMPLETION SUMMARY
+Piezometer
+Boring
+Type
+Screen Zone
+Screen Interval
+(ft)
+Sand-Pack (ft)
+Bentonite Seal
+(ft)
+Purpose
+P-01 (shallow)
+B-01
+Standpipe
+Upper SP-SM sand
+El. 745 – El. 735
+El. 735 – El. 745
+El. 745 – grade
+Shallow water table, Block A
+P-03 (shallow)
+B-03
+Standpipe
+Upper SP-SM sand
+El. 745 – El. 735
+El. 735 – El. 745
+El. 745 – grade
+Shallow water table, Block A/B
+transition
+P-09 (shallow)
+B-09
+Standpipe
+Upper SP-SM sand
+El. 745 – El. 735
+El. 735 – El. 745
+El. 745 – grade
+Shallow water table, Block C
+P-04 (deep)
+B-04
+Piezometer
+Deep SW-GW aquifer
+below El. 720.0
+El. 715 – El. 705
+El. 705 – El. 716
+El. 716 – El. 736
+Confined piezometric head,
+Block B plant-room area
+P-08 (deep)
+B-08
+Piezometer
+Deep SW-GW aquifer
+below El. 720.0
+El. 715 – El. 705
+El. 705 – El. 716
+El. 716 – El. 736
+Confined piezometric head,
+Block B mat perimeter
+All installations completed 11/22/2024. All monument boxes flush-mounted at grade with lockable steel cover.
+4. GROUNDWATER MONITORING RECORD
+Table 4-1 tabulates the groundwater elevation readings recorded by Kelbrook Geotechnical from installation of the array
+on 11/22/2024 through the most recent reading on 06/28/2026. Nineteen (19) monitoring rounds are reported. All readings
+are given as water-surface elevation (ft) in the site coordinate datum, measured with an electronic water-level meter
+referenced to the monument-box rim elevation surveyed at each piezometer.
+Table 4-1 — Groundwater Elevation Readings, Package A Piezometer Array
+Roun
+d
+Reading Date
+P-01
+(B-01)
+shallow
+P-03
+(B-03)
+shallow
+P-09
+(B-09)
+shallow
+P-04
+(B-04) deep
+P-08
+(B-08) deep
+Field Notes
+1
+11/22/2024
+742.0
+742.0
+742.1
+738.0
+738.0
+Installation-day static readings after 48-hr
+development
+2
+12/20/2024
+741.9
+741.8
+742.0
+737.9
+738.0
+Cold, dry period
+3
+01/17/2025
+741.7
+741.6
+741.8
+737.7
+737.8
+Winter low readings
+4
+02/14/2025
+741.8
+741.8
+741.9
+737.8
+737.9
+Concurrent with Rev.2 report issue
+5
+03/14/2025
+742.0
+742.1
+742.2
+738.0
+738.1
+Spring rise
+6
+04/18/2025
+742.2
+742.3
+742.4
+738.1
+738.2
+Wet spring
+7
+05/16/2025
+742.1
+742.2
+742.3
+738.2
+738.3
+Spring
+8
+06/20/2025
+742.0
+742.1
+742.2
+738.1
+738.2
+Early summer
+9
+07/18/2025
+741.9
+741.9
+742.0
+738.0
+738.1
+Summer
+10
+08/22/2025
+741.8
+741.8
+741.9
+737.9
+738.0
+Summer
+11
+09/19/2025
+741.9
+741.9
+742.0
+738.0
+738.1
+Late summer
+12
+10/17/2025
+742.0
+742.0
+742.1
+738.0
+738.1
+Fill placement in progress at Block B
+(10/06 – 11/02/2025)
+13
+11/21/2025
+742.1
+742.1
+742.2
+738.1
+738.2
+Piles being driven at Block B; concurrent
+14
+12/19/2025
+741.9
+741.9
+742.0
+738.0
+738.1
+Basement excavation for Blocks A/B
+underway
+15
+01/23/2026
+741.9
+741.8
+742.0
+737.9
+738.0
+Block A excavation open; seepage
+observed at excavation face at El. 741.8 to
+El. 742.2
+16
+02/20/2026
+742.0
+742.0
+742.1
+738.0
+738.1
+Basement mat cast 01/12/2026; Block A
+excavation face wet at El. 741.9 to El.
+742.1 during backfill
+17
+03/27/2026
+742.1
+742.1
+742.2
+738.1
+738.2
+Spring; below-grade envelope work in
+progress
+18
+05/01/2026
+742.2
+742.2
+742.3
+738.2
+738.3
+Late spring peak
+19
+06/28/2026
+742.0
+742.1
+742.2
+738.0
+738.1
+Current reading
+Aggregate range across the 19-round record:

@@ -1,0 +1,43 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 7
+hydrostatic head.
+3.  Block B piles — Because of anticipated fill-induced consolidation of the underlying clay and the
+resulting downdrag loads, and because column loads at Block B exceed the safe capacity of shallow
+foundations bearing on the upper sand, closed-end driven pipe piles carried through the upper sand and the
+clay to bearing in the dense sand and gravel aquifer below El. 720.0 are recommended. The pile design
+4.  Block B plant-room excavation — The plant-room subgrade is planned near El. 726.0, i.e., inside the
+clay aquitard, approximately 6 ft above the top of the confined aquifer at El. 720.0. Because the confined
+piezometric head (El. 738.0) is approximately 12 ft above the planned subgrade elevation, this excavation
+will develop a significant uplift pressure on the clay plug from the underlying aquifer. 
+or aquifer-drawdown measures may be required. This condition is called out as the controlling
+constructability issue for the plant-room excavation and must be addressed by the Contractor’s dewatering
+and shoring designs.
+5.  Engineered fill over the clay — The 12 ft of engineered fill required beneath Block B (from El. 738.0
+up to El. 750.0) will constitute a net surcharge on the normally-consolidated compressible clay across the
+Block B footprint. Because σ'p ≈ σ'0, the entire increment is virgin compression under Cc. The Owner is
+advised that consolidation of the underlying clay under this fill surcharge will occur, that the associated
+This Rev.2 supersedes Rev.1 dated 12/12/2024 in its entirety.
+2.  INTRODUCTION AND SCOPE
+2.1  Authorization
+Authorization for the geotechnical investigation was issued by Thornbury State University, Office of Capital
+Programs, under Kelbrook Geotechnical Proposal P-2024-116 dated September 6, 2024, and Notice-to-Proceed
+dated October 1, 2024. Field exploration commenced 10/28/2024 and was completed 11/22/2024. Laboratory
+testing was performed between 11/2024 and 01/2025 by Vantree Materials Testing, LLC (Vantree) under
+separate contract to the Owner. Groundwater monitoring readings taken through 02/03/2025 are incorporated in
+this Rev.2 issue; monitoring is ongoing and will continue during construction.
+2.2  Project Description
+Package A of the Birchwood Village Expansion Program consists of three student-housing blocks:
+•  Block A — six-story residential tower over a shared podium, seated on a basement mat foundation.
+•  Block B — six-story residential tower over a shared podium, seated on the same basement mat
+foundation as Block A, with a separate deep plant-room excavation planned in the southwest quadrant of
+the block footprint (elevator and mechanical/electrical service space, approximately 24 ft below design
+grade).
+•  Block C — six-story residential tower over the shared podium, on spread footings; no basement is
+planned beneath Block C.
+must address soil-pile interaction from clay consolidation, as the engineered fill load induces downdrag on
+piles driven through the consolidating clay (Section 8.3).
+The base-heave stability of the plug must be evaluated by the design team, and pressure-relief
+settlement will affect the behavior of any deep foundations driven from the raised working grade before
+the consolidation is substantially complete, and that these effects must be considered in the pile design.

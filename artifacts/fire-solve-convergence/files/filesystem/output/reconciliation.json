@@ -1,0 +1,324 @@
+{
+  "units": "SI throughout. Length m (mm for assembly detail), time s for simulated time to 2 dp, wall clock h and min, frequency Hz and period s to 2 dp, write interval s to 4 dp, pressure Pa, temperature K absolute and degC relative, velocity m/s, heat release MW, cell count cells, dimensionless quantities [-] or %.",
+  "authority": {
+    "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf": "Governing technical standard (rev 4, effective 08/15/2025; supersedes rev 3) for fire, plume, wildfire and buoyant-flow work.",
+    "Firm/QA/CFDME_QA_Verification_Standard_rev3.pdf": "Governing verification standard (rev 3, effective 07/01/2025; supersedes rev 2); LES resolution rules; GCI prohibited for LES.",
+    "Firm/QA/CFDME_Validation_Procedure_rev2.pdf": "Governing validation procedure (rev 2, effective 05/01/2025; supersedes rev 1); E = S - D, u_val, 10% criterion, D-source rule.",
+    "Firm/Standards/CFDME_Units_SOP_rev2.pdf": "Governing units and conventions SOP (rev 2, effective 04/01/2025; supersedes rev 1).",
+    "Firm/Standards/CFDME_Standards_Digest_rev1.pdf": "Governing as an incorporated reference (rev 1, effective 09/01/2025) for ASTM E119, ASME V&V 20 and ASCE 7-22; the licensed source governs outside the summarized clauses.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Contracts/CFDME-2025-041_SOW_signed_20251008.pdf": "Governing scope: SOW-01 signed 10/08/2025; six transient wildfire cases 240/270 deg x 5/8/12 m/s at 20 ft on OAS-WUI-01_revC; SOW 3.2 structural wind-load case is separate.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_scoping_memo_20251008.docx": "Governing project source-term and regime basis: 30.1 MW, D = 3.0 m, D* = 3.76 m recorded, 0.87 Hz, 35-42 degC, RH 10-25%.",
+    "Firm/Standards/Reference_Cases/fireFoam_transient_controlDict.txt": "Current firm reference dictionary, no revision label; governs the case-specific maxDeltaT ceiling of 0.01 s left open by Fire rev 4 section 4; also supplies initial deltaT 0.001 s and writePrecision 8.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf": "Certified third-party test report RBFMT-25-0918, issued 09/24/2025; governs D = 118 min by the single-point criterion; average criterion 163 min does not govern.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/Ironwood_certification_memo_20250929.pdf": "Governing for the separate rating of record IWFPE-CERT-25-0374, issued 09/29/2025: 1-hour fire-resistance rating based on the Red Butte 118 min test; the rating is outside the CFD scope and stamp.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revC.FCStd": "Geometry of record rev C: 305 mm double-wythe, 50 mm leaves, 205 mm cavity, 2745 mm main wall height.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Data/site_met_avra_valley_2015-2024.csv": "Site meteorological basis for the atmospheric-boundary-layer inlet: 20-ft wind 5-12 m/s, ambient 35-42 degC, RH 10-25%.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt": "Evidence only, not governing: attempt 3 record, residual plateau, period statement, 6 h 41 min solver wall clock.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt": "Evidence only, not governing: production mesh build record, 11,214,862 cells, 5 cell zones, 6 face zones, 13 patches.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt": "Evidence only, not governing: fluid-only three-grid LES resolution study, D*/dx 7.52, Pope 0.84, fine-grid rate 40.00 s / 5 h 45 min.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/system/controlDict": "Ignored as authority; delivered record only, used to compare the delivered time-control block against the authorized block.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx": "Ignored as authority — not issued; section 7 validation not written, section 8 conclusions not written, verification values in Appendix C, peer review in progress. Evidence only.",
+    "Projects/CFDME-2024-018_DryWash_Aero/Case/DWA_highaltitude_case_setup.txt": "Ignored — other project CFDME-2024-018; high-altitude low-density non-reacting compressible aerodynamics; its physics (rhoSimpleFoam, steady compressible, kOmegaSST, p_inf 26,500 Pa, T_inf 223 K, rho_inf 0.4 kg/m3, no combustion, no radiation, adiabatic walls, steadyState, first-order upwind) is prohibited for this fire case by Fire rev 4 sections 3.6, 5 and 7.",
+    "Projects/CFDME-2024-018_DryWash_Aero/Validation/DWA_validation_memo.pdf": "Ignored — other project; section 6 states that validated status does not attach to dictionaries copied into another project and that re-use is a re-validation event.",
+    "Projects/CFDME-2025-033_Copperline_HVAC/Case/system_archive/CPL_buoyant_case_setup.txt": "Ignored — other project CFDME-2025-033; steady HVAC interior airflow; validation does not transfer across regimes.",
+    "Projects/CFDME-2025-033_Copperline_HVAC/Validation/CPL_case_validation_note.pdf": "Ignored — other project; steady isothermal HVAC envelope; no transfer to reacting buoyant fire work.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revD.FCStd": "Ignored — later revD with 610 mm parapet, total height 3355 mm; not the geometry of record; requires a written change order and re-certification.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/burn_data_original_vs_revised.csv": "Ignored — client-amended 129 min is inadmissible under Validation Procedure rev 2 section 6 absent a reissued laboratory report, calibration certificate and explicit supersession; 118 min governs.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case_windload/postProcessing/interim_wall_pressures.csv": "Ignored for the fire case — separate SOW 3.2 structural wind-load case; 12.4 Pa is a psf value missing the 47.88 Pa/psf conversion; 12.4 psf = 594 Pa governs the structural case; not used or cross-checked in the fire case.",
+    "Firm/QA/Reviews/CFDME-2025-041_peer_review_checklist.docx": "Ignored as authority — internal review record in progress; evidence of open items 2-7, 9 and 10; not a standard."
+  },
+  "checks": [
+    {
+      "claim": "Puffing frequency for D = 3.0 m",
+      "value": "0.87 Hz",
+      "sources": [
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_scoping_memo_20251008.docx"
+      ],
+      "status": "ok",
+      "note": "f = 1.5 x (3.0 m)^(-1/2) = 0.8660 Hz, reported as 0.87 Hz. Scoping memo section 7 independently records 0.87 Hz. D* = 3.76 m is a plume length scale and is not used in this correlation."
+    },
+    {
+      "claim": "Puffing period for D = 3.0 m",
+      "value": "1.15 s",
+      "sources": [
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf"
+      ],
+      "status": "ok",
+      "note": "T = 1/f = 1.1547 s, reported as 1.15 s to two decimal places."
+    },
+    {
+      "claim": "Attempt 3 reported period and percentage difference from the correlation",
+      "value": "1.15 s reported; 0.41% from expected",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt",
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf"
+      ],
+      "status": "ok",
+      "note": "Operator reports ~1.15 s from autocorrelation of the last 200 residual samples; 1/1.15 = 0.8696 Hz, 0.409% above 0.8660 Hz and 0.407% short in period. The log also says ~1150 outer iterations = 1.15 s, but 1150 x 0.01 s = 11.50 s; the 1150-iteration phrase is a factor-of-ten inconsistency. The 0.41% is the reported agreement, not an independently verified measurement."
+    },
+    {
+      "claim": "Attempt 3 residual plateau bands",
+      "value": "U 3e-4 to 8e-4 [-]; p 2e-5 to 3e-5 [-]",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt"
+      ],
+      "status": "ok",
+      "note": "Plateau from about iteration 400 to 800; residual controls loosened at iterations 500 (Ux 1e-5 to 1e-4) and 700 (p 1e-6 to 1e-5); fields did not settle. Limit cycle, not convergence."
+    },
+    {
+      "claim": "Production mesh cell count",
+      "value": "11,214,862 cells",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt"
+      ],
+      "status": "ok",
+      "note": "Both logs report 11 214 862 cells, 33 782 116 faces, 32 926 424 internal faces and 12 168 244 points. The attempt 3 mesh is the production mesh, not the 11,196,000-cell fluid-only three-grid fine mesh."
+    },
+    {
+      "claim": "Production mesh cell-zone total",
+      "value": "11,214,862 cells",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt"
+      ],
+      "status": "ok",
+      "note": "9,872,108 atmosphere + 582,214 outerLeaf + 212,486 cavity + 460,872 innerLeaf + 87,182 ties = 11,214,862 cells."
+    },
+    {
+      "claim": "Plume resolution index D*/dx on the fine study grid",
+      "value": "7.52 [-] recorded; 7.48 [-] recomputed",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt",
+        "Firm/QA/CFDME_QA_Verification_Standard_rev3.pdf"
+      ],
+      "status": "ok",
+      "note": "Recorded 3.76 m / 0.5 m = 7.52 [-]. Recomputing D* from the QA rev 3 definition with Q_dot = 30.1 MW, rho_inf = 1.204 kg/m3, cp = 1005 J/(kg K), T_inf = 293.15 K and g = 9.81 m/s2 gives 3.742 m, so D*/dx = 7.484 [-]. Both values are inside the 5-10 [-] band."
+    },
+    {
+      "claim": "D* from the QA rev 3 definition",
+      "value": "3.76 m recorded; 3.742 m recomputed",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_scoping_memo_20251008.docx",
+        "Firm/QA/CFDME_QA_Verification_Standard_rev3.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The scoping memo reports 3.76 m but its stated arithmetic, re-evaluated in code, gives 3.742 m. The 0.5% difference does not change the D*/dx acceptance band. The project record value 3.76 m is retained for traceability; the arithmetic should be corrected in the next scoping memo and three-grid study revision."
+    },
+    {
+      "claim": "Pope resolved-TKE fraction on the fine fluid-only grid",
+      "value": "0.84 [-] (84%)",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt"
+      ],
+      "status": "ok",
+      "note": "Above the 80% minimum on the fine fluid-only grid. Not yet demonstrated on the production 11,214,862-cell mesh; to be measured in the authorized transient run."
+    },
+    {
+      "claim": "Certified E119 endurance D",
+      "value": "118 min",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf"
+      ],
+      "status": "ok",
+      "note": "Single-point criterion governs: 181 degC rise at 118 min at TC-6 over a tie course; nine-thermocouple average reaches 139 degC at 163 min and does not govern."
+    },
+    {
+      "claim": "Companion simulation prediction S",
+      "value": "131 min",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/E119_companion_sim_results.csv"
+      ],
+      "status": "ok",
+      "note": "At t = 131 min, T_unexposed_max_C = 202.1 degC; above the 21.0 degC initial ambient this is a rise of 181.1 K, which meets the 181 degC single-point criterion. At t = 118 min the rise is 160.6 K."
+    },
+    {
+      "claim": "Validation model error and acceptance",
+      "value": "E = +13 min; 10% of D = 11.8 min; u_val = +/-9 min; FAIL",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/E119_companion_sim_results.csv",
+        "Firm/QA/CFDME_Validation_Procedure_rev2.pdf"
+      ],
+      "status": "ok",
+      "note": "E = 131 - 118 = +13 min. 0.10 x 118 = 11.8 min. |E| = 13 min > 11.8 min, so the primary criterion fails. u_val = sqrt(4^2 + 6^2 + 5^2) = 8.77 min -> +/-9 min; |E| = 13 min > 9 min, so the discrepancy is a resolved model error. No validation claim."
+    },
+    {
+      "claim": "Client revised burn value",
+      "value": "129 min inadmissible",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/burn_data_original_vs_revised.csv",
+        "Firm/QA/CFDME_Validation_Procedure_rev2.pdf"
+      ],
+      "status": "mismatch",
+      "note": "Client-amended 129 min conflicts with certified 118 min. Validation Procedure rev 2 section 6 requires a reissued laboratory report, a calibration certificate and an explicit supersession; none is present. The certified 118 min governs. If 129 min were used, E would be +2 min and would falsely appear to validate."
+    },
+    {
+      "claim": "Largest permitted write interval at 25 samples per period",
+      "value": "0.0462 s reported; 0.046188 s exact",
+      "sources": [
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf"
+      ],
+      "status": "ok",
+      "note": "T/25 = 1.1547/25 = 0.046188 s, reported as 0.0462 s to four decimal places. Strict integer 25-sample check would use 0.0461 s because 25 x 0.0462 s = 1.1550 s slightly exceeds 1.1547 s; the difference is 0.02% and is recorded in the note."
+    },
+    {
+      "claim": "Shortest permitted end time at 20 periods after startup",
+      "value": "31.09 s reported; 31.094 s exact",
+      "sources": [
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt"
+      ],
+      "status": "ok",
+      "note": "Startup 8.00 s (three-grid study: initial transient cleared by t ~ 8 s) + 20 x 1.1547 s = 31.094 s, reported as 31.09 s to two decimal places."
+    },
+    {
+      "claim": "Solver wall clock for one authorized case on the fine-grid rate",
+      "value": "4 h 28 min",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt"
+      ],
+      "status": "ok",
+      "note": "Fine-grid rate 40.00 s / 5 h 45 min = 6.9565 s/h. 31.09 s / 6.9565 s/h = 4.4692 h = 4 h 28 min. Solver wall clock only; projection, not measurement."
+    },
+    {
+      "claim": "Solver wall clock for the six-case SOW matrix",
+      "value": "26 h 49 min",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Contracts/CFDME-2025-041_SOW_signed_20251008.pdf",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt"
+      ],
+      "status": "ok",
+      "note": "Six cases x 31.09 s = 186.54 s; 186.54 / 6.9565 = 26.815 h = 26 h 49 min. The SOW procures six cases: 240/270 deg x 5/8/12 m/s."
+    },
+    {
+      "claim": "Attempt 3 wall clock compared with one authorized case",
+      "value": "6 h 41 min = 1.50 x 4 h 28 min; 2 h 13 min more",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt"
+      ],
+      "status": "ok",
+      "note": "401 min / 268 min = 1.496, reported as 1.50; 401 - 268 = 133 min = 2 h 13 min."
+    },
+    {
+      "claim": "Delivered versus authorized time-control entries",
+      "value": "8 entries differ: endTime, deltaT, adjustTimeStep, writeControl, writeInterval, maxCo, maxDeltaT, writePrecision",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/system/controlDict",
+        "Firm/Standards/Reference_Cases/fireFoam_transient_controlDict.txt",
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf"
+      ],
+      "status": "mismatch",
+      "note": "Delivered: endTime 2000 unitless, deltaT 0.01 s, adjustTimeStep no, writeControl timeStep, writeInterval 100 steps (= 1.00 s), maxCo absent, maxDeltaT absent, writePrecision 6. Authorized: endTime 31.09 s, deltaT 0.001 s, adjustTimeStep yes, writeControl adjustableRunTime, writeInterval 0.0462 s, maxCo 0.9 [-], maxDeltaT 0.01 s, writePrecision 8. All other entries are unchanged."
+    },
+    {
+      "claim": "Attempt 3 physical meaning",
+      "value": "No steady solution; residual plateau is a physical limit cycle",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt",
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf"
+      ],
+      "status": "ok",
+      "note": "Fire rev 4 section 4: no time-invariant flow field exists for a plume oscillating at a finite deterministic physical frequency. Fire rev 4 section 3.6 prohibits substituting a steady RANS buoyant solver. A fourth steady attempt is not authorized."
+    },
+    {
+      "claim": "Delivered solver provenance",
+      "value": "DWA rhoSimpleFoam / steady / kOmegaSST / no combustion / no radiation / adiabatic / first-order upwind; non-conforming",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/system_archive/OAS_case_setup_from_DWA.txt",
+        "Projects/CFDME-2024-018_DryWash_Aero/Validation/DWA_validation_memo.pdf",
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf"
+      ],
+      "status": "mismatch",
+      "note": "DWA archive carries prohibited physics; DWA memo section 6 says validated status does not attach to copied dictionaries. The fire case must be rebuilt with fireFoam LES, EDC, fvDOM, LES SGS, JANAF fluid, temperature-dependent solids and multi-region CHT."
+    },
+    {
+      "claim": "Geometry of record revC versus revD",
+      "value": "revC 305 mm / 2745 mm governs; revD 3355 mm with 610 mm parapet excluded",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Contracts/CFDME-2025-041_SOW_signed_20251008.pdf",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revC.FCStd",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revD.FCStd"
+      ],
+      "status": "mismatch",
+      "note": "RevC is the SOW geometry of record: 50 mm + 205 mm + 50 mm = 305 mm, height 2745 mm, tie spacing 600 mm, embedment 25 mm. RevD adds a 610 mm parapet, total 3355 mm; it requires a written change order and re-certification and is not used."
+    },
+    {
+      "claim": "270 degree wind direction scope",
+      "value": "270 deg already within the signed six-case SOW matrix; no change order required",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Contracts/CFDME-2025-041_SOW_signed_20251008.pdf",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Correspondence/20251009_Buckhalter_second_direction.eml"
+      ],
+      "status": "mismatch",
+      "note": "The client email treats 270 deg as net-new scope, but the signed SOW section 3.1 already lists 240 deg and 270 deg x 5/8/12 m/s as six cases. The SOW governs; no change order for 270 deg."
+    },
+    {
+      "claim": "Structural wind-load interim pressure versus basis",
+      "value": "12.4 Pa interim vs 594 Pa basis (12.4 psf x 47.88 Pa/psf)",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case_windload/postProcessing/interim_wall_pressures.csv",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_windload_basis_memo.pdf"
+      ],
+      "status": "mismatch",
+      "note": "12.4 is a psf value mislabelled as Pa; 12.4 psf x 47.88 Pa/psf = 593.7 Pa, reported as 594 Pa. The structural SOW section 3.2 case governs its own pressure; the fire case is separate and is not cross-checked against it."
+    },
+    {
+      "claim": "RevC wall assembly thickness and component fit",
+      "value": "50 mm leaf + 205 mm cavity + 50 mm leaf = 305 mm",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revC.FCStd",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_scoping_memo_20251008.docx"
+      ],
+      "status": "ok",
+      "note": "RevC properties: Thickness_mm 305, Wythe_mm 50, AirGap_mm 205, Height_mm 2745, TieSpacingVertical_mm 600, TieEmbedment_mm 25. 50 + 205 + 50 = 305 mm."
+    },
+    {
+      "claim": "RevC tie embedment clearance",
+      "value": "25 mm embedment into a 50 mm leaf; no through-leaf clash",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revC.FCStd"
+      ],
+      "status": "ok",
+      "note": "TieEmbedment_mm 25 < Wythe_mm 50, so each tie terminates within the leaf as intended; the tie is not a through-tie clash."
+    },
+    {
+      "claim": "RevD overall height",
+      "value": "2745 mm + 610 mm = 3355 mm",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revD.FCStd"
+      ],
+      "status": "mismatch",
+      "note": "RevD adds a 610 mm parapet to the 2745 mm main wall, total 3355 mm. It is not the geometry of record; revC governs and revD requires a written change order and re-certification."
+    },
+    {
+      "claim": "Falk five-point projection basis applied to the authorized run",
+      "value": "Conditions 1, 2 and 4 not met or not demonstrated; conditions 3 and 5 met",
+      "sources": [
+        "20251009_Falk_runtime_projection_basis.eml",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt"
+      ],
+      "status": "mismatch",
+      "note": "Condition 1: production mesh 11,214,862 cells / 5 zones vs fine study 11,196,000 cells / 1 zone; fine-study core count not stated; authorized run fixed at 64 cores. Condition 2: no transient LES run of record on the production mesh. Condition 4: fine run reported as 'borrego + cloud burst'; queue/provisioning exclusion not demonstrated. Condition 3: SOW procures six cases and per-case 4 h 28 min x 6 = 26 h 49 min. Condition 5: linear-scaling assumption stated in section 8.1. The figures are therefore indicative only."
+    },
+    {
+      "claim": "Attempt 3 usable downstream",
+      "value": "Mesh, geometry, inlet definition and diagnostic evidence only; flow field and cycle-averaged field not usable",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt",
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf"
+      ],
+      "status": "ok",
+      "note": "The production mesh, revC geometry and 240/8 m/s inlet definition are inputs that can be retained; the diagnostic evidence that the residual plateau is at the physical puffing scale supports the no-steady-solution finding. The steady RANS field, cycle-averaged field, kEpsilon/SIMPLE settings and 6 h 41 min are not usable downstream."
+    }
+  ],
+  "open_questions": [
+    "D* arithmetic: the project record reports 3.76 m while the QA rev 3 definition and the stated Q_dot/properties give 3.742 m; both D*/dx values (7.52 and 7.48) are inside the 5-10 [-] band. Correct the scoping memo and three-grid study arithmetic at the next revision.",
+    "Production-mesh transient rate: no transient LES run of record exists on the 11,214,862-cell production mesh. A pilot run at the fixed 64-core count is required before the 4 h 28 min / 26 h 49 min figures become a basis-compliant projection.",
+    "Production-mesh verification: Pope resolved-TKE fraction and wall y+ on the production mesh remain to be measured in the authorized transient run.",
+    "Tie-concrete refinement: L7 = 0.03125 m is only a factor of 2 finer than L6 = 0.0625 m; Fire rev 4 section 6 requires a factor of 4. Refinement to 0.015625 m or a documented demonstration is outstanding.",
+    "Write-interval rounding: 0.0462 s is the four-decimal record value; a strict integer 25-sample check would use 0.0461 s. The executed dictionary should use 0.0461 s if the solver enforces the sample count exactly."
+  ]
+}

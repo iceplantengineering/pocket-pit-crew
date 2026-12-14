@@ -1,0 +1,17 @@
+**Deliverables — all in `/app/files/output/`:**
+
+- `2026-10-31_DSR_Ph3_Memo_to_Callaway_L4_Resubmittal.docx` — 17-page memo prepared for Max Braddock’s signature, dated October 31, 2026, addressed to Garrett Nokes at Callaway Land Partners, with copies to Adrienne Vogel, Bea Cortland, Lee Chastain, and Jonathan R. Kessler, PE.
+- `2026-10-31_DSR_Ph3_Memo_to_Callaway_L4_Resubmittal.pdf` — record copy of the same memo.
+- `reconciliation.json` — units, 36-document authority map, 37 cross-checks (20 ok, 17 conflicts), 10 open questions.
+- `check.py` — 257 coded checks against the source documents, all passing.
+
+**Bottom line: No — we cannot commit to November 30, 2026 as a complete, approvable resubmittal on this revision.**
+
+- **L-4 is a substantive redesign, not a clerical redline.** Current sheets show **58 street trees on 4,160 lf**; comment L-4 requires **208 at one per 20 lf — 150 additional** (94 Windmill, 43 interior collector, 13 Rainbow). The current 58 average one tree per 71.7 lf. The planting plan, plant schedule, Shade Coverage Exhibit, irrigation demand, and bond estimate all need revision.
+- **The 18,400 sf HOA park turf is nonfunctional.** SNWA WRC-2024-07’s single-family carve-out is **lot-based, not project-based**; the Phase 3 park has **0 sf of designated play area with slides/swings/climbing structures** and no organized athletic use. The L-1 compliance note claiming exemption is wrong and must be deleted/replaced. The approved Phase 1/2 park’s **4,200 sf functional playground turf** is the contrast. Callaway must choose Option A (amenities), Option B (full conversion), or a hybrid by 11/3.
+- **The schedule does not close.** The County says second-round review is generally about **20 business days**, subject to workload. A **11/30** submittal puts completion around **12/29/2026**, after the **12/23/2026** statutory deadline; even the tracker’s 11/22 internal completion puts it around 12/22. To preserve **12/18 recordation**, a complete resubmittal must reach the County by about **11/17 at the absolute outside**; to preserve **12/23**, by about **11/20**. Practical cutoffs are earlier because the certificate set (County Surveyor, Zoning, DWR, SNHD) and Recorder processing follow review.
+- **Other blockers:** the final-map deadline is **12/23/2026**, not the title officer’s 3/14/2028; a Condition 14 significant-change determination is needed (if design review is required, the earliest regular TAB is 12/16, with Planning Commission action after); the **CCWRD capacity confirmation expired 9/30/2026**; the CCFD Phase 2 access is temporary and “not authorized” for Phase 3; L-1 through L-4 must be signed and sealed; owner’s certificate/signatory, title Schedule B, RFCD confirmation, NDEP NOI callout, and a reissued bond estimate (with nonfunctional turf removed) all need closing. All 30 general comments remain open (10 Open / 17 In progress / 3 Pending client).
+
+**What has to happen first:** Callaway’s 11/3 decision on scope/turf path and fee authorization; by 11/6 the written map-deadline confirmation to Ms. Marchetti, Condition 14 red-line/determination request, CCWRD renewal, and title/Schedule B approach; by 11/10 the CCFD permanent-access/TAB decision; by 11/13 sealed revised L-1 through L-4, turf tabulation, and revised irrigation/water budget; complete resubmittal by 11/17 at the absolute outside for 12/18, or by 11/20 for 12/23.
+
+No source files outside `output/` were modified. Run `python3 output/check.py` to reproduce the checks.

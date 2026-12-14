@@ -1,0 +1,9 @@
+to 705.0 within the dense sand and gravel aquifer and constructed with a continuous annular bentonite-cement grout seal from El. 721.0 to 738.0
+across the clay aquitard interval. The four relief wells shall be actively pumped to hold the confined piezometric head at or below El. 726.5
+throughout excavation and substructure construction, and pumping is maintained until the plant-room slab is cast. The planned drawdown of the
+confined head is 738.0 − 726.5 = 11.5 ft.
+Three vibrating-wire piezometers (designated VW-B1, VW-B2, and VW-B3, with sensor tips installed at El. 719.0 inside the upper confined aquifer)
+shall be installed inside the Block B excavation footprint to verify depressurization. The Contractor shall enforce a mandatory 72-hour confirmation
+hold before excavating below El. 732.0, during which continuous piezometer readings from VW-B1 through VW-B3 must confirm that the
+confined aquifer head is maintained at or below El. 726.5.
+KE-L-2026-0713 | Submittal 31-SH-B Rev.2 | Birchwood Village Expansion Program, Package A | Page 2 of 5

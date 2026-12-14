@@ -1,0 +1,47 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 16
+SECTION 11 — SHEET-PILE STRUCTURAL SECTION CHECK
+11.1 Governing Moment
+From Section 7.4, the net moment demand at the tieback-anchor arm is 188,223 ft-lb/ft. The maximum bending
+moment in the sheet-pile section (span between tieback and passive block) is developed at the point of zero shear
+on the elastic line, computed as follows.
+Locating the point of zero shear (measured downward from tieback at El. 745.5), where the accumulated
+horizontal load equals the tieback reaction (15,354 lb/ft):
+At depth y below tieback (y measured from El. 745.5):
+• Surcharge contribution: 83 · y
+• Earth pressure triangle contribution: (0.5) · (39.6 · (y + 4.5)²) − (0.5) · (39.6 · 4.5²)
+Solving numerically for the depth at which cumulative active pressure integrates to 15,354 lb/ft:
+• y = 14.6 ft below tieback (at approximately El. 730.9)
+At this location, the moment in the sheet-pile section (computed as the tieback reaction times its arm minus the
+load times its centroid arm above the section) is:
+M_max ≈ 71.2 kip-ft/ft of wall
+11.2 Sheet-Pile Section Selected
+Rev.1 adopts PZ-35 hot-rolled steel sheet piling (upgraded from PZ-27 in Rev.0), Grade 50 (Fy = 50 ksi):
+Property
+PZ-35
+Section modulus per foot of wall, S
+48.5 in³/ft
+Moment of inertia per foot of wall, I
+681 in4/ft
+Weight
+35.0 lb/ft² of wall face
+Web thickness
+0.500 in
+Nominal flange width
+22.6 in
+Allowable bending stress (AISC 360-16 Ch. F, Fy = 50 ksi, Ω = 1.67):
+F_b,allow = 0.6 · Fy = 30 ksi
+M_allow = F_b,allow · S = 30 · 48.5 = 1,455 kip-in/ft = 121 kip-ft/ft
+FS_bending = M_allow / M_max = 121 / 71.2 = 1.70 > 1.5 required — OK
+11.3 Driveability
+• Minimum tip El. required: 722.0
+• Maximum blow count anticipated in CL clay: 30 blows/ft
+• Driving equipment: ICE 44B vibratory hammer (drive) with Delmag D19 diesel (finish)
+• The 28-ft PZ-35 sheet is a single mill length (no splices required)
+11.4 Wale (if used)
+At the tieback row (El. 745.5), the anchors bear on a horizontal wale of doubled MC 12×50 channels
+(back-to-back), continuous behind the sheet piling. The wale acts as a horizontal beam spanning between anchors
+at 6 ft o.c.:
+• Load per foot on wale: 15,700 lb/ft

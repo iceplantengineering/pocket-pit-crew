@@ -1,0 +1,434 @@
+{
+  "units": "US customary project units: street frontage in linear feet (lf); landscape areas in square feet (sf); irrigation demand in acre-feet per year (ac-ft/yr); tree water allowances in gallons per tree per year (gal/tree/yr); lengths of pipe in linear feet; currency in US dollars. 1 acre = 43,560 sf; 1 acre-foot = 43,560 cubic feet = 325,851 gallons; 1 year = 365 days. Dates are MM/DD/YYYY. Drawing scales are stated in the governing sheets (L-2 sections 1/4 in = 1 ft, L-2 plan 1 in = 40 ft, L-3 1 in = 20 ft, L-4 1 in = 10 ft plan and 1/4 in = 1 ft elevation).",
+  "authority": {
+    "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf": "Governing current first-round comment set (IP-26-100288 / FM-26-100290), dated 10/09/2026. 30 general comments (binding) and 6 advisory comments (informational). Comment L-4 controls the street-tree requirement (4,160 lf, 208 required, 58 shown). Comment L-2/L-3 control the turf classification and compliance note.",
+    "Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf": "Governing final conditions of approval dated 03/14/2022; 31 numbered conditions. Condition 14 (significant-change design review), Condition 20 (subsequent landscape/water standards apply), Conditions 21-22 (utility confirmations), Conditions 25-28 (landscape/turf/irrigation) and Condition 8 (performance bond) are the controlling conditions.",
+    "Correspondence/Agency/TM-22-500041_DetailedTeamReview_draft_conditions.pdf": "Superseded and ignored. Marked 'DRAFT - NOT FINAL - DO NOT CITE', 32 draft conditions dated 02/17/2022. The final 31-condition approval letter dated 03/14/2022 governs.",
+    "Design-Drafting/Survey/DSR_Ph1-2_FinalMap_recorded_12232024.pdf": "Governing recorded event: Desert Sage Ranch Phases 1 & 2 final map NFM-24-0118, recorded 12/23/2024, Book 175 of Plats, Page 60, Instrument No. 20241223-0004421. Starts the NRS 278.360 two-year clock for the successive Phase 3 map; deadline 12/23/2026.",
+    "Correspondence/Agency/DSR_ExtensionOfTime_request_and_response.pdf": "Governing record on extension status: the 10/28/2024 extension request was filed before the period expired; the County's 12/30/2024 response declined to act because it was premature. No extension is on file; a post-expiration application would be discretionary.",
+    "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf": "Current Phase 3 landscape design, Rev. 0, issued for plan check 08/21/2026. Not approved. Subject of comments L-1 through L-6. Shows 58 street trees on 4,160 lf, 18,400 sf park turf, and a compliance note claiming a single-family exemption.",
+    "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx": "Current supporting tabulation dated 08/15/2026. 'Frontage & Trees' reports 58 trees on 4,160 lf; 'Common Area Areas' reports 18,400 sf turf and 0 sf of designated play area with playground amenities. The tabulation's tree-standard cross-reference says 'General Note 6' but the actual governing note on L-1 is General Note 7.",
+    "Reports-Studies/DSR_Irrigation_Demand_Worksheet.xlsx": "Current irrigation demand worksheet dated 08/15/2026: 74 trees x 2,000 gal/tree/yr = 148,000 gal/yr = 0.45 ac-ft/yr; turf 2.32 ac-ft/yr; drip 0.51 ac-ft/yr; total 3.28 ac-ft/yr. Must be revised for 208 street trees and the final turf configuration.",
+    "Reports-Studies/DSR_Ph3_Water_Budget.xlsx": "Current water budget dated 08/15/2026: HZ-1 turf 2.32 ac-ft/yr, HZ-2 drip 0.51 ac-ft/yr, HZ-3 trees 74 at 2,000 gal = 0.45 ac-ft/yr; total 3.28 ac-ft/yr. Must be revised with the landscape resubmittal.",
+    "Reference/FunctionalTurf_Compliance_Bulletin.pdf": "Governing SNWA Compliance Bulletin WRC-2024-07 (Q4 2024, superseding WRC-2022-04). Applies to all properties in the SNWA service area other than individually-owned single-family residential lots; the carve-out is lot-based, not project-based; HOA common-area parks remain subject; playground turf requires a designated play area with installed and operable slides, swings and climbing structures; compliance deadline 12/31/2026.",
+    "Reference/CC_Shade_Canopy_Guidance.pdf": "Governing Clark County Shade and Canopy Guidance CP-PW-GM-2025-04 (March 2025). Binding street-tree standard is Title 30 sec. 30.64.030(k): medium-canopy trees at one per 20 lf; fractional lengths rounded up; all frontages summed; Shade Coverage Exhibit demonstrating 30% 15-year canopy; Alternative Standards under sec. 30.64.050 do not apply to turf restrictions.",
+    "Reference/Title/DSR_Ph3_Preliminary_Title_Report.pdf": "Current preliminary title report SBT-2026-04188, effective 07/01/2026; six-month validity through 01/01/2027. Schedule B exceptions include the 20-ft dry utility easement recorded with the Phases 1 & 2 map.",
+    "Cost Estimates/CC_Unit_Cost_Schedule.pdf": "Governing Clark County Uniform Unit Cost Schedule effective 01/01/2026, superseding the 01/01/2025 schedule. Item 7.09 24-inch box tree = $485; item 7.16 functional turf sod = $2.15/sf; Section 7 note (a) prohibits including nonfunctional turf in the engineer's estimate for bonding; Section 12.02 requires rounding the final bonded amount up to the next $1,000.",
+    "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx": "Current Phase 3 engineer's estimate of probable cost dated 10/10/2026, sealed by Jonathan R. Kessler, PE (NV #14203). Total $5,357,000; includes 64 24-inch-box trees (58 street + 6 entry), 10 36-inch-box park trees, and 18,400 sf of turf. Must be reissued for the revised landscape and to remove nonfunctional turf from the bond basis.",
+    "Correspondence/DSR_Ph3_Resubmittal_Tracker.xlsx": "Internal schedule and comment tracker, working document dated 10/31/2026. All 30 general comments are open: 10 Open, 17 In progress, 3 Pending client; all 30 have a due date of 11/22/2026; internal resubmittal target 11/30/2026; recordation target 12/18/2026; map-deadline placeholder says 'CONFIRM WITH PLANNING'. Not a County commitment.",
+    "Meeting Notes/DSR_Ph3_Weekly_Meeting_Notes.docx": "Internal weekly meeting notes through 10/30/2026. Records the 11/30 resubmittal objective, the 12/18 recordation objective, and Ocotillo's 11/04 revised-sheet commitment. Not regulatory authority.",
+    "Meeting Notes/DSR_Ph3_PreApp_Meeting_Notes.docx": "Internal pre-application meeting notes dated 06/22/2026. Records that the Condition 14 significant-change threshold is fact-specific, that a red-line comparison against the 2022 approved palette is required, and that no written determination was issued. Not regulatory authority.",
+    "Meeting Notes/EnterpriseTAB_Calendar_Agenda.pdf": "Governing 2026 Enterprise TAB calendar. 11/18/2026 meeting: application deadline 10/28/2026, agenda posting 11/08/2026. 12/16/2026 meeting: application deadline 11/25/2026, agenda posting 12/06/2026.",
+    "Correspondence/Client/Callaway_counsel_turf_exemption.eml": "Callaway counsel's legal opinion dated 10/20/2026. Not a regulatory interpretation or waiver from SNWA or Clark County; conflicts with WRC-2024-07 section 2; ignored for the regulatory classification. It cannot support the L-1 compliance note or the L-2 response.",
+    "Correspondence/Client/Title_officer_map_runway.eml": "Informal title officer opinion dated 10/26/2026 stating the tentative map is 'covered out to 03/14/2028.' Conflicts with NRS 278.360 as quoted in the 03/14/2022 approval letter and with the recorded 12/23/2024 first final map; ignored. The operative Phase 3 deadline is 12/23/2026.",
+    "Correspondence/Client/Nokes_redline_and_resubmit.eml": "Client direction dated 10/22/2026 to treat L-2 and L-4 as clerical redlines, use counsel's memo on turf, and return the package before month-end to preserve 12/18 recordation. Client schedule direction, not technical or regulatory authority.",
+    "Correspondence/Client/DSR_HOA_park_landscape_letter.pdf": "HOA letter dated 10/17/2026 requesting Phase 3 amenity parity with the Phase 1/2 playground (slides, swings, climbing structures) and noting the homeowners' planned 11/18/2026 TAB public comment. Community input; supports the functional-turf analysis and Condition 14 context.",
+    "Correspondence/Agency/CCFD_Ph2_Access_Approval.pdf": "CCFD Phase 2 secondary access approval dated 06/12/2023 (File FPB-2023-0417). Expressly temporary and 'not authorized' to satisfy Phase 3 buildout access. Prior-phase document; Phase 3 requires a separate permanent second access designed and approved to current CCFD standards.",
+    "Correspondence/Agency/SewerCapacity_Confirmation_09302025.pdf": "CCWRD sanitary sewer capacity confirmation CCWRD-SCC-2025-1187 dated 09/30/2025; expired 09/30/2026. Written renewal/reissuance required before plan approval or recordation.",
+    "Correspondence/Agency/WillServe_Water_07222026.pdf": "LVVWD will-serve commitment LVVWD-WS-2026-3341 dated 07/22/2026; valid for two years to 07/22/2028 or until final map recordation, whichever occurs first. Current.",
+    "Health and Safety/NVR100000_General_Permit_current.pdf": "NDEP General Permit NVR100000, administratively continued and operative for construction stormwater. Current.",
+    "Health and Safety/NOI_and_Authorization_original.pdf": "NDEP NOI NDEP-NVR-2022-1188 submitted 03/22/2022; authorization effective 04/12/2022. Covers the Desert Sage Ranch project including Phase 3.",
+    "Health and Safety/NOT_NVR100000_Ph1-2.pdf": "NDEP Notice of Termination NDEP-NOT-2025-0442 filed 03/24/2025; terminates coverage for the approximately 100 acres of Phases 1-2 only. Does not terminate Phase 3 coverage.",
+    "Tenders-Contracts/DSR_CCRs_CommonArea_Exhibit.pdf": "Recorded CC&Rs and common-area exhibit, Instrument No. 20241223-0004422, Book 175, Page 61, recorded 12/23/2024. HOA owns and maintains common areas. Note: 'Parcel A' in this recorded document is the existing Phase 1/2 park, not the Phase 3 park that the Phase 3 landscape sheets also label 'Parcel A' (Parcel D on FM-26-100290).",
+    "Tenders-Contracts/DSR_Ph2_SIA_and_Bond.pdf": "Phase 2 SIA and performance bond, penal sum $3,200,000. Prior-phase security; not the Phase 3 bond basis and not authority for Phase 3.",
+    "Design-Drafting/Landscape/DSR_Ph1-2_Landscape_APPROVED_2022.pdf": "Approved Phase 1/2 landscape plan (February 2022, approved 03/14/2022). Baseline for palette and park character: 4,200 sf functional playground turf within a designated play area with slides, swings and climbing structures.",
+    "Design-Drafting/Survey/DSR_Ph3_FinalMap_FM-26-100290_checkprint.pdf": "Current Phase 3 final map checkprint, plan-check submittal 08/21/2026, marked NOT FOR RECORDATION. Shows Common-Area Parcel 'D' (park) and 'E' (detention) and a Basis of Bearings of N 00°02'18\" W, which must be reconciled with the recorded Phases 1 & 2 basis of N 89°57'42\" E under comment M-3.",
+    "Design-Drafting/Phase 3/DSR_Ph3_Street_FireAccess_Plan.pdf": "Current Street and Fire Access Plan FA-1 dated 08/21/2026. Shows a single permanent connection at Desert Sage Parkway/Windmill Lane and a temporary construction stub to be removed at buildout.",
+    "Design-Drafting/Phase 3/DSR_Ph3_DryUtility_Composite.pdf": "Current Dry Utility Composite Plan DU-1/DU-2 dated 08/12/2026. Shows the joint trench within the recorded 20-ft dry utility easement along the north boundary; relevant to the tree-pit/easement clearance check under L-1 General Note 12.",
+    "Design-Drafting/Phase 3/DSR_Ph3_QAQC_Checklist.xlsx": "Internal QA/QC checklist dated 08/18/2026. Records blank revision triangles on all 13 sheets and unsigned seal blocks as expected for review submittals. Internal record; County comment L-1 requires sealed sheets at resubmittal.",
+    "Correspondence/Agency/DSR_Ph3_Transmittal_Clearance_Log.xlsx": "Internal transmittal and clearance log dated 08/21/2026. 'CLEARED' means assembled, QC-checked and released to the agency of record, not agency approval. Internal record."
+  },
+  "checks": [
+    {
+      "claim": "Street tree count required by CC-PW comment L-4",
+      "value": "208",
+      "sources": [
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "Comment L-4 states 4,160 lf / 20 lf = 208 required; the landscape sheets and tabulation show 58. The code/guidance (Title 30 sec. 30.64.030(k); CP-PW-GM-2025-04 section 2) governs: 208 required, 150 additional. The memo reports 208/58/150."
+    },
+    {
+      "claim": "Street frontage total",
+      "value": "4160",
+      "sources": [
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx"
+      ],
+      "status": "ok",
+      "note": "L-2 frontage summary and the tabulation both sum 2,560 + 1,180 + 420 = 4,160 lf; comment L-4 also cites 4,160 lf."
+    },
+    {
+      "claim": "Per-frontage required trees and additional trees",
+      "value": "128/59/21 required; 34/16/8 shown; 94/43/13 additional",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx"
+      ],
+      "status": "ok",
+      "note": "2,560/20 = 128 (34 shown, 94 additional); 1,180/20 = 59 (16 shown, 43 additional); 420/20 = 21 (8 shown, 13 additional). Sums 208 required, 58 shown, 150 additional."
+    },
+    {
+      "claim": "Average tree spacing implied by the current 58-tree count",
+      "value": "71.7 lf/tree",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "4,160 lf / 58 trees = 71.7 lf per tree, inconsistent with the plan's own 20-ft on-center note and with Title 30 sec. 30.64.030(k). The required 208 trees give 20.0 lf/tree."
+    },
+    {
+      "claim": "Park turf area",
+      "value": "18400 sf",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx",
+        "Reports-Studies/DSR_Irrigation_Demand_Worksheet.xlsx",
+        "Reports-Studies/DSR_Ph3_Water_Budget.xlsx"
+      ],
+      "status": "ok",
+      "note": "L-3 turf label, L-1 plant schedule, tabulation, irrigation worksheet and water budget all report 18,400 sf at Parcel A / Parcel D."
+    },
+    {
+      "claim": "Phase 1/2 functional playground turf area",
+      "value": "4200 sf",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph1-2_Landscape_APPROVED_2022.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx"
+      ],
+      "status": "ok",
+      "note": "Approved Phase 1/2 landscape plan reports 4,200 sf of playground turf within a designated play area with slides, swings and climbing structures; the Phase 3 tabulation comparison column also reports 4,200 sf."
+    },
+    {
+      "claim": "Designated play area with playground amenities in Phase 3",
+      "value": "0 sf",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx",
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The tabulation records 'Phase 3 turf located within a designated play area with playground amenities: 0 sf.' L-3 describes a passive-use lawn with walking path and bench nodes; the playground amenities were value-engineered out. Under SNWA WRC-2024-07 section 3.1 the 18,400 sf is nonfunctional turf."
+    },
+    {
+      "claim": "Turf classification basis: single-family carve-out",
+      "value": "lot-based, not project-based",
+      "sources": [
+        "Reference/FunctionalTurf_Compliance_Bulletin.pdf",
+        "Correspondence/Client/Callaway_counsel_turf_exemption.eml"
+      ],
+      "status": "mismatch",
+      "note": "Counsel's 10/20/2026 email says the prohibition does not apply to any portion of Phase 3, including the common-area park. SNWA WRC-2024-07 section 2 says the carve-out is lot-based, not project-based, and expressly covers HOA park parcels. The bulletin governs; the L-1 compliance note must be revised."
+    },
+    {
+      "claim": "Current annual irrigation demand",
+      "value": "3.28 ac-ft/yr",
+      "sources": [
+        "Reports-Studies/DSR_Irrigation_Demand_Worksheet.xlsx",
+        "Reports-Studies/DSR_Ph3_Water_Budget.xlsx"
+      ],
+      "status": "ok",
+      "note": "Turf 18,400 x 5.5 / 43,560 = 2.3232; drip 22,200 x 1.0 / 43,560 = 0.5096; trees 74 x 2,000 / 325,851 = 0.4542; total 3.2871, reported as 3.28 ac-ft/yr in both workbooks."
+    },
+    {
+      "claim": "Revised annual irrigation demand with 208 street trees and existing turf",
+      "value": "4.21 ac-ft/yr",
+      "sources": [
+        "Reports-Studies/DSR_Irrigation_Demand_Worksheet.xlsx",
+        "Reports-Studies/DSR_Ph3_Water_Budget.xlsx",
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf"
+      ],
+      "status": "ok",
+      "note": "224 trees x 2,000 gal = 448,000 gal / 325,851 = 1.3749 ac-ft; plus 2.3232 + 0.5096 = 4.2077, reported as about 4.21 ac-ft/yr. If the 18,400 sf turf is converted to desert planting at 1.0 ft/yr, the total falls to about 2.31 ac-ft/yr."
+    },
+    {
+      "claim": "Current tree count and revised tree count",
+      "value": "74 current; 224 revised",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx"
+      ],
+      "status": "ok",
+      "note": "L-1: 58 street (CHL 18 + PAR 22 + PBR 18) + 6 entry (PIE) + 10 park (ULP) = 74. Revised: 208 street + 6 + 10 = 224."
+    },
+    {
+      "claim": "Final map presentation deadline",
+      "value": "12/23/2026",
+      "sources": [
+        "Design-Drafting/Survey/DSR_Ph1-2_FinalMap_recorded_12232024.pdf",
+        "Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf",
+        "Correspondence/Agency/DSR_ExtensionOfTime_request_and_response.pdf",
+        "Correspondence/Client/Title_officer_map_runway.eml"
+      ],
+      "status": "mismatch",
+      "note": "The first final map in the series was recorded 12/23/2024 (Book 175, Page 60, Instrument 20241223-0004421). NRS 278.360 as quoted in the 03/14/2022 approval letter makes the successive Phase 3 map due two years later: 12/23/2026. The title officer's 10/26/2026 email says 03/14/2028; that is an informal title opinion and is wrong for a successive map. The approval letter/statute and recorded map govern."
+    },
+    {
+      "claim": "Extension status",
+      "value": "no extension on file",
+      "sources": [
+        "Correspondence/Agency/DSR_ExtensionOfTime_request_and_response.pdf",
+        "Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf"
+      ],
+      "status": "ok",
+      "note": "The 10/28/2024 extension request was filed before the period expired; the County's 12/30/2024 response declined to act as premature. NRS 278.360 allows a written application only after expiration; the extension is discretionary. No extension exists."
+    },
+    {
+      "claim": "Second-round County review period",
+      "value": "20 business days",
+      "sources": [
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf"
+      ],
+      "status": "ok",
+      "note": "The 10/09/2026 letter states second-round review is generally completed within twenty (20) business days of receipt of a complete resubmittal, subject to workload."
+    },
+    {
+      "claim": "20-business-day completion date from 11/30/2026",
+      "value": "12/29/2026",
+      "sources": [
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf"
+      ],
+      "status": "ok",
+      "note": "Counting 20 business days after 11/30/2026, excluding Thanksgiving 11/26-27 and Christmas 12/25, gives 12/29/2026. This is after the 12/23/2026 statutory deadline."
+    },
+    {
+      "claim": "20-business-day completion dates from 11/17 and 11/20",
+      "value": "12/17/2026 and 12/22/2026",
+      "sources": [
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf"
+      ],
+      "status": "ok",
+      "note": "11/17 + 20 business days = 12/17; 11/20 + 20 business days = 12/22. If Public Works observes any additional closure during the review period, each date moves one business day for each such closure."
+    },
+    {
+      "claim": "Enterprise TAB application deadlines",
+      "value": "10/28/2026 for 11/18/2026; 11/25/2026 for 12/16/2026",
+      "sources": [
+        "Meeting Notes/EnterpriseTAB_Calendar_Agenda.pdf",
+        "Correspondence/DSR_Ph3_Resubmittal_Tracker.xlsx",
+        "Meeting Notes/DSR_Ph3_Weekly_Meeting_Notes.docx"
+      ],
+      "status": "ok",
+      "note": "The 2026 Enterprise TAB calendar lists 11/18/2026 with a 10/28/2026 application submittal deadline and 11/08/2026 posting deadline; 12/16/2026 with a 11/25/2026 application deadline and 12/06/2026 posting deadline."
+    },
+    {
+      "claim": "Count of general and advisory comments in the CC-PW letter",
+      "value": "30 general; 6 advisory",
+      "sources": [
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf",
+        "Correspondence/DSR_Ph3_Resubmittal_Tracker.xlsx"
+      ],
+      "status": "ok",
+      "note": "G-1 through G-8 (8), L-1 through L-6 (6), F-1 through F-4 (4), U-1 through U-5 (5), M-1 through M-7 (7) = 30 general; A-1 through A-6 = 6 advisory. The tracker transcribes all 30 general comments."
+    },
+    {
+      "claim": "Tracker status counts",
+      "value": "10 Open; 17 In progress; 3 Pending client; 0 closed",
+      "sources": [
+        "Correspondence/DSR_Ph3_Resubmittal_Tracker.xlsx",
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf"
+      ],
+      "status": "ok",
+      "note": "The 30 general-comment rows in the 'Comment Response Log' tab sum to 10 Open, 17 In progress and 3 Pending client; none is recorded as closed or approved. All due dates are 11/22/2026."
+    },
+    {
+      "claim": "Final conditions count",
+      "value": "31",
+      "sources": [
+        "Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf",
+        "Correspondence/Agency/TM-22-500041_DetailedTeamReview_draft_conditions.pdf"
+      ],
+      "status": "ok",
+      "note": "The 03/14/2022 Notice of Approval states 31 numbered conditions. The 02/17/2022 Detailed Team Review draft has 32 draft conditions and is marked 'DRAFT - NOT FINAL - DO NOT CITE'; it is superseded and must not be cited."
+    },
+    {
+      "claim": "CCWRD capacity confirmation currency",
+      "value": "expired 09/30/2026",
+      "sources": [
+        "Correspondence/Agency/SewerCapacity_Confirmation_09302025.pdf",
+        "Correspondence/DSR_Ph3_Resubmittal_Tracker.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "The tracker's U-2 says current will-serve/capacity confirmations are to be included; the CCWRD confirmation CCWRD-SCC-2025-1187 was issued 09/30/2025 for one year and expired 09/30/2026. The CCWRD letter governs: a written renewal/reissuance is required before plan approval or recordation."
+    },
+    {
+      "claim": "LVVWD will-serve currency",
+      "value": "valid to 07/22/2028 or final map recordation",
+      "sources": [
+        "Correspondence/Agency/WillServe_Water_07222026.pdf",
+        "Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf"
+      ],
+      "status": "ok",
+      "note": "LVVWD-WS-2026-3341 dated 07/22/2026 states it is valid for two years from issuance, or until final map recordation, whichever occurs first; expires 07/22/2028 absent renewal."
+    },
+    {
+      "claim": "Preliminary title report currency",
+      "value": "effective 07/01/2026; valid through 01/01/2027",
+      "sources": [
+        "Reference/Title/DSR_Ph3_Preliminary_Title_Report.pdf",
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf"
+      ],
+      "status": "ok",
+      "note": "SBT-2026-04188 is effective 07/01/2026 and is null and void if a policy is not issued within six months, i.e., 01/01/2027. Comment M-4 requires a report within six months of resubmittal; the current report covers the 11/30/2026 target."
+    },
+    {
+      "claim": "NDEP coverage for Phase 3",
+      "value": "NVR100000 / NDEP-NVR-2022-1188; NOT covers Phases 1-2 only",
+      "sources": [
+        "Health and Safety/NVR100000_General_Permit_current.pdf",
+        "Health and Safety/NOI_and_Authorization_original.pdf",
+        "Health and Safety/NOT_NVR100000_Ph1-2.pdf"
+      ],
+      "status": "ok",
+      "note": "NVR100000 is administratively continued and remains operative. The NOI NDEP-NVR-2022-1188 was submitted 03/22/2022 and authorized 04/12/2022. The 03/24/2025 NOT NDEP-NOT-2025-0442 terminates coverage only for the approximately 100 acres of Phases 1-2; Phase 3 remains covered."
+    },
+    {
+      "claim": "Engineer's estimate tree and turf quantities",
+      "value": "64 24-inch trees; 10 36-inch trees; 18,400 sf turf; total $5,357,000",
+      "sources": [
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx",
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf"
+      ],
+      "status": "ok",
+      "note": "Estimate item 7.09 = 64 EA 24-inch box trees ($485) = $31,040 (58 street + 6 entry); item 7.10 = 10 EA 36-inch box trees; item 7.16 = 18,400 sf turf at $2.15; grand total $5,357,000 after Section 9 allowances and Section 12.02 rounding."
+    },
+    {
+      "claim": "Bond-basis impact of 150 additional 24-inch trees",
+      "value": "about $5.43 million",
+      "sources": [
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx",
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf"
+      ],
+      "status": "ok",
+      "note": "150 x $485 = $72,750. Construction subtotal $4,856,565.75 + $72,750 = $4,929,315.75; plus $500,000 Section 9 allowances = $5,429,315.75; rounded up to the next $1,000 = $5,430,000. The current estimate also includes 18,400 sf of nonfunctional turf ($39,560), which Section 7 note (a) prohibits including in the bond estimate."
+    },
+    {
+      "claim": "L-1 General Note cross-reference for the street tree standard",
+      "value": "General Note 7",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "L-1 General Note 7 is the street-tree note (one tree per 20 lf). The tabulation's 'Frontage & Trees' tab cites 'Sheet L-1, General Note 6,' which is a wrong cross-reference and must be corrected to Note 7."
+    },
+    {
+      "claim": "Park parcel naming",
+      "value": "Phase 3 park = Parcel A on L-2/L-3 = Parcel D on FM-26-100290; Phase 1/2 Parcel A is a different parcel",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Survey/DSR_Ph3_FinalMap_FM-26-100290_checkprint.pdf",
+        "Tenders-Contracts/DSR_CCRs_CommonArea_Exhibit.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The Phase 3 landscape sheets call the new park 'Parcel A'; the Phase 3 final map calls it Parcel 'D'. The recorded Phases 1 & 2 map and the CC&Rs use 'Parcel A' for the existing Phase 1/2 park. Using 'Parcel A' without qualification for the Phase 3 park is ambiguous; the memo uses 'Parcel A (Parcel D on the civil/final map)' and separately identifies the Phase 1/2 Parcel A."
+    },
+    {
+      "claim": "Phase 2 CCFD access approval validity for Phase 3",
+      "value": "temporary only; not authorized for Phase 3",
+      "sources": [
+        "Correspondence/Agency/CCFD_Ph2_Access_Approval.pdf",
+        "Design-Drafting/Phase 3/DSR_Ph3_Street_FireAccess_Plan.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The 06/12/2023 CCFD approval is expressly temporary and states that reliance on it for Phase 3 buildout access is not authorized. FA-1 shows a single permanent connection at Desert Sage Parkway/Windmill Lane and the temporary stub. Phase 3 requires a separate permanent second access designed and approved to current CCFD standards."
+    },
+    {
+      "claim": "Landscape sheet seal status",
+      "value": "unsigned on current review submittal; sealed set required at resubmittal",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Phase 3/DSR_Ph3_QAQC_Checklist.xlsx",
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The current L-1 through L-4 seal blocks are unsigned (internal QA/QC says this is expected for review submittals). CC-PW comment L-1 requires L-1 through L-4 to be sealed by the landscape architect of record on the resubmittal. The County comment governs."
+    },
+    {
+      "claim": "Transmittal Clearance Log 'CLEARED' status",
+      "value": "released to agency, not approved",
+      "sources": [
+        "Correspondence/Agency/DSR_Ph3_Transmittal_Clearance_Log.xlsx",
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The clearance log marks Landscape 'CLEARED' on 08/21/2026, but the log's own legend defines CLEARED as assembled, QC-checked and released to the agency of record. The 10/09/2026 CC-PW letter contains six landscape comments and no approval. All comments remain open."
+    },
+    {
+      "claim": "Shade Coverage Exhibit",
+      "value": "not present in current submittal; required",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Reference/CC_Shade_Canopy_Guidance.pdf"
+      ],
+      "status": "mismatch",
+      "note": "CP-PW-GM-2025-04 section 3 requires a Shade Coverage Exhibit showing each tree with its 15-year canopy circle and a tabulation of canopy area, streetscape area and the 30% ratio. No such exhibit appears in the current L-1 through L-4 set."
+    },
+    {
+      "claim": "Plant schedule vs. graphic counts (L-6)",
+      "value": "L-1 shrub/accent schedule: LEU 260, DAS 96, HES 188, ENC 280, MUH 112, AGE 48, SAS 180, YUC 28; L-3+L-4 graphic counts: LEU 74, DAS 22, HES 60, ENC 96, MUH 34, AGE 8, SAS 0, YUC 16",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "The L-1 schedule gives no location breakdown; the L-3 and L-4 graphic counts are far below the schedule quantities. The balance may be streetscape planting on L-2, but L-2 is schematic and the schedule cannot be reconciled as drawn. Comment L-6 requires the schedule to be rebuilt from the final graphics and broken out by area. Tree counts do match (58 street + 6 PIE + 10 ULP)."
+    },
+    {
+      "claim": "L-1 compliance note wording",
+      "value": "claims single-family exemption",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Reference/FunctionalTurf_Compliance_Bulletin.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The L-1 Compliance Note states: \"This project is a single-family residential subdivision and is exempt from the SNWA nonfunctional turf conversion mandate. Common-area park turf located within HOA property is provided per the Phase 3 park lawn program.\" WRC-2024-07 section 2 makes the carve-out lot-based, not project-based, and expressly includes HOA common-area park parcels. The note must be deleted and replaced."
+    },
+    {
+      "claim": "Turf classification summary",
+      "value": "18,400 sf nonfunctional; 4,200 sf functional playground (Phase 1/2 comparison); 0 sf elsewhere",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx",
+        "Reference/FunctionalTurf_Compliance_Bulletin.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The Phase 3 plan and L-1 compliance note treat the 18,400 sf as exempt/functional, but the park is a passive lawn with 0 sf designated play area and no installed playground amenities or documented organized athletic use. Under WRC-2024-07 sections 3.1 and 3.2 it is nonfunctional. The memo includes a classification table and states the required correction."
+    },
+    {
+      "claim": "Tree measurement basis",
+      "value": "property line (not dedicated right-of-way)",
+      "sources": [
+        "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+        "Reference/CC_Shade_Canopy_Guidance.pdf"
+      ],
+      "status": "mismatch",
+      "note": "L-1 General Note 7 says the spacing is measured continuously along each dedicated right-of-way; CP-PW-GM-2025-04 section 2 says to measure along the property line abutting each public or private street, with corner lots and knuckles measured along the actual property line. The guidance governs; correct the L-1 note. The 4,160 lf total is unchanged."
+    },
+    {
+      "claim": "Nonfunctional turf in the bond estimate",
+      "value": "18,400 sf x $2.15/sf = $39,560",
+      "sources": [
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx",
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The current estimate includes 18,400 sf of turf sod at $2.15/sf. Unit Cost Schedule Section 7 note (a) prohibits including nonfunctional turf in the engineer's estimate for bonding. The estimate must be reissued to remove the nonfunctional turf and reprice the final landscape configuration."
+    }
+  ],
+  "open_questions": [
+    "Will Clark County Comprehensive Planning confirm in writing that the Phase 3 successive final map presentation deadline is 12/23/2026 (and not the title officer's 03/14/2028)? The tracker's Outstanding Item 1 is due 11/06/2026.",
+    "Will Comprehensive Planning determine in writing whether the L-4 tree increase and the Phase 3 turf/amenity change trigger Condition 14 design review? If yes, the earliest regular TAB meeting is 12/16/2026 (application deadline 11/25/2026), and the 12/18/2026 recordation target is not achievable.",
+    "Which turf path will Callaway authorize: Option A (reinstated playground amenities within a designated play area), Option B (full conversion of the 18,400 sf), or a hybrid? Under Option A only turf inside the designated play area qualifies as functional; the balance must be converted or independently qualify.",
+    "Will CCWRD renew or reissue its sanitary sewer capacity confirmation before plan approval and recordation? The current confirmation expired 09/30/2026.",
+    "Will CCFD accept a permanent second point of access for Phase 3, and by what date? FA-1 currently shows a single permanent connection and the temporary Phase 2 stub.",
+    "Are there any additional Public Works closures during the 11/17-12/31/2026 review period beyond Thanksgiving (11/26-27) and Christmas (12/25)? Each additional closure shifts the review-completion dates one business day.",
+    "Will the 208 street trees achieve the 30% 15-year canopy target, or will additional trees/higher-canopy species be required? A Shade Coverage Exhibit is required.",
+    "Can all 208 street trees be placed outside the 20-ft recorded dry utility easement (L-1 General Note 12) and clear of sight triangles, driveways and utilities? Tree pits must be checked against DU-1/FA-1 and the final map geometry.",
+    "Will the revised plant schedule reconcile to the graphic counts (comment L-6)? The current L-1 shrub/accent quantities are not broken down by area and do not reconcile to the L-3/L-4 graphic counts.",
+    "Will the County accept 'Parcel A (Parcel D on the civil/final map)' for the Phase 3 park, given that the recorded CC&Rs use 'Parcel A' for the existing Phase 1/2 park?"
+  ]
+}

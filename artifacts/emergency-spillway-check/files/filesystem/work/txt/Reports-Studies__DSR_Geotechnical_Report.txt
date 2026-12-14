@@ -1,0 +1,730 @@
+                       GEOTECHNICAL INVESTIGATION REPORT
+
+DESERT SAGE RANCH Proposed Residential Subdivision — 140 Acres Rainbow Boulevard & Windmill Lane
+Enterprise (Unincorporated Clark County), Nevada Portion of Section 27, T. 22 S., R. 60 E., M.D.M. Assessor's
+Parcel No. 177-27-201-001 (and adjacent portions)
+
+Prepared for: Callaway Land Partners 8880 W. Sunset Road, Suite 400 Las Vegas, NV 89148
+
+Prepared by: Bighorn Geosciences Inc. 6425 W. Sahara Avenue, Suite 200 Las Vegas, NV 89146 Nevada
+Certificate of Registration No. F-2148 (702) 555-0821
+
+Project No. BGI-2021-1147 Report Date: 10/22/2021
+
+
+Signed and sealed:
+
+Halston T. Cavender, P.E., G.E. Senior Geotechnical Engineer Nevada P.E. Registration No. 16204 [Nevada
+P.E. seal affixed]
+
+Reviewed by: Marisol Q. Enright, P.E. Principal / Branch Manager Nevada P.E. Registration No. 14019
+
+
+
+                                            Letter of Transmittal
+
+10/22/2021 (10/2021)
+
+Mr. Vance R. Callaway Callaway Land Partners 8880 W. Sunset Road, Suite 400 Las Vegas, NV 89148
+
+Re: Geotechnical Investigation — Desert Sage Ranch 140-acre Residential Subdivision (Phases 1, 2 and 3)
+Rainbow Boulevard & Windmill Lane, Enterprise, Nevada Bighorn Geosciences Project No. BGI-2021-1147
+
+Dear Mr. Callaway:
+
+Bighorn Geosciences Inc. is pleased to submit this Geotechnical Investigation Report presenting the results of
+subsurface exploration, laboratory testing, infiltration testing and engineering analysis for the referenced
+140-acre site. The scope was executed in general accordance with our proposal dated August 4, 2021 and your
+written authorization of August 18, 2021.
+
+The investigation comprised twenty-four (24) exploratory borings distributed across the three planned phase
+areas, six (6) surface and near-surface infiltration tests, laboratory testing of representative samples, and
+engineering analysis of the results. Site conditions encountered are consistent with alluvial fan deposits typical
+of the Las Vegas Valley south of the Spring Mountains, with cemented caliche horizons commonly encountered
+between 4 and 8 feet below existing grade. Groundwater was not encountered in any boring advanced to the
+maximum termination depth of 30 feet.
+
+The site is considered suitable for the proposed residential development from a geotechnical standpoint,
+provided the recommendations set forth herein are incorporated into project design and construction.
+Recommendations are provided for pavement section design, shallow foundations, on-grade concrete flatwork,
+earthwork, dust control during grading, and corrosion protection of buried metallic elements.
+We appreciate the opportunity to be of service on this project. Please contact the undersigned at (702) 555-0821
+with any questions.
+
+Respectfully submitted,
+
+BIGHORN GEOSCIENCES INC.
+
+Halston T. Cavender, P.E., G.E. Senior Geotechnical Engineer NV P.E. #16204
+
+Attachments: Report body, figures, appendices
+
+
+
+                                             Table of Contents
+
+    Executive Summary
+    Site Description
+    Field Investigation Program
+    Laboratory Testing Summary
+    Infiltration Testing
+    Engineering Recommendations
+    Boring Location Plan (Figure 2)
+    Limitations
+    Appendices
+    • Appendix A: Boring Logs BH-01 through BH-24
+    • Appendix B: Laboratory Test Results
+    • Appendix C: Infiltration Test Data Sheets
+    • Appendix D: Figures
+
+
+
+                                          1. Executive Summary
+
+This Geotechnical Investigation was performed at the proposed Desert Sage Ranch residential subdivision, a
+140 acres master-planned community to be developed by Callaway Land Partners in three sequential phases
+(Phase 1, Phase 2, and Phase 3) within unincorporated Enterprise, Clark County, Nevada. The site is bounded
+generally by Rainbow Boulevard to the west and Windmill Lane to the south, with undeveloped and partially
+developed parcels to the north and east.
+
+The subsurface exploration program consisted of twenty-four (24) hollow-stem-auger borings drilled between
+September 13 and September 24, 2021, ranging in depth from 21.5 to 30.0 feet below existing grade, distributed
+as approximately eight borings within each phase area. Six (6) infiltration tests were performed at basin-invert
+candidate elevations to support drainage design. Selected samples were subjected to laboratory testing
+including moisture-density, mechanical grading, Atterberg limits, expansion index, and soluble
+sulfate/chloride/resistivity/pH corrosivity screening.
+
+Key findings:
+    • Native soils across the site consist predominantly of Holocene alluvial fan deposits mapped as silty sand
+    (SM) and clayey sand (SC), grading with depth into weakly to strongly cemented caliche horizons typically
+    encountered between 4 and 8 feet below existing grade.
+    • Below the caliche horizon, dense to very dense silty sand with gravel and cobbles was encountered to the
+    maximum depths explored.
+    • Groundwater was not encountered in any boring to a depth of 30 feet. Historically high groundwater is
+    estimated to be more than 100 feet below existing grade in this portion of the valley.
+    • Expansion indices are low (EI < 20 on all samples tested); the surficial soils are non-expansive.
+    • Corrosion screening indicates the native soils are moderately corrosive to buried ferrous metals and
+    negligibly corrosive to concrete.
+    • Infiltration rates measured across six test locations range from 1.8 to 6.2 inches per hour in the upper silty
+    sand horizon and are considered favorable for surface retention/detention basin infiltration provided any
+    indurated caliche crust at the basin invert is over-excavated and replaced with select granular material.
+
+The site is considered suitable for the proposed single-family residential development from a geotechnical
+standpoint. Conventional spread footings founded on properly prepared and compacted engineered fill are
+recommended for support of the residential structures. Pavement sections are provided herein for light-duty
+residential streets and heavy-duty collector streets.
+
+The following sections and appendices provide the detailed basis of these conclusions.
+
+
+
+                                             2. Site Description
+
+
+2.1 Location and Setting
+
+The Desert Sage Ranch site occupies approximately 140 acres in Section 27, Township 22 South, Range 60
+East, Mount Diablo Meridian, within the Enterprise planning area of unincorporated Clark County, Nevada. The
+property is bounded by Rainbow Boulevard on the west, Windmill Lane on the south, existing single-family
+residential to the east, and vacant county-owned land to the north.
+
+The site lies at the southern margin of the Las Vegas Valley on gently sloping alluvial fan deposits shed from the
+Spring Mountains to the west. Ground surface slopes generally from northeast to southwest at approximately
+1.5 to 2.5 percent. Site elevation ranges from approximately 2,895 feet at the northeast corner to approximately
+2,848 feet at the southwest corner (NAVD88).
+
+
+
+2.2 Existing Conditions
+
+At the time of our field reconnaissance (September 8, 2021), the site was undeveloped and vegetated with
+sparse Mojave Desert scrub — predominantly creosote bush (Larrea tridentata), white bursage, and scattered
+Mojave yucca. Two informal dirt access roads traverse the northern portion of the property. No standing water,
+seeps, springs, or evidence of prior ponding was observed. Isolated debris piles (household dumping) and
+cattle-trail impressions are present near the northern boundary. There is no evidence of prior structural
+development, agricultural cultivation, mining, or hydrocarbon storage on the property.
+
+Well-developed desert pavement with pedogenic caliche fragments at surface confirms the geomorphic stability
+of the site over the Holocene.
+2.3 Adjacent Development
+
+    • West (across Rainbow Boulevard): existing single-family subdivisions constructed 2005–2012; typical
+    grade at right-of-way approximately at the same elevation as the western site boundary.
+    • South (across Windmill Lane): mixed commercial and an existing planned unit development; storm drain
+    outfall to an existing regional flood control channel is located approximately 1,400 feet east of the site along
+    Windmill Lane.
+    • East: two-acre custom-home parcels developed on private wells and septic prior to sewer extension; those
+    parcels have since been connected to sanitary sewer.
+    • North: undeveloped Clark County holding; a Bureau of Land Management right-of-way corridor for a
+    buried natural-gas transmission line crosses approximately 350 feet north of the site's north boundary.
+
+
+2.4 Proposed Development
+
+Callaway Land Partners has identified a three-phase build-out:
+
+    • Phase 1 — approximately 45 acres, northern portion of the site, single-family residential lots at
+    approximately 4 dwelling units per acre, with a central HOA park parcel and streetscape treatments.
+    • Phase 2 — approximately 55 acres, central portion of the site, single-family residential with a secondary
+    access to Rainbow Boulevard.
+    • Phase 3 — approximately 40 acres, southern portion of the site, half-acre single-family residential lots (60
+    lots) with common-area park and entry feature.
+
+Improvements will include public and private streets, storm drainage with surface retention/detention basins,
+sanitary sewer, water and dry utilities, and site landscaping.
+
+
+
+                                      3. Field Investigation Program
+
+
+3.1 Boring Layout
+
+Twenty-four (24) exploratory borings, designated BH-01 through BH-24, were advanced across the site to
+characterize subsurface conditions in each of the three planned phase areas. Approximate distribution:
+
+    • Phase 1 area (northern): BH-01 through BH-08 (8 borings)
+    • Phase 2 area (central): BH-09 through BH-16 (8 borings)
+    • Phase 3 area (southern): BH-17 through BH-24 (8 borings)
+
+Boring locations were selected to provide coverage of each phase area, with additional borings located at
+candidate detention/retention basin locations and along projected right-of-way alignments. Approximate boring
+locations are shown on Figure 2, Boring Location Plan, with phase boundaries overlaid.
+
+
+
+3.2 Drilling and Sampling
+Borings were advanced using a CME-75 truck-mounted drill rig operated by AridWest Drilling (Henderson,
+Nevada) equipped with 8-inch-diameter hollow-stem augers. Where caliche was too indurated to auger, air
+rotary methods with a tricone bit were used to advance through the cemented horizon.
+
+Sampling was performed at approximately 2.5-foot intervals in the upper 10 feet and at 5-foot intervals below 10
+feet, using:
+
+    • Standard Penetration Test (SPT) split-spoon sampler (ASTM D1586) driven with a 140-pound automatic
+    hammer;
+    • Modified California ring sampler (2.5-inch O.D., 2.0-inch I.D.) for relatively undisturbed samples for
+    laboratory density testing.
+
+Blow counts (N-values) were recorded for each 6-inch interval of the 18-inch drive. All samples were logged in
+the field by a project geologist under the direct supervision of the project engineer. Boring logs are included as
+Appendix A.
+
+
+
+3.3 Boring Termination and Backfill
+
+Borings were terminated at depths of 21.5 to 30.0 feet below existing grade. Auger refusal on indurated caliche
+was encountered in BH-04, BH-11, BH-14 and BH-20 at depths of 5.5 to 7.5 feet; those borings were offset and
+re-advanced using rotary methods to achieve the target exploration depth. All borings were backfilled with
+cuttings and capped with a bentonite plug and a concrete surface patch at completion.
+
+
+
+3.4 Typical Subsurface Profile
+
+Conditions encountered across the site were reasonably consistent. A representative profile is summarized
+below; refer to individual boring logs in Appendix A for site-specific detail.
+
+ Depth   USCS                                                  Description                 Typical SPT N (bpf)
+ Below
+ Grade
+ (ft)
+
+ 0–2     SM                                                    Loose to medium dense 8 – 14
+                                                               light-brown silty fine to
+                                                               medium SAND, trace fine
+                                                               gravel, dry, non-plastic;
+                                                               surface desert pavement
+                                                               0.1 ft.
+
+ 2–4     SM / SC                                               Medium dense light-brown 12 – 22
+                                                               to reddish-brown silty and
+                                                               clayey     SAND,      trace
+                                                               calcium         carbonate
+                                                               stringers, dry.
+
+ 4–8     (Caliche)                                             Weakly      to      strongly 50/3" – 50/1"
+                                                               cemented            caliche
+                                                               horizon;       interbedded
+                                                               stage II–III pedogenic
+                                                               carbonate;           drilling
+                                                               response           variable,
+                                                               occasional auger refusal.
+ Depth    USCS                                               Description               Typical SPT N (bpf)
+ Below
+ Grade
+ (ft)
+
+ 8 – 20   SM                                                 Dense to very dense silty 35 – 60+
+                                                             fine to coarse SAND with
+                                                             gravel; scattered cobbles;
+                                                             damp, weakly cemented.
+
+ 20   – SM / SP-SM                                           Very dense silty SAND to 50/6" or greater
+ 30                                                          poorly graded SAND with
+                                                             silt and gravel, damp.
+
+
+Groundwater was not encountered in any boring to the maximum depth explored (30 feet). Historic and
+regional data indicate that groundwater is not anticipated to be encountered during construction of the proposed
+improvements.
+
+
+
+                                    4. Laboratory Testing Summary
+
+Selected samples recovered from the borings were transported to Bighorn Geosciences' Las Vegas laboratory
+for testing. Testing was performed in general accordance with the referenced ASTM standards. Complete
+results are tabulated in Appendix B.
+
+
+
+4.1 Moisture Content and Dry Density (ASTM D2216, D2937)
+
+In-situ moisture contents ranged from 2.3% to 8.9% (average 4.7%). Dry densities from ring samples of the
+near-surface native soils ranged from 96.4 to 112.8 pcf.
+
+
+
+4.2 Modified Proctor Compaction (ASTM D1557)
+
+Three bulk samples of representative near-surface native soil were tested. Maximum dry densities ranged from
+122.5 to 128.1 pcf at optimum moisture contents of 8.5% to 10.2%.
+
+
+
+4.3 Grain-Size Analysis and Atterberg Limits (ASTM D6913, D7928, D4318)
+
+Sixteen samples were tested. Fines content (passing No. 200 sieve) ranged from 12% to 34%. Atterberg limits
+testing on the more fine-grained samples returned LL = 20–26, PI = NP – 6, classifying the fines as non-plastic
+to low plasticity.
+
+
+
+4.4 Expansion Index (ASTM D4829)
+
+Four samples of the fine-grained near-surface soils were tested. Expansion Indices ranged from EI = 4 to EI =
+18 (average EI = 11). Per ASTM D4829/IBC Table 1803.5.3, the surficial soils are classified as very low to low
+expansion potential. Special design provisions for expansive soils are not required.
+4.5 Corrosivity Screening
+
+Four bulk samples were tested for corrosivity parameters. Results are summarized below.
+
+ Param     Method                                                 Range                        Classification
+ eter
+
+ Solubl    Ca-Test                                                180 – 620 ppm                Negligible to moderate
+ e                                                                                             exposure to concrete
+ sulfate
+ (SO4)
+
+ Solubl Ca-Test                                                   90 – 310 ppm                 Low
+ e chlori
+ de (Cl)
+
+ Minimu Ca-Test                                                   950 – 2,400 ohm-cm           Moderately corrosive to
+ m resis                                                                                       buried ferrous metals
+ tivity
+
+ pH        Ca-Test                                                7.6 – 8.4                    Slightly alkaline
+
+
+Recommendations for concrete mix design and corrosion protection are provided in Section 6.
+
+
+
+                                              5. Infiltration Testing
+
+
+5.1 Test Locations and Methods
+
+Six (6) surface/near-surface infiltration tests, designated INF-1 through INF-6, were performed at proposed
+detention/retention basin locations. Testing was performed using the double-ring infiltrometer method (ASTM
+D3385) at the anticipated basin-invert elevation, following removal of loose surficial materials and pre-soaking to
+establish steady-state conditions. Where an indurated caliche crust was present at the intended test depth, a
+test pit was excavated 12 inches into the underlying granular material and testing was performed on the
+exposed sand layer, with a supplemental test performed on the caliche itself for comparison.
+
+
+
+5.2 Results
+
+ Test                   Approx. Location         Depth of Test (ft bgs)   Test Medium              Steady-State    Rate
+                                                                                                   (in/hr)
+
+ INF-1                  Phase 1 basin (NW)       3.5                      Silty sand (SM)          4.6
+
+ INF-2                  Phase 1 basin (NE)       4.0                      Silty sand (SM)          6.2
+
+ INF-3                  Phase       2      basin 5.5                      Silty   sand      below 3.1
+                        (central)                                         caliche
+
+ INF-4                  Phase 2 basin, on 4.5                             Indurated caliche        0.2
+                        caliche
+
+ INF-5                  Phase 3 basin (SE)       4.0                      Silty sand (SM)          2.4
+
+ INF-6                  Phase 3 basin (SW)       3.5                      Silty sand (SM)          1.8
+5.3 Interpretation
+
+Measured infiltration rates in the shallow silty sand horizon (1.8 to 6.2 in/hr) are considered favorable for basin
+infiltration and would support surface retention/infiltration basin design where the basin invert is established
+either above the caliche horizon or where any indurated caliche crust encountered at the invert is
+over-excavated (typically 12 to 24 inches) and replaced with clean, well-graded select granular material
+(sand-and-gravel mixture with less than 10% fines).
+
+Cemented caliche encountered at INF-4 is largely impermeable (0.2 in/hr) and is a limiting layer where present
+at the invert. For final drainage design, we recommend a factor of safety of 2 applied to the field-measured
+infiltration rate consistent with Clark County Regional Flood Control District guidance for infiltration-supported
+detention/retention.
+
+Complete infiltration test data sheets are provided in Appendix C.
+
+
+
+                                   6. Engineering Recommendations
+
+
+6.1 General
+
+The site is considered suitable for the proposed single-family residential development from a geotechnical
+standpoint provided the recommendations contained herein are incorporated into project design and
+construction.
+
+
+
+6.2 Site Preparation and Earthwork
+
+    Strip and remove all surface vegetation, root mats, debris and any topsoil pockets. Anticipated stripping
+    depth is generally less than 6 inches across the site.
+    Following stripping, the exposed subgrade shall be scarified to a depth of 8 inches, moisture-conditioned to
+    within ±2% of optimum moisture content, and compacted to a minimum of 95% of the maximum dry density
+    determined by ASTM D1557.
+    Engineered fill shall be placed in lifts not exceeding 8 inches loose thickness, moisture-conditioned, and
+    compacted to a minimum of 95% of the ASTM D1557 maximum dry density.
+    On-site native soils, free of oversized materials (particles greater than 4 inches in maximum dimension) and
+    organics, are suitable for reuse as engineered fill.
+    Over-excavation of localized caliche crust may be required at grade transitions to establish a uniform
+    subgrade support condition, particularly under building pads and pavements. Where cuts expose caliche
+    within 12 inches of finished subgrade, we recommend over-excavation to at least 24 inches below finished
+    subgrade and replacement with properly compacted engineered fill.
+
+
+6.3 Foundation Recommendations
+
+Conventional continuous and isolated spread footings founded on a minimum of 24 inches of properly
+compacted engineered fill, or on native soils prepared as described above, are recommended for support of the
+single-family residential structures.
+    • Allowable bearing pressure: 2,500 psf for dead-plus-live loads, increaseable by one-third for transient
+    loads (wind, seismic).
+    • Minimum footing width: 12 inches (continuous), 24 inches (isolated).
+    • Minimum embedment: 18 inches below lowest adjacent finished grade.
+    • Estimated total settlement: less than 1 inch; differential settlement less than ½ inch between adjacent
+    footings.
+    • Lateral resistance: coefficient of friction µ = 0.40 between footing base and compacted engineered fill;
+    allowable passive equivalent fluid pressure = 300 pcf against footing sides and grade beams, neglecting the
+    upper 12 inches.
+
+Because the surficial soils are non-expansive (Section 4.4), post-tensioned slab-on-ground foundations are not
+required from an expansion standpoint but may be selected at the structural engineer's option.
+
+
+
+6.4 Pavement Section Recommendations
+
+Traffic Index (TI) values were selected in consultation with the project civil engineer for two anticipated service
+classifications. Recommended pavement section designs are based on an assumed R-value of 40 for the
+compacted subgrade native soils, subject to verification by R-value testing (ASTM D2844) prior to paving.
+
+Light-Duty Residential Streets (TI ≤ 5.0):
+
+ Layer                        Thickness
+
+ Asphalt   concrete   surface 3.0 in
+ course
+
+ Type II aggregate base       6.0 in
+
+ Compacted subgrade (95% —
+ D1557, upper 8 in)
+
+
+Heavy-Duty Collector Streets (TI = 6.0 – 6.5):
+
+ Layer                        Thickness
+
+ Asphalt   concrete   surface 4.0 in
+ course
+
+ Type II aggregate base       8.0 in
+
+ Compacted subgrade (95% —
+ D1557, upper 12 in)
+
+
+Aggregate base shall meet Clark County Area Uniform Standard Specifications requirements for Type II base
+course. Asphalt concrete shall meet PG 64-22 binder requirements. Rigid pavement (Portland cement concrete)
+at bus pads, driveway aprons, and dumpster pads is recommended at 6.0 inches of PCC over 4.0 inches of
+aggregate base.
+
+
+
+6.5 Retaining Wall and Below-Grade Elements
+For design of any retaining walls or below-grade elements, we recommend the following equivalent fluid
+pressures against level backfill of on-site or imported granular material:
+
+    • Active condition: 35 pcf
+    • At-rest condition: 55 pcf
+    • Passive resistance: 300 pcf
+    • Coefficient of friction (base): 0.40
+
+Provisions for wall drainage (perforated pipe with filter aggregate) are recommended.
+
+
+
+6.6 Dust Control Considerations
+
+Site soils are silty and fine-grained enough at surface to be readily airborne under wind and construction traffic.
+In accordance with Clark County Department of Air Quality (DAQ) requirements and applicable regulations for
+construction activity disturbing more than one-quarter acre:
+
+    • The Contractor shall obtain a Dust Control Permit prior to any earth-disturbing activity.
+    • A written Dust Control Plan shall be maintained on site and shall be implemented at all times.
+    • Application of water and/or approved chemical stabilizers to disturbed areas, haul roads, and stockpiles is
+    required. Application frequency shall be sufficient to maintain visible moisture and prevent visible fugitive
+    dust emissions.
+    • Trackout onto Rainbow Boulevard and Windmill Lane shall be prevented by wheel-wash or gravel pad at
+    exits and by daily street sweeping as required.
+    • Wind speeds in excess of 25 mph shall trigger cessation of dust-generating activities per DAQ.
+
+
+6.7 Corrosion Protection
+
+Based on the corrosivity screening (Section 4.5), the following provisions are recommended:
+
+    • Cement type for buried concrete: Type II modified Portland cement is recommended; where localized
+    sulfate concentrations exceed 1,000 ppm during construction, Type V should be substituted.
+    Water-cementitious ratio ≤ 0.45.
+    • Buried ferrous metal (steel pipe, ductile iron): bonded dielectric coating (polyethylene wrap or
+    fusion-bonded epoxy) is recommended. Cathodic protection is not required based on the measured
+    resistivity values but may be considered as a redundant measure for critical mains.
+    • Copper: direct-buried copper (electrical grounding, service laterals) shall be tinned or PVC-jacketed.
+    • Reinforcing steel: standard concrete cover per ACI is adequate; epoxy-coated rebar is not required.
+
+
+6.8 Seismic Design Parameters
+
+The site is located in a region of moderate seismic hazard. In accordance with 2018 IBC and ASCE 7-16, and
+based on the site's shear-wave velocity indicators from the field data, the following parameters are
+recommended:
+ Parameter                    Value
+
+ Site Class                   D (default)
+
+ Mapped MCER Ss               0.601 g
+
+ Mapped MCER S1               0.192 g
+
+ Fa                           1.320
+
+ Fv                           2.032
+
+ SMS                          0.793 g
+
+ SM1                          0.390 g
+
+ SDS                          0.529 g
+
+ SD1                          0.260 g
+
+
+Liquefaction is not a design consideration in view of the absence of shallow groundwater and the density of the
+granular deposits below the caliche horizon.
+
+
+
+                                      7. Boring Location Plan (Figure 2)
+
+Figure 2 is a plan view of the 140-acre site drawn to a scale of 1" = 200 feet, showing the property boundary,
+existing topography (2-foot contours), Rainbow Boulevard and Windmill Lane rights-of-way, and the tentative
+phase boundaries as provided by the project civil engineer. The three phase areas are outlined in bold and
+labeled:
+
+      • PHASE 1 — northern approximately 45 acres, boundary shown as a heavy dashed line separating Phase
+      1 from Phase 2.
+      • PHASE 2 — central approximately 55 acres, boundary shown as a heavy dashed line separating Phase 2
+      from Phase 3.
+      • PHASE 3 — southern approximately 40 acres, extending to Windmill Lane.
+
+Boring locations BH-01 through BH-24 are plotted with a solid circle symbol and label; infiltration test locations
+INF-1 through INF-6 are plotted with an open triangle symbol and label. A north arrow, scale bar, legend, and
+title block appear at the lower right. The distribution places approximately eight borings within each phase
+boundary as summarized in Section 3.1.
+
+The figure is provided in Appendix D at half-size (11" × 17") and full-size (24" × 36").
+
+
+
+                                                 8. Limitations
+
+This report has been prepared for the exclusive use of Callaway Land Partners and their design consultants for
+the specifically identified Desert Sage Ranch project. The conclusions and recommendations presented herein
+are based on data collected at the locations and to the depths indicated on the boring logs and on interpretations
+of that data by the undersigned. Subsurface conditions between and beyond the borings may differ from those
+encountered in the borings. If variations are encountered during construction, Bighorn Geosciences shall be
+notified so that recommendations may be reviewed and, if necessary, revised.
+The recommendations herein assume that Bighorn Geosciences will be retained to perform observation and
+testing during earthwork, foundation and pavement construction. If a different firm is retained for construction
+observation, this office should be provided the opportunity to review the qualifications of the substitute and to
+confirm interpretation of these recommendations.
+
+This report does not address the presence or absence of hazardous or regulated materials in the soil, rock,
+surface water, groundwater or air at or in the vicinity of the site. Environmental services may be provided under
+separate contract.
+
+The scope of services did not include the identification of biological resources, archaeological resources, or the
+assessment of unusual conditions such as underground man-made features, buried storage tanks, or utilities
+beneath the ground surface.
+
+
+
+                                                 9. Appendices
+
+
+Appendix A — Boring Logs BH-01 through BH-24
+
+Individual boring logs are provided on standard 8½" × 11" sheets. Each log presents graphic soil column, USCS
+classification, sample type and recovery, SPT N-value with hammer efficiency correction, laboratory test
+cross-references, groundwater observations, and drilling remarks. A representative summary of key horizon
+depths is provided below.
+
+ Boring             Phase Area         Total Depth (ft)   Depth to Top of Caliche Thickness Groundwater
+                                                          Caliche (ft)    (ft)
+
+ BH-01              Phase 1            30.0               5.5               2.5                Not encountered
+
+ BH-02              Phase 1            30.0               6.0               3.0                Not encountered
+
+ BH-03              Phase 1            25.0               4.5               2.0                Not encountered
+
+ BH-04              Phase 1            30.0               5.5               4.0 (refusal)      Not encountered
+
+ BH-05              Phase 1            25.0               7.0               2.5                Not encountered
+
+ BH-06              Phase 1            30.0               6.5               2.0                Not encountered
+
+ BH-07              Phase 1            21.5               5.0               3.5                Not encountered
+
+ BH-08              Phase 1            25.0               6.0               2.5                Not encountered
+
+ BH-09              Phase 2            30.0               7.0               2.0                Not encountered
+
+ BH-10              Phase 2            30.0               5.5               3.5                Not encountered
+
+ BH-11              Phase 2            30.0               4.0               3.5 (refusal)      Not encountered
+
+ BH-12              Phase 2            25.0               6.5               2.5                Not encountered
+
+ BH-13              Phase 2            30.0               7.5               2.0                Not encountered
+
+ BH-14              Phase 2            30.0               5.5               3.5 (refusal)      Not encountered
+
+ BH-15              Phase 2            25.0               6.0               2.5                Not encountered
+
+ BH-16              Phase 2            25.0               5.5               3.0                Not encountered
+
+ BH-17              Phase 3            30.0               7.0               2.0                Not encountered
+ Boring             Phase Area          Total Depth (ft)   Depth to Top of Caliche Thickness Groundwater
+                                                           Caliche (ft)    (ft)
+
+ BH-18              Phase 3             30.0               6.0              2.5                 Not encountered
+
+ BH-19              Phase 3             25.0               5.0              3.0                 Not encountered
+
+ BH-20              Phase 3             30.0               4.5              4.0 (refusal)       Not encountered
+
+ BH-21              Phase 3             25.0               6.5              2.0                 Not encountered
+
+ BH-22              Phase 3             30.0               8.0              2.0                 Not encountered
+
+ BH-23              Phase 3             25.0               7.5              1.5                 Not encountered
+
+ BH-24              Phase 3             21.5               6.0              2.5                 Not encountered
+
+
+
+
+Appendix B — Laboratory Test Results
+
+Summary tabulations of moisture-density, sieve analysis, Atterberg limits, expansion index, modified Proctor,
+and corrosivity results are included on Bighorn Geosciences standard laboratory data sheets, each signed by
+the responsible laboratory technician and reviewed by the project engineer.
+
+Highlights:
+
+ Test     Sample Source                                                                     Result
+
+ ASTM BH-06 @ 2–4 ft                                                                        γd,max = 124.8 pcf;
+ D1557                                                                                      wopt = 9.4%
+ – Sam
+ ple 1
+
+ ASTM BH-13 @ 2–4 ft                                                                        γd,max = 122.5 pcf;
+ D1557                                                                                      wopt = 10.2%
+ – Sam
+ ple 2
+
+ ASTM BH-21 @ 2–4 ft                                                                        γd,max = 128.1 pcf;
+ D1557                                                                                      wopt = 8.5%
+ – Sam
+ ple 3
+
+ ASTM     BH-03, BH-11, BH-18, BH-24 (0–4 ft)                                               EI = 4, 18, 9, 12
+ D4829
+ – EI
+
+ Corrosi BH-05 @ 2–4 ft                                                                     SO4 = 180 ppm; Cl =
+ vity – S                                                                                   90 ppm; ρmin = 2,400
+ ample                                                                                      Ω·cm; pH = 7.6
+ A
+
+ Corrosi BH-12 @ 2–4 ft                                                                     SO4 = 340 ppm; Cl =
+ vity – S                                                                                   150 ppm; ρmin =
+ ample                                                                                      1,700 Ω·cm; pH = 7.9
+ B
+
+ Corrosi BH-17 @ 2–4 ft                                                                     SO4 = 620 ppm; Cl =
+ vity – S                                                                                   310 ppm; ρmin = 950
+ ample                                                                                      Ω·cm; pH = 8.4
+ C
+ Test    Sample Source                                                                Result
+
+ Corrosi BH-22 @ 2–4 ft                                                               SO4 = 260 ppm; Cl =
+ vity – S                                                                             110 ppm; ρmin =
+ ample                                                                                2,100 Ω·cm; pH = 7.8
+ D
+
+
+
+
+Appendix C — Infiltration Test Data Sheets
+
+Six field data sheets (one per test) are attached. Each sheet documents the double-ring apparatus, ambient
+conditions, pre-soak volume, incremental infiltration readings over the test duration, and the computed
+steady-state rate. Summary results are as tabulated in Section 5.2.
+
+
+
+Appendix D — Figures
+
+    • Figure 1 — Site Vicinity Map (1" = 2,000 ft)
+    • Figure 2 — Boring Location Plan with Phase Boundaries (1" = 200 ft; Phase 1, Phase 2 and Phase 3
+    labeled)
+    • Figure 3 — Generalized Subsurface Profile A–A' (north–south)
+    • Figure 4 — Generalized Subsurface Profile B–B' (east–west)
+    • Figure 5 — Recommended Pavement Sections (details)
+
+
+End of Report — BGI-2021-1147, 10/22/2021
+

@@ -1,0 +1,92 @@
+KELBROOK GEOTECHNICAL, INC.
+Appendix A — Boring Logs & Groundwater Monitoring
+KGI-2024-0417 — Birchwood Village Package A Prepared by Thomas Kilbray, Geotechnical Field Technician
+Page 8
+BORING LOG — B-05
+Project
+Birchwood Village Package A — KGI-2024-0417
+Location
+Block B, west edge
+Ground Surface Elevation
+El. 738.5 ft
+Total Depth
+75 ft (Total Depth El. 663.5 ft)
+Date Drilled
+11/08/2024 – 11/09/2024
+Drilling Method
+4¼-in ID HSA to El. 720; mud-rotary below
+Hammer
+140-lb automatic, ASTM D1586
+Water Level on Drilling
+Seepage from thin SP-SM interval near surface at El. 741.9; artesian rise on aquifer
+penetration to El. 738.1
+Logged By
+Thomas Kilbray, Geotechnical Field Technician
+Depth (ft)
+Elev (ft)
+Sample
+N (bpf)
+W (%)
+USCS
+Description
+0.0–0.8
+738.5–737.7
+—
+—
+—
+—
+Topsoil, ~0.8 ft, silty topsoil with roots
+0.8–2.5
+737.7–736.0
+S-1
+8
+25
+CL
+Top of clay ~El. 738.0; stiff
+2.5–7.5
+736.0–731.0
+S-2, S-3
+9, 10
+26, 27
+CL
+CL clay aquitard; stiff
+7.5–12.5
+731.0–726.0
+S-4
+10
+27
+CL
+CL; stiff
+12.5–17.5
+726.0–721.0
+S-5
+12
+26
+CL
+CL; stiff
+17.5–18.5
+721.0–720.0
+S-6
+13
+25
+CL
+Base of clay El. 720.0
+18.5–25.0
+720.0–713.5
+S-7
+REF
+8
+SW-GW
+SW-GW dense sand and gravel
+25.0–75.0
+713.5–663.5
+S-8 to
+S-16
+REF
+5–9
+SW-GW
+SW-GW; N ≥ 50/6 in throughout; drilling terminated 75
+ft
+Instrumentation: None. Borehole grouted from bottom to grade with cement-bentonite grout. (Note: no piezometer
+completed at B-05; shallow-aquifer coverage at Block B is provided via the deep-piezometer array in combination with
+visual observation of the phreatic surface.)

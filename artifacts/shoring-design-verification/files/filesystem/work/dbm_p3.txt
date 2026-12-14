@@ -1,0 +1,68 @@
+Calloway Braddock Structural Engineers, LLC
+CB-DBM-001  Rev.2  |  11/14/2025
+Design Basis Memorandum — Birchwood Village Expansion, Package A
+Page 3
+Parameter
+Value
+Confined aquifer (SW-GW)
+Below El. 720.0, γ = 130 pcf
+The design water table El. 742.0 ft 
+two deep piezometers between 11/22/2024 and the date of Rev.2 issue, with shallow water levels in the range El.
+741.6 to El. 742.4 and deep piezometer readings in the range El. 737.7 to El. 738.3 confirming the confined head
+at El. 738.0.
+The Block B footprint is a former surface-drainage low; engineered fill has been placed from El. 738.0 up to El.
+750.0 to restore working grade. The full 12 ft of fill acts as a permanent surcharge on the underlying clay for
+settlement and downdrag purposes.
+4. GRAVITY LOADS
+4.1 Dead Loads (self-weight of permanent construction)
+Self-weight of concrete taken as 150 pcf (reinforced normal-weight); structural steel per AISC Manual weights;
+masonry per architectural spec. Specific superimposed dead-load allowances at podium and typical floors:
+Element
+Dead Load
+Reinforced concrete (normal weight)
+150 pcf
+Basement mat self-weight (3.0 ft thickness)
+450 psf
+Basement floor topping (finish and lightweight setting bed)
+50 psf
+Basement superimposed permanent load (mechanical fits, partitions, ceiling)
+200 psf
+Podium slab superimposed dead (topping, MEP, ceilings)
+30 psf
+Typical housing floor superimposed dead
+20 psf
+Roof superimposed dead (membrane, insulation, ballast)
+15 psf
+Exterior cladding allowance (unit masonry veneer with rainscreen)
+55 psf of wall area
+4.2 Live Loads (ASCE 7-16 Table 4.3-1)
+Occupancy / Element
+Uniform Live Load
+Concentrated
+Residential (dormitory, private rooms and corridors serving them)
+40 psf
+—
+Corridors above first floor (public)
+80 psf
+—
+First-floor lobbies and public corridors
+100 psf
+—
+Podium — assembly / commons and access corridors
+100 psf
+—
+Basement mechanical rooms
+150 psf
+—
+Basement general storage and back-of-house
+125 psf
+—
+Stairs and exit ways
+100 psf
+300 lb
+Roof (ordinary flat, not accessible for assembly)
+20 psf
+—
+Live load reduction has been applied per ASCE 7-16 §4.7 where permitted; live loads on assembly floors and
+roof snow are not reduced.
+is based on 12 monitoring readings taken across three shallow standpipes and

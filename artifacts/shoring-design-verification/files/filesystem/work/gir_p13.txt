@@ -1,0 +1,72 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 12
+The interpretation is that the clay aquitard is normally-consolidated: σ'p exceeds σ'0 by only about 50 psf, well
+within the experimental scatter of the Casagrande method. Any net stress increase applied at the top of the clay
+of more than a few tens of psf will exceed σ'p at some depth within the layer and will produce virgin
+compression along the Cc slope, not recompression along the Cr slope. This has direct consequences for both
+the settlement of shallow foundations founded above the clay (see Section 8.1) and the downdrag imposed on
+deep foundations passing through the clay after fill placement (see Section 8.3).
+The full Vantree laboratory report — including individual e-log p' plots, compression- and recompression-index
+construction, and time-consolidation curves for coefficient of consolidation estimation — is provided as a
+separate deliverable (Consolidation Test Data D2435 spreadsheet), which is cross-referenced in the appendix
+section of this report.
+6.  SUBSURFACE CONDITIONS
+6.1  Generalized Soil Profile
+The subsurface profile below the Package A site is generalized as three principal strata, described from ground
+surface downward. Elevations are given in the site coordinate datum used on the design drawings.
+Table 6-1 — Generalized Subsurface Profile
+Stratum
+USCS
+Top El. (ft)
+Bottom El. (ft)
+Thickness
+(ft)
+Unit
+Weight γ
+(pcf)
+Description
+1 — Upper Sand
+SP-SM
+~750.0 (A, C) /
+~738.0 (B)
+738.0
+0 to 12
+118 Medium-dense poorly-graded sand
+with silt
+2 — Compressible
+Clay Aquitard
+CL
+738.0
+720.0
+18
+120
+Normally-consolidated,
+medium-plasticity, low-permeability
+lean clay
+3 — Dense Sand &
+Gravel Aquifer
+SW-GW
+720.0
+> El. 660.0 (not
+encountered)
+> 60
+130 Very dense well-graded sand and
+gravel; confined by Stratum 2
+6.2  Stratum 1 — Upper Sand (SP-SM)
+Stratum 1 is a medium-dense poorly-graded sand with silt (SP-SM), extending from existing grade down to
+El. 738.0. Because existing ground varies across the site, the thickness of this stratum ranges from essentially
+0 ft beneath the low-lying Block B footprint (where the natural top of the clay is at existing grade beneath a thin
+topsoil mantle) to approximately 12 ft beneath Blocks A and C. Total unit weight of the SP-SM is taken as
+118 pcf. SPT N-values in the SP-SM range from N = 12 to N = 28, indicating medium-dense to dense material.
+Fines content (passing No. 200 sieve) is on the order of 8 to 12 percent. Permeability is moderate; the stratum
+hosts the shallow phreatic groundwater regime (see Section 7).
+6.3  Stratum 2 — Compressible Clay Aquitard (CL)
+Stratum 2 is an 18-ft-thick lean clay of medium plasticity (CL), extending from El. 738.0 down to El. 720.0. It
+is normally-consolidated (OCR ≈ 1) and is the compressible clay stratum that governs long-term settlement of
+any shallow foundation founded above it and downdrag load on any deep foundation driven through it. Total
+unit weight is 120 pcf. Consolidation parameters reported in Table 5-1 are used for all settlement and downdrag
+analyses.
+The stratum was continuous across all nine borings; no laterally interbedded sand seams of engineering
+significance were logged. Permeability, from consolidation-test time-curves, is on the order of 10−8 cm/s — low

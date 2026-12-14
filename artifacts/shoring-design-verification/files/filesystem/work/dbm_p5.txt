@@ -1,0 +1,48 @@
+Calloway Braddock Structural Engineers, LLC
+CB-DBM-001  Rev.2  |  11/14/2025
+Design Basis Memorandum — Birchwood Village Expansion, Package A
+Page 5
+Parameter
+Value
+Mapped short-period response acceleration Ss
+0.164 g
+Mapped 1-s response acceleration S1
+0.061 g
+Site Class (from geotech report §5)
+D — stiff soil (default)
+Short-period site coefficient Fa
+1.60
+1-s site coefficient Fv
+2.40
+MCER short-period spectral acceleration SMS = Fa·Ss
+0.262 g
+MCER 1-s spectral acceleration SM1 = Fv·S1
+0.146 g
+Design short-period response acceleration SDS = 2/3·SMS
+0.175 g
+Design 1-s response acceleration SD1 = 2/3·SM1
+0.098 g
+Risk Category
+III
+Seismic Importance Factor Ie
+1.25
+Seismic Design Category (governed by Table 11.6-1 and 11.6-2)
+B
+Because SDS = 0.175g and Risk Category III places the structure in SDC B, the Equivalent Lateral Force
+procedure (§12.8) is used. Response modification and system parameters:
+• Blocks A, B, C above podium: Ordinary Reinforced Concrete Shear Walls in bearing-wall system (Table
+12.2-1 line B.4): R = 4, Ω0 = 2.5, Cd = 4, height limit satisfied.
+• Podium and below-podium diaphragms: two-stage analysis (§12.2.3.2) is not used; the podium is designed
+as a rigid transfer diaphragm with amplified in-plane demands per §12.10.
+Redundancy factor ρ = 1.0 (§12.3.4.2 permits ρ = 1.0 for structures assigned to SDC B). Accidental torsion
+(§12.8.4.2) applied. P-delta effects checked per §12.8.7.
+Where wind governs over seismic on the MWFRS, wind controls; seismic detailing per Chapter 14 of ACI
+318-19 (ordinary shear walls) is nonetheless applied at all concrete shear walls.
+5.3 Lateral Earth and Groundwater Pressure
+• At-rest lateral earth pressure coefficient K0 = 0.50 (drained, level backfill).
+• Full hydrostatic pressure is applied to basement walls below El. 742.0 with unit weight of water = 62.4 pcf.
+• Surcharge from vehicular traffic at grade taken as an equivalent 2 ft of soil per §3.2 of the geotechnical
+report.
+• The Block B plant-room excavation is bounded by temporary shoring designed by a delegated engineer
+ 
+(Kesterline Engineering, PC).

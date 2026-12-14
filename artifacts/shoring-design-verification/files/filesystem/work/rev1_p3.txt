@@ -1,0 +1,70 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 3
+SECTION 1 — DESIGN BASIS
+1.1 General
+These calculations establish the design of the temporary support of excavation for the deep plant-room excavation
+planned beneath Block B of Package A of the Birchwood Village Expansion Program. The excavation is a
+rectangular pit approximately 68 ft × 44 ft in plan, cut into the podium footprint east of the shared Block A/B
+basement. Excavation commences from a working grade at El. 750.0 and terminates at a plant-room subgrade at
+El. 726.0, a total excavated depth of 24 ft.
+The temporary works described herein are the Contractor's means and methods and are supplied by delegated
+1.2 Selected System
+A driven steel sheet-pile wall, restrained by a single row of pre-stressed tieback anchors installed near the top of
+the excavation, has been selected as the support system. The rationale is:
+• (a) The excavation is deeper than would be economically supported by a cantilever wall;
+• (b) A single-level tied wall provides adequate stiffness for the 24 ft depth without a soldier-pile / lagging
+system, and drives to competent stratigraphy without an oversized toe;
+• (c) A continuous sheet-pile section provides a substantially closed perimeter and does not rely on open-face
+lagging.
+Timber lagging with soldier piles was evaluated and rejected for this reason.
+1.3 Geometry — Adopted Design Values
+Parameter
+Symbol
+Value
+Reference
+Working grade (behind wall)
+Elev_wg
+El. 750.0 ft
+Plant-room subgrade (inside wall)
+Elev_sg
+El. 726.0 ft
+Total excavated depth
+H
+24 ft
+Elev_wg − Elev_sg
+Sheet-pile tip (toe) elevation
+Elev_toe
+El. 722.0 ft
+Design adopted herein
+Sheet-pile total length (cutoff El. 750.0 to toe)
+L_sp
+28 ft
+(750.0 − 722.0)
+Embedment below subgrade
+D
+4 ft
+(726.0 − 722.0)
+Tieback anchor row elevation
+Elev_tb
+El. 745.5 ft
+Design adopted herein
+Excavation plan dimensions
+—
+68 ft × 44 ft
+The sheet-pile toe at El. 722.0 lies within the CL clay aquitard described in Section 3, and above the top of the
+underlying dense sand and gravel stratum. The wall is therefore driven and toed entirely within cohesive
+stratigraphy.
+1.4 Design Codes and References
+• IBC 2021 (Ohio Building Code adoption) — general design requirements;
+• AISC 360-16 — structural steel design of sheet-pile section;
+• U.S. Steel Sheet Piling Design Manual (1984 ed.) and USACE EM 1110-2-2504 — sheet-pile wall design
+methodology;
+• FHWA Ground Anchors and Anchored Systems Manual (FHWA-IF-99-015) — tieback design;
+• ASCE 7-16 — construction loads and surcharge.
+1.5 Delegated Design Statement
+design under Article 3.1.B of Specification Section 31 50 00.
+S-101 (Foundation Plan, Rev.4)
+S-101 (Foundation Plan, Rev.4)
+S-101 (Foundation Plan, Rev.4)

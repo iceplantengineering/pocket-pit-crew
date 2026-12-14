@@ -1,0 +1,46 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 17
+Engineer of Record must explicitly compute consolidation settlement of the clay under the stress increase
+q at mid-depth of the clay caused by each governing footing, using the parameters in Table 5-1;
+•  The computed settlement must be reconciled against the total-and-differential settlement tolerances
+specified in the project structural criteria;
+•  If computed settlement exceeds tolerance, footing sizes may be adjusted to reduce the stress increase,
+footings may be combined into a mat, or a deep-foundation alternative may be considered.
+Immediate (elastic) settlement in the upper sand is expected to be modest — on the order of a fraction of an inch
+9.2  Blocks A and B Basement Mat
+A conventional reinforced-concrete mat foundation may be founded within the upper SP-SM sand at the design
+underside elevation beneath Blocks A and B. Bearing capacity of the SP-SM at typical mat footing width is not
+the controlling limit state. Two design conditions require particular attention by the Structural Engineer of
+Record and the Architect of Record:
+1.  Hydrostatic uplift. The design water table El. 742.0 is above the underside of the mat. The Structural
+Engineer of Record must verify that the sum of mat self-weight, superimposed permanent floor and dead
+loads and (where required) tension elements is adequate to resist the hydrostatic uplift pressure, with an
+appropriate factor of safety against buoyancy. The uplift pressure at underside of mat, for design purposes,
+is γw times the head above the underside of the mat.
+2.  Below-grade waterproofing. Because the underside of the mat and the exterior basement walls are
+below the El. 742.0 design water table, the below-grade waterproofing must be selected for the applicable
+hydrostatic head (approximately 7 to 8 ft at the mat wall-joint, greater elsewhere depending on the joint
+elevation). Damp-proofing details and non-hydrostatic waterstops rated only for above-water-table
+conditions are not appropriate for use below the El. 742.0 design water table on this project. The Architect
+of Record’s waterproofing details must be selected accordingly.
+9.3  Block B — Driven Pipe Piles
+Because (a) engineered fill of nominal 12 ft thickness will be placed on the normally-consolidated CL clay
+across the Block B footprint, inducing consolidation of the clay and downdrag on any deep foundation
+subsequently driven through it; (b) column loads at Block B exceed the safe capacity of spread footings on the
+upper SP-SM sand; and (c) settlement of a shallow foundation on the upper sand would be governed by
+consolidation of the underlying clay, deep foundations are recommended at Block B.
+Recommended pile type: Closed-end driven steel pipe piles, driven through the engineered fill, the upper sand,
+and the CL clay to bearing in the dense SW-GW sand and gravel aquifer below El. 720.0. The tip elevation is to
+be selected by the Structural Engineer of Record to develop the required end-bearing resistance and to satisfy
+the geotechnical capacity check at that tip, using conventional static analysis (Meyerhof, Nordlund or
+equivalent method) with an appropriate factor of safety against ultimate axial resistance. Driving will be
+verified with a wave-equation analysis, dynamic testing on the first production pile per block, and pile-driving
+records for every pile.
+downdrag load computed by the neutral-plane method for the clay stratum (and for the engineered fill above it,
+if consolidation of the fill and of the clay is not substantially complete at the time of pile installation). Because
+the engineered fill will be placed shortly before pile driving in the anticipated schedule, and because the
+coefficient of consolidation of the CL clay indicates a primary-consolidation time on the order of years,
+for typical Block C footing sizes.
+Axial demand on the pile must include the anticipated

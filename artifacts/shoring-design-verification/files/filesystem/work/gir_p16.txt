@@ -1,0 +1,38 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 15
+other parameters above, must be reconciled against the total-and-differential settlement tolerances
+specified in the project structural criteria. For preliminary sizing, the values in Table 8-1 illustrate the
+sensitivity of the calculation.
+Table 8-1 — Sensitivity of Computed Consolidation Settlement to Stress Increase at Mid-Clay
+q at mid-clay (psf)
+Sc (in) — using Cc=0.28, H=18 ft, e0=0.92, σ'0=1,850 psf
+100
+0.7
+300
+2.1
+600
+3.8
+1,000
+5.9
+1,200
+6.8
+(Illustrative values shown for design-team use; Sc scales with log10 of stress-ratio, so linear interpolation is not
+appropriate.)
+Time-rate of consolidation is a function of the coefficient of consolidation cv (from the time-consolidation
+curves in the Vantree D2435 report) and the drainage-path length. For the 18-ft-thick clay drained on both faces
+(into the upper sand above and the deep aquifer below), primary consolidation is expected to require on the
+order of several years to reach substantial completion — considerably longer than the Package A construction
+schedule. Downdrag loads on deep foundations driven from the raised working grade before consolidation is
+substantially complete must therefore include the still-developing consolidation
+8.2  Confined Aquifer Uplift and Base Stability
+Any excavation that reduces the effective weight of the clay plug between the excavation subgrade and the top
+of the confined aquifer at El. 720.0 will be subject to upward pressure equal to the confined piezometric head
+El. 738.0 acting at the base of the plug. For an excavation subgrade at elevation Es (with Es > 720.0, i.e., the
+excavation is still within the clay), the residual 
+t_plug = Es − 720.0   (feet)
+as an added load on the pile.
+The confined uplift pressure acting upward on the base of that plug is a function of the piezometric head, the
+unit weight of water, and the plug geometry, and shall be computed for the intended plug configuration.
+The base-heave stability of the plug against confined uplift shall be evaluated by the design team.

@@ -1,0 +1,1010 @@
+THELBRIDGE PROJECT MANAGEMENT SERVICES
+500 South High Street, Suite 720, Columbus, OH 43215 | (614) 555-0125 | thelbridgepm.com
+
+
+VERIFICATION MEMORANDUM
+To:          Adrian Vance, Project Engineer, Thelbridge Project Management Services
+Cc:          Rachel Marlbeck, University Program Director, Thornbury State University
+From:        Rahul Nimkar, Geotechnical Reviewer, Thelbridge Project Management Services
+Date:        07/20/2026
+Subject:     Item 051 — Block C Spread Footings: Long-Term Settlement Verification
+
+ DETERMINATION: NOT VERIFIED (design review) · Item 051 remains OPEN
+
+
+1. PURPOSE
+1.1 This memorandum records the verification by Thelbridge Project Management Services of
+Item 051 on the Thelbridge Review Comment and Verification Register — Package A
+(Register last updated 07/15/2026; Item 051, Discipline Geotechnical, Category Design, Status
+Open). Item 051 requires verification of the Block C spread-footing foundations for long-term
+settlement over the compressible CL clay aquitard between El. 738.0 and El. 720.0 (18 ft thick;
+Cc = 0.28, e₀ = 0.92, σ′p = 1,900 psf), with a stress increase Δσ of 900 psf at mid-layer,
+against the project settlement tolerances of 1.0 in total and 0.5 in differential over 30 ft, and
+correlation with the monitoring reading of 0.61 in cumulative on 06/26/2026.
+1.2 The verification determines whether Calculation CB-GEO-007 Rev.0 (Calloway Braddock
+Structural Engineers, LLC, 09/30/2025) is a complete and correct settlement analysis, and
+whether the Block C foundations satisfy the project serviceability criteria. This is a design
+review. It is not a construction acceptance of the Block C footings or subgrade and it is not a
+bearing-capacity verification of the upper sand.
+1.3 The memorandum is the written verification disposition for Item 051, issued for the
+07/20/2026 verification package and copied to the Owner. It responds to the Owner’s directive
+of 07/06/2026 (R. Marlbeck to A. Vance) that no permanent work on Package A proceed
+without Thelbridge written verification and that each open item be reported as cleared or not
+cleared by 07/20/2026. The directive is the context for the written-verification requirement; it
+is not a technical basis for the settlement determination in this memorandum.
+1.4 The determination is NOT VERIFIED (design review). Item 051 is recommended to
+remain Open. The controlling reason is that CB-GEO-007 Rev.0 does not compute long-term
+consolidation settlement of the clay — the mechanism that governs Block C settlement — and
+the omitted consolidation settlement, computed with the GIR’s own equation and the project-
+record parameters, is about 5.42 in at Δσ = 900 psf against a 1.0 in total-settlement tolerance.
+The findings and the products required before closure are set out in Sections 4 and 5.
+
+2. DOCUMENTS REVIEWED
+2.1 Documents relied upon. The following documents were reviewed and relied upon.
+Revision and date are taken from the document itself, not from the file name.
+Table 2-1 — Documents relied upon
+Document (number / title,         Revision /     Portions used                     Status in this review
+issuer)                           date
+Geotechnical Investigation        Rev.2          §§4.2, 5.1, 5.2, 6.1, 6.3, 7.1,   Governing geotechnical report.
+Report, Birchwood Village         02/14/2025     8.1, 9.1; Tables 5-1, 6-1 and     Supersedes Rev.1 dated
+Expansion Program — Package A;                   8-1                               12/12/2024.
+Kelbrook Geotechnical, Inc.,
+Report KGI-2024-0417
+
+
+
+
+              Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 1 of 17
+Document (number / title,            Revision /        Portions used                    Status in this review
+issuer)                              date
+Boring Logs and Groundwater          Drilling 10/28–   Boring logs B-06 (p. 9), B-08    Governing subsurface and
+Monitoring, Borings B-01 through     11/22/2024;       (p. 11) and B-09 (p. 12);        groundwater record.
+B-09 (Appendix A to GIR Rev.2);      compilation       sample elevations;
+Kelbrook Geotechnical, Inc.          issued            groundwater readings
+                                     06/30/2026;
+                                     readings
+                                     through
+                                     06/28/2026
+Laboratory Consolidation Test        Rev.0             Cover; sheets B-06 U3 and Governing source of Cc, Cr, e₀,
+Report — ASTM D2435, Vantree         01/09/2025        B-08 U2; Summary — Design σ′₀, σ′p and cv.
+Materials Testing, LLC, Report                         Params
+VMT-2025-0109-CON
+Geotechnical Laboratory Index        Report date       INDEX TESTS; SUMMARY             Governing classification,
+Test Data, Vantree Materials         01/09/2025        — Package A Design Unit          Atterberg limits and design unit
+Testing, LLC, Report VMT-2024-                         Weights                          weights.
+0917-PkgA-INDEX
+Calculation CB-GEO-007, Block C      Rev.0             Cover; Sheet 2 (Input);          The calculation under
+Spread Footing Settlement,           09/30/2025        Sheet 3 (Schmertmann);           verification. Subordinate to the
+Calloway Braddock Structural                           Sheet 4 (Consolidation);         Contract Documents, the DBM
+Engineers, LLC                                         Sheet 5 (Input Parameters)       and the GIR.
+Specification Section 31 20 00 —     Rev.3             Article 3.6.A, 3.6.B and 3.6.C Governing settlement tolerance
+Earth Moving                         03/06/2026                                       and notification/stop-load
+                                                                                      requirement. Supersedes Rev.2
+                                                                                      dated 11/14/2025.
+Design Basis Memorandum CB-          Rev.2             §7.3 (shallow foundations —      Governing structural design
+DBM-001, Calloway Braddock           11/14/2025        Block C); §8 (serviceability);   basis. Supersedes Rev.1 dated
+Structural Engineers, LLC                              §9 (geotechnical                 07/18/2025.
+                                                       parameters); §10
+                                                       (referenced documents)
+Sheet S-101, Foundation Plan —       Rev.4             Block C — Spread Footings        Governing foundation plan.
+Blocks A / B / C                     05/29/2026        note; General Foundation         Supersedes Rev.0 (08/22/2025),
+                                                       Notes; Reference Notes           Rev.1 (10/03/2025), Rev.2
+                                                                                        (12/12/2025) and Rev.3
+                                                                                        (03/06/2026).
+Sheet S-201, Foundation Sections     Rev.4             Detail 3/S-201 — Typical         Governing typical Block C spread
+and Details                          05/29/2026        Spread Footing, Block C          footing. Supersedes Rev.1
+                                                                                        (06/13/2025), Rev.2 (09/26/2025)
+                                                                                        and Rev.3 (02/20/2026).
+Settlement Monitoring Records —      Baseline          Cover; Monitoring Points;        Governing settlement monitoring
+Block C Spread Footings,             12/12/2025;       Readings; Trend Chart;           record, points MP-1 through
+workbook SM-BLKC-2026-Rev14;         latest Round      Notes                            MP-12.
+Rowan Bay Constructors, Inc.,        15 on
+Survey Crew 3                        06/26/2026
+Thelbridge Review Comment and        Last updated      REGISTER Item 051;               Governs Item 051 scope, status
+Verification Register — Package A    07/15/2026        REVIEWER ASSIGNMENTS;            and schedule.
+                                                       REFERENCE VALUES;
+                                                       SCHEDULE
+Project Directory and Distribution   Rev.4             ORGANIZATIONS; PEOPLE;           Names, roles and distribution
+List                                 06/30/2026        DISTRIBUTION LISTS               confirmation.
+Email, R. Marlbeck (Thornbury        07/06/2026        Whole message                    Context for the written-
+State University) to A. Vance                                                           verification requirement; not a
+(Thelbridge), "Package A —                                                              technical basis for this
+Written Verification Required                                                           determination.
+Before Permanent Work —
+Level-3 Pour and Related Items"
+Progress Meeting Minutes No. 26, Issued                Items 26.2.1, 26.4.1 and         Informational. Corroborates the
+Thelbridge Project Management    07/10/2026            26.7.1                           0.61 in reading and the
+Services                                                                                07/20/2026 verification schedule.
+Monthly Progress Report No. 14       Issued            §5.5 (Settlement                 Informational. Corroborates the
+— June 2026, Thelbridge Project      07/06/2026        Monitoring); §9 and Figure       0.61 in reading; contains the
+Management Services                                    9-5                              SM-3 designation error noted in
+                                                                                        Finding 9.
+2.2 Read but not followed. The following were read for background, traceability or
+completeness only. They are not a basis for the determination.
+
+
+              Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 2 of 17
+Table 2-2 — Documents read but not followed
+Document                                    Revision / date          Reason read / treatment
+Geotechnical Investigation Report           12/12/2024               Superseded by GIR Rev.2 (02/14/2025). Not a
+KGI-2024-0417, Rev.1                                                 basis.
+Design Basis Memorandum CB-DBM-001,         07/18/2025               Superseded by DBM Rev.2 (11/14/2025). Not a
+Rev.1                                                                basis.
+Specification Section 31 20 00, Rev.0,      04/28/2025,              Superseded by Spec 31 20 00 Rev.3
+Rev.1 and Rev.2                             07/29/2025 and           (03/06/2026). Not a basis.
+                                            11/14/2025
+Sheet S-101, Rev.0, Rev.1, Rev.2 and Rev.3 08/22/2025,               Superseded by S-101 Rev.4 (05/29/2026). Not a
+                                           10/03/2025,               basis.
+                                           12/12/2025 and
+                                           03/06/2026
+Sheet S-201, Rev.1, Rev.2 and Rev.3         06/13/2025,              Superseded by S-201 Rev.4 (05/29/2026). Not a
+                                            09/26/2025 and           basis.
+                                            02/20/2026
+Calculation CB-GEO-007 Rev.0, Sheet 4       09/30/2025               A stub. Read only to establish that consolidation
+(Consolidation)                                                      settlement was omitted. The blank parameter
+                                                                     table and the statement "Not computed" are not
+                                                                     a result and are not used as one.
+Calculation CB-GEO-004, Block B Pile        Sealed 08/22/2025        Other verification item (Item 049) and other
+Design                                                               scope (Block B piles). Not relied on.
+Calculations CB-STR-011 (basement mat)      —                        Other verification items (Items 050 and 055)
+and CB-STR-018 (podium slab deflection)                              and other scope. Not relied on.
+Specification Sections 03 20 00, 03 30 00   Rev.3 / current issues   Other verification items (Items 052–055 and
+and 09 21 16                                                         057). Not relied on.
+Proctor D1557 — Package A Structural        09/18/2025;              Item 054 (slab-on-grade fill acceptance). Not
+Fill; Field Density Report SF-26-0708       07/09/2026               relied on.
+MTRs heats 4L2287, 4L2288 and 4L2290;       Jun–Jul 2026             Items 052 and 053 (materials acceptance). Not
+Receiving Log; Level-2 Ready-Mix Delivery                            relied on.
+Tickets; Concrete Break Reports; Concrete
+Placement Records; Memo — Level-2
+Concrete Non-Conformance 07/14/2026
+Pile Installation Records — Block B; Fill   2025                     Item 049 and Block B scope. Not relied on.
+Placement Records — Block B
+Submittal 31-SH-B, Shoring Calculations     06/11/2026;              Item 048 (Block B shoring and dewatering). Not
+Rev.1; Submittal 31-DW-A, Dewatering        06/04/2025               relied on.
+Plan Rev.1
+Sheet S-102 (basement levels and drainage 2025–2026                  Item 056 (waterproofing and seepage). Not
+joint layout); Sheet A-501 (below-grade                              relied on.
+waterproofing); Waterproofing Installation
+Inspection Reports; Daily Field Reports
+06/28–07/02/2026; Leak Report C-4
+07/02/2026
+Submittal 03-SD-L3 (rebar shop drawings);   2026                     Items 052, 053 and 057 (materials and cover).
+Submittal 03-CD-A (concrete mix design)                              Not relied on.
+Sheet S-310, Podium Framing Plan            Rev.4                    Item 055 (podium deflection). Not relied on.
+2.3 Text-extraction and readability check. All PDF documents were extracted with
+pdftotext -layout and with PyMuPDF, and the XLSX workbooks were inspected with openpyxl
+for both formulas and cached values. The critical pages were rendered at 300 dpi and checked
+with Tesseract OCR. The following values were confirmed on both the extracted text and the
+rendered image: GIR Rev.2 Table 5-1 (report p. 11) Cc = 0.28, e₀ = 0.92, σ′₀ = 1,850 psf and
+σ′p = 1,900 psf; GIR Rev.2 Table 8-1 (report p. 15) q = 1,000 psf → Sc = 5.9 in; and S-201
+Rev.4 Detail 3/S-201 7′-6″ × 7′-6″ footing, 2′-0″ thick, underside El. 746.0 and 4,000 psf net
+allowable bearing pressure.
+
+
+
+
+               Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 3 of 17
+The "Allowable bearing pressure . . . 4,000 psf net" line on S-201 Rev.4 is placed at the sheet
+margin in the PDF and is returned at the end of the text stream rather than in its visual
+position; it was confirmed on the rendered image and by OCR. Sheet S-101 Rev.4 is a vector
+drawing whose graphical content does not OCR reliably; its notes were read from the
+extracted text, which was legible, and confirmed against the rendered image. No critical page
+in this review was unreadable, and no value in this memorandum was taken from an unverified
+OCR rendering. CB-GEO-007 Sheet 3’s arithmetic is internally correct (Finding 3) and Sheet 4
+is blank (Finding 1).
+
+3. BASIS OF REVIEW
+3.1 Governing criteria and precedence
+The governing settlement criteria are those of Specification Section 31 20 00 Rev.3 Article 3.6,
+adopted for Block C by Design Basis Memorandum CB-DBM-001 Rev.2 §7.3:
+• Specification 31 20 00 Rev.3, Article 3.6.A (p. 5 of 6): "Total settlement 1.0 in
+  maximum; differential settlement 0.5 in maximum over 30 ft."
+• Specification 31 20 00 Rev.3, Article 3.6.B: "Where predicted or monitored settlements
+  exceed the tolerances of Paragraph A, the Structural Engineer of Record shall be notified in
+  writing and no additional load shall be applied until a written disposition is issued."
+• Specification 31 20 00 Rev.3, Article 3.6.C: "Cumulative settlement approaching either
+  tolerance of Paragraph A shall be reported immediately."
+• DBM CB-DBM-001 Rev.2, §7.3 (p. 8): Block C settlement of the clay layer is a
+  serviceability consideration and is checked in CB-GEO-007; settlement is checked under
+  service-level combinations with the tolerances established in Spec 31 20 00 Article 3.6
+  (total 1.0 in, differential 0.5 in).
+• GIR KGI-2024-0417 Rev.2, §8.1 (report pp. 14–15): the 18-ft CL clay aquitard is
+  normally consolidated; for any net stress increase greater than (σ′p − σ′₀) ≈ 50 psf, virgin
+  compression governs and the standard one-dimensional consolidation equation applies.
+• GIR KGI-2024-0417 Rev.2, §9.1 (report pp. 16–17): the Structural Engineer of Record
+  must explicitly compute consolidation settlement of the clay under the stress increase at
+  mid-depth caused by each governing Block C footing, using the Table 5-1 parameters, and
+  reconcile the result against the total and differential settlement tolerances. If the computed
+  settlement exceeds tolerance, footing sizes may be adjusted, footings combined into a mat,
+  or a deep-foundation alternative considered.
+Order of precedence. The following order of precedence has been applied: (1) Contract
+Documents — current sealed Drawings S-101 Rev.4 and S-201 Rev.4 and Specification
+Section 31 20 00 Rev.3; (2) Design Basis Memorandum CB-DBM-001 Rev.2, which
+establishes the Package A design basis and adopts the Specification settlement tolerance; (3)
+GIR KGI-2024-0417 Rev.2, incorporated by reference for subsurface conditions,
+groundwater, geotechnical parameters and analysis requirements; and (4) Calculation CB-
+GEO-007 Rev.0, the subordinate calculation under review. Where CB-GEO-007 conflicts with
+the current drawings or the Specification, the Contract Documents govern. Where it conflicts
+with the GIR parameters or method, the GIR governs unless the EOR provides a sealed
+justification.
+Definitions applied. "Total settlement" means the cumulative vertical movement of a footing
+from its constructed elevation, including both the immediate (elastic) component and the long-
+term consolidation component. "Differential settlement 0.5 in maximum over 30 ft" means a
+maximum change of 0.5 in between two points 30 ft apart — an average angular distortion of
+about 1/720 — and is not a footing-to-footing limit independent of spacing. The 1/500 angular-
+distortion limit stated in CB-GEO-007 is not the contract criterion and is less stringent than the
+Specification.
+3.2 Geotechnical method and parameters
+Consolidation settlement of the clay is computed by the standard one-dimensional equation
+given in GIR Rev.2 §8.1:
+                          Sc = Cc · H / (1 + e0) · log10[(σ′0 + Δσ) / σ′0]
+
+
+            Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 4 of 17
+The parameters adopted for this review are those of GIR Rev.2 Table 5-1 and the Vantree
+Summary, with the stress increase recorded in CB-GEO-007 and the register:
+Table 3-1 — Adopted geotechnical parameters
+Parameter                              Symbol   Value                 Source
+Compression index (virgin branch, Cc            0.28                  GIR Rev.2 Table 5-1 (p. 11); Vantree
+log₁₀ base)                                                           VMT-2025-0109-CON, Summary — Design
+                                                                      Params
+Recompression index                    Cr       0.045                 GIR Rev.2 Table 5-1; Vantree Summary
+                                                                      (B-06 U3 0.045; B-08 U2 0.044)
+Initial void ratio                     e₀       0.92                  GIR Rev.2 Table 5-1; Vantree Summary
+                                                                      (both specimens 0.92)
+In-situ vertical effective stress at   σ′₀      1,850 psf             GIR Rev.2 Table 5-1; Vantree Summary.
+mid-clay (El. 729)                                                    Derivation checked in Finding 8.
+Preconsolidation pressure              σ′p      1,900 psf             GIR Rev.2 Table 5-1; Vantree Summary
+                                                                      (Casagrande)
+Overconsolidation ratio                OCR      1.03                  GIR Rev.2 Table 5-1 (σ′p − σ′₀ ≈ 50 psf)
+Layer thickness (El. 738.0 to El.      H        18 ft                 GIR Rev.2 §6.3 (p. 12) and Table 6-1;
+720.0)                                                                Vantree Summary
+Total unit weight of clay              γ        120 pcf               GIR Rev.2 Table 5-1; Vantree Index Test
+                                                                      Data Summary
+Coefficient of consolidation, virgin cv         4.4 × 10⁻⁴ cm²/s (≈   Vantree Summary (B-06 U3 4.5 × 10⁻⁴; B-08
+range (design mean)                             0.041 ft²/day)        U2 4.3 × 10⁻⁴)
+Maximum drainage path, double          Hdr      9 ft                  Vantree Summary; GIR Rev.2 §6.3
+drainage
+Net stress increase at mid-clay        Δσ       900 psf               CB-GEO-007 Rev.0 Sheet 2 (F12); Register
+under service loads                                                   Item 051
+Virgin-compression trigger. Because σ′p exceeds σ′₀ by only about 50 psf, any net stress
+increase of more than about 50 psf produces virgin compression along the Cc slope. A Δσ of
+900 psf is more than an order of magnitude above that threshold, so the Cr (recompression)
+index is relevant only over the small 50 psf range between σ′₀ and σ′p.
+Requirement to compute each governing footing. GIR §9.1 requires the calculation for
+each governing footing, with the stress increase at mid-depth of the clay computed for that
+footing’s size, elevation and load, including the superposition of adjacent footings where stress
+bulbs overlap. The calculation under review uses a single representative Δσ of 900 psf
+described as a Boussinesq/Newmark superposition of four adjacent footings at a grid centre
+(CB-GEO-007 Sheet 2, rows 39–41), and does not present the calculation for each footing.
+Time rate. The time for a given degree of consolidation is t = Tv · Hdr² / cv. With Hdr = 9 ft
+and the design cv = 0.0409 ft²/day, t₅₀ ≈ 390 days (about 1.1 years) and t₉₀ ≈ 1,679 days
+(about 4.6 years). This is consistent with the GIR statement (p. 15) that primary consolidation
+is expected to require "on the order of several years" to reach substantial completion.
+3.3 Conventions and document readability
+• Dates are written MM/DD/YYYY.
+• Elevations are U.S. Survey Feet, NAVD 88, reported to one decimal foot.
+• Settlement is reported in inches, with negative = downward.
+• Stresses are in psf; unit weights in pcf; concrete strength in psi; depths and layer
+   thicknesses in feet.
+• Compression and recompression indices are log₁₀ base.
+• Disposition terms are VERIFIED / VERIFIED WITH COMMENT / NOT VERIFIED for design
+   review, and ACCEPTED / REJECTED for materials acceptance. Thelbridge does not use the
+   EOR’s release terminology; release terminology belongs to the EOR.
+• The text-extraction and OCR checks described in Section 2.3 were performed before any
+   number was relied upon; no critical page was unreadable. Both formulas and cached values
+   were inspected in the XLSX files.
+3.4 Conflicts and governing source
+The following conflicts were identified. Both values and both sources are recorded, together
+with the governing source and the reason.
+
+                Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 5 of 17
+Table 3-2 — Conflicts recorded and governing source
+Subject                Source A value                         Source B value                            Governing source and
+                                                                                                        reason
+Differential-          CB-GEO-007 Rev.0, Cover B24–           Spec 31 20 00 Rev.3, Art. 3.6.A: 0.5      Spec 31 20 00 Rev.3 Art. 3.6.A
+settlement             B25 and Sheet 3 row 67: 0.5 in         in maximum over 30 ft (equivalent         governs; DBM Rev.2 §7.3
+criterion              between adjacent footings;             angular distortion about 1/720).          adopts it. The 1/500 value is
+                       angular-distortion limit 1/500.                                                  not the contract criterion and
+                       (Sheet 3 F61 records the                                                         is less stringent.
+                       computed 1/2,150 distortion, not
+                       the criteria.)
+Block C footing        CB-GEO-007 Sheet 2: design             Sheet S-201 Rev.4, Detail 3/S-201:        The current sealed drawings
+geometry —             underside El. 740.5;                   typical interior footing 7′-6″ × 7′-6″,   govern construction geometry.
+calculation            representative footings 8.5 × 8.5      2′-0″ thick, top El. 748.0, underside     The EOR must reconcile CB-
+versus drawings        ft to 10.5 × 10.5 ft; q_net 3,450–     El. 746.0, 4,000 psf net allowable.       GEO-007 to them or revise the
+                       3,730 psf; note citing "S-101 Rev.2    Sheet S-101 Rev.4 refers to S-201/3       drawings. The calculation’s Δσ
+                       (09/12/2025)".                         and provides no individual footing        = 900 psf is not demonstrated
+                                                              schedule.                                 to correspond to the current
+                                                                                                        geometry.
+Block C footing        Settlement Monitoring Records —        Sheet S-201 Rev.4, Detail 3/S-201:        The drawings govern the
+geometry — field       Block C, "Monitoring Points"           7′-6″ × 7′-6″ × 2′-0″ typical,            design, but the field record
+record versus          sheet: footings 8.5 ft × 8.5 ft × 30   underside El. 746.0.                      does not match them. An as-
+drawings               in, 9.5 ft × 9.5 ft × 30 in and 10.5                                             built survey of Block C footing
+                       ft × 10.5 ft × 36 in — consistent                                                sizes, locations and underside
+                       with the CB-GEO-007 size range,                                                  elevations is required (Section
+                       not with Detail 3/S-201.                                                         5 action 4) before the
+                                                                                                        geometry can be treated as
+                                                                                                        resolved.
+Sample                 CB-GEO-007 Sheet 5: B-06 U3 at         Vantree VMT-2025-0109-CON,                The Vantree/GIR primary
+elevations             El. 727.5; B-08 U2 at El. 731.0.       cover sheet and specimen sheets;          records govern. The
+                                                              GIR Rev.2 §4.2 and §5.2; Boring           calculation contains
+                                                              Logs B-06 (p. 9) and B-08 (p. 11);        transcription errors. The
+                                                              Vantree Index Test Data rows B-06         parameter values themselves
+                                                              U3 and B-08 U2: nominal El. 729.5         are correctly taken from
+                                                              and El. 728.7.                            Vantree; the error affects
+                                                                                                        traceability, not the adopted
+                                                                                                        Cc, e₀ or σ′p values.
+In-situ effective      GIR Rev.2 Table 5-1 and Vantree        Independent check using GIR               1,850 psf is the adopted
+stress σ′₀             Summary: 1,850 psf at El. 729,         design unit weights (118 pcf sand,        geotechnical design value and
+                       stated as "computed from profile,      120 pcf clay) and the design water        governs the current
+                       water table El. 742.0".                table El. 742.0: about 1,685 psf          calculation unless Kelbrook
+                                                              hydrostatically; about 1,810 psf          clarifies otherwise. Kelbrook
+                                                              with linear head interpolation from       should confirm the basis. Even
+                                                              El. 742.0 at the clay top to El.          at 1,685 psf the two-stage
+                                                              738.0 at the clay base. Neither           calculation gives about 4.47 in,
+                                                              reproduces 1,850 psf.                     still far above 1.0 in.
+Criteria source        CB-GEO-007 Cover B26: "AISC            DBM CB-DBM-001 Rev.2, §7.3 (p.            Spec 31 20 00 Rev.3 Art. 3.6
+                       Design Guide 3; Bjerrum limits;        8): settlement checked in CB-             and DBM Rev.2 §7.3 govern.
+                       Owner’s Basis of Design memo           GEO-007 under service-level               AISC Design Guide 3 and
+                       (Rev.1, 06/12/2025)".                  combinations, with tolerances             Bjerrum are not the contract
+                                                              established in Spec 31 20 00              criteria.
+                                                              Article 3.6. No Owner’s Basis of
+                                                              Design memo Rev.1 dated
+                                                              06/12/2025 is in the record; DBM
+                                                              Rev.1 is dated 07/18/2025 and is
+                                                              superseded by Rev.2.
+Allowable              CB-GEO-007 Sheet 2 notes: 4,000        GIR Rev.2 has no §5.4 and states          S-201 Rev.4 Detail 3 governs
+bearing citation       psf "per Kelbrook GIR Rev.2,           no 4,000 psf value. Sheet S-201           the stated value; DBM Rev.2
+                       §5.4".                                 Rev.4 Detail 3 states 4,000 psf net;      §9 corroborates it. The GIR
+                                                              DBM Rev.2 §9 states 4,000 psf net         section citation is a
+                                                              at El. 748 ± 2 ft.                        documentation error.
+Drawing                CB-GEO-007 Sheet 2 note: "S-101        Record S-101 Rev.2 is dated               S-101 Rev.4 governs. The
+reference —            Foundation Plan Rev.2                  12/12/2025 and is superseded by           calculation cites a drawing
+S-101 revision         (09/12/2025)".                         Rev.4 dated 05/29/2026.                   revision and date that do not
+                                                                                                        exist in the record.
+Soil modulus           CB-GEO-007 Sheet 3 A14: sand Es        GIR §5.2 is one-dimensional               The GIR governs soil
+sources for the        ≈ 130 tsf "from Kelbrook GIR           consolidation testing and reports         parameters. The source of
+immediate-             §5.2"; A15: clay Es ≈ 150 tsf "from    no soil modulus. The Vantree              both moduli must be
+settlement check       Vantree CU-triaxial back-figured       report VMT-2025-0109-CON                  documented or the immediate
+                       Eu".                                   contains D2435 consolidation and          settlement re-evaluated. This
+                                                              index testing only, with no CU            does not change the
+                                                              triaxial testing; GIR §6.3 reports        conclusion, because
+                                                              UU triaxial Su = 900–1,100 psf, not       consolidation alone exceeds
+                                                              a CU modulus.                             the tolerance.
+
+
+                    Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 6 of 17
+Subject            Source A value                       Source B value                       Governing source and
+                                                                                             reason
+Coefficient of     CB-GEO-007 Sheet 5: cv = 4.5 ×       Vantree Summary: design mean 4.4     Vantree Summary governs for
+consolidation cv   10⁻⁴ cm²/s ≈ 0.042 ft²/day.          × 10⁻⁴ cm²/s (B-06 U3 4.5 × 10⁻⁴;    the design mean. cv affects the
+                                                        B-08 U2 4.3 × 10⁻⁴) ≈ 0.041          rate of consolidation, not its
+                                                        ft²/day.                             ultimate magnitude; the
+                                                                                             difference is not material.
+Monitoring point   Monthly Progress Report No. 14,      Settlement Monitoring Records —      The Settlement Monitoring
+designation        §9, Figure 9-5: "Block C             Block C: points MP-1 through         Records govern. The 0.61 in
+                   settlement monitoring station        MP-12; maximum −0.61 in at MP-7.     value corresponds to MP-7;
+                   SM-3".                                                                    the designation in the next
+                                                                                             progress report should be
+                                                                                             corrected.
+Atterberg limits   GIR Rev.2 §5.1: LL 34–39, PL 17–     Vantree Index Test Data, B-06 U3     The Vantree primary
+                   20, PI 15–19.                        and B-08 U2 and the CL samples       laboratory data govern. Not
+                                                        generally: LL 40–41, PL 19–20, PI    used in the settlement
+                                                        21.                                  calculation; record correction
+                                                                                             only.
+Register source    Thelbridge Verification Register —   Spec 31 20 00 Rev.3 Art. 3.6.A and   The Specification governs. The
+for the settlement Package A, REFERENCE VALUES          DBM Rev.2 §7.3 (p. 8).               register should cite Spec 31 20
+tolerance          rows 27–28: total 1 in and                                                00 Rev.3 Article 3.6.A as the
+                   differential 0.5 in, each recorded                                        source of the tolerance, not
+                   "from Calculation CB-GEO-007".                                            the calculation being verified.
+Submittal record   CB-GEO-007 Rev.0 is dated            Submittal Register — Package A       The calculation should be
+for CB-GEO-007     09/30/2025 and is referenced in      (last updated 07/13/2026) contains   transmitted and logged as a
+                   DBM Rev.2 §10 (p. 10).               no entry for CB-GEO-007.             record submittal with its next
+                                                                                             revision. This is a document-
+                                                                                             control observation, not a
+                                                                                             technical basis.
+
+
+3.5 Exclusions and limitations
+This memorandum is limited to the long-term settlement verification of the Block C spread
+footings and reconciliation with the Block C monitoring record. It is not:
+ • a bearing-capacity verification of the upper sand;
+ • a construction acceptance of the Block C footings or subgrade;
+ • a review of Block B pile design (Item 049), basement mat buoyancy (Item 050), podium
+   deflection (Item 055), waterproofing or seepage (Item 056), or concrete and reinforcing
+   acceptance (Items 052–054 and 057);
+ • a review of the Contractor’s means and methods or temporary works;
+ • a finding of structural life-safety deficiency. The issue is a serviceability exceedance; it
+   requires a design disposition before additional Block C load is applied.
+The following standards are incorporated by reference to the extent cited in the governing
+documents: ASTM D2435/D2435M-11 (reaffirmed 2020) for one-dimensional consolidation
+testing; ASTM D1587 for thin-walled Shelby-tube sampling; ASTM D2487, D4318, D2216,
+D854 and D7263 for classification, index testing and unit-weight determination; and ACI 318-
+19 and ASCE 7-16 for structural design basis and loads per DBM Rev.2. The foundation
+settlement tolerance itself is set by Specification 31 20 00 Rev.3 Article 3.6.
+
+4. FINDINGS
+Nine findings are recorded. Each cites the document and the page, sheet or row on which it
+rests. The findings are summarised below and then set out in full.
+Table 4-1 — Summary of findings
+Finding      Subject                        Result
+     1       Consolidation settlement       The calculation is incomplete. It does not address the mechanism that
+             omitted from CB-GEO-007        governs Block C settlement and cannot demonstrate compliance with the
+                                            total-settlement criterion.
+     2       Omitted consolidation          About 5.42 in using the GIR equation and the project-record parameters.
+             settlement at Δσ = 900 psf     The computation reproduces GIR Table 8-1. The two-stage Cr/Cc result is
+                                            about 5.12 in.
+     3       Comparison with the total-     About 5.4 times the 1.0 in tolerance on consolidation alone; about 6.3
+             settlement tolerance           times combined with the 0.90 in immediate settlement. The calculation’s
+                                            "SATISFACTORY" conclusion is invalid.
+
+
+
+               Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 7 of 17
+Finding      Subject                           Result
+     4       Monitoring record                 0.61 in at MP-7 on 06/26/2026, with the rate increasing. Consistent with
+                                               ongoing primary consolidation; it does not validate a 0.9 in total and does
+                                               not show that the 1.0 in criterion will be met.
+     5       Differential settlement           Not verified. The calculation’s 0.20 in differential considers immediate
+                                               settlement only; the 0.5 in over 30 ft criterion is not demonstrated and
+                                               the calculation’s 1/500 limit is not the contract criterion.
+     6       Calculation geometry              Unreconciled: the calculation uses underside El. 740.5 and 8.5–10.5 ft
+             against the current sealed        footings; S-201 Rev.4 Detail 3 shows 7′-6″ × 7′-6″ at underside El. 746.0.
+             drawings                          Δσ = 900 psf is not shown to represent the current design.
+     7       Parameter-transcription and       Sample elevations, section citations, drawing revision and criteria source
+             document-control errors           are incorrect. The adopted Cc, Cr, e₀ and σ′p values are correct; the
+                                               errors must be corrected in the revision.
+     8       Derivation of σ′₀ = 1,850 psf     Not reproducible from the GIR profile and design water table
+                                               (independent check 1,685 psf hydrostatic, 1,810 psf with head
+                                               interpolation). Kelbrook should clarify; the disposition is unaffected.
+     9       Data limitations and record       No undisturbed consolidation sample from Block C; secondary
+             corrections                       compression not quantified; Atterberg and monitoring-point designation
+                                               corrections required.
+
+Finding 1 — The settlement calculation is incomplete; it omits the controlling long-
+term consolidation mechanism.
+CB-GEO-007 Rev.0, Sheet 4 (Consolidation) contains a parameter table in which every
+value is shown as "—" (in-situ effective stress σ′₀ at B7, stress increase Δσ at B8,
+preconsolidation σ′p at B9, layer thickness H at B10, compression index Cc at B11, initial void
+ratio e₀ at B12 and Result at B13) and a single statement at cell B15:
+     "Not computed. Serviceability taken from the immediate settlement result on Sheet 3."
+The sheet therefore records no consolidation calculation and no consolidation result. It is a
+stub, not a computation.
+GIR Rev.2 §8.1 (report pp. 14–15) prescribes the one-dimensional consolidation equation
+and states that any net stress increase greater than about 50 psf produces virgin compression
+of the normally-consolidated clay. GIR Rev.2 §9.1 (report pp. 16–17) then requires the
+Structural Engineer of Record to "explicitly compute consolidation settlement of the clay under
+the stress increase q at mid-depth of the clay caused by each governing footing, using the
+parameters in Table 5-1" and to reconcile the result against the total and differential
+settlement tolerances. DBM Rev.2 §7.3 (p. 8) identifies "settlement of the clay layer" as the
+serviceability consideration checked in CB-GEO-007.
+The calculation is also internally inconsistent about its own scope. Its Cover (B20) describes
+the scope as "Verify serviceability settlement of Block C spread footings founded on Stratum 2
+(CL clay, El. 738.0 – El. 720.0)", and Sheet 5 (A21) states that the "Governing serviceability
+check is presented on Sheet 3". The calculation therefore recognises that the clay governs, yet
+it does not compute the clay consolidation.
+Finding 1. CB-GEO-007 Rev.0 does not address the controlling settlement mechanism and
+cannot demonstrate compliance with the 1.0 in total-settlement criterion. This finding alone is
+sufficient for a determination of NOT VERIFIED.
+Finding 2 — Using the GIR’s own formula and the project-record parameters, the
+omitted consolidation settlement is about 5.42 in at Δσ = 900 psf.
+The calculation has been performed independently using the GIR Rev.2 §8.1 equation, the GIR
+Table 5-1 parameters and the stress increase recorded in CB-GEO-007 and in Item 051 of the
+register:
+Table 4-2 — Consolidation settlement at Δσ = 900 psf
+Parameter                              Value                      Source
+Compression index                      Cc = 0.28                  GIR Rev.2 Table 5-1 (p. 11); Vantree VMT-2025-
+                                                                  0109-CON, Summary
+Layer thickness                        H = 18 ft                  GIR Rev.2 §6.3 (p. 12) and Table 6-1; Vantree
+                                                                  Summary
+Initial void ratio                     e₀ = 0.92                  GIR Rev.2 Table 5-1; Vantree Summary
+
+
+               Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 8 of 17
+Parameter                         Value                    Source
+In-situ effective stress at El.   σ′₀ = 1,850 psf          GIR Rev.2 Table 5-1; Vantree Summary
+729
+Stress increase at mid-layer      Δσ = 900 psf             CB-GEO-007 Sheet 2 (F12); Register Item 051
+Computed consolidation            Sc = 5.42 in             Computed from the GIR equation
+settlement
+Working:
+• Cc·H/(1+e0) = 0.28 × 18 / 1.92 = 2.625 ft
+• (σ′0 + Δσ)/σ′0 = (1,850 + 900)/1,850 = 2,750/1,850 = 1.48649
+• log10(1.48649) = 0.17216
+• Sc = 2.625 × 0.17216 = 0.45192 ft = 5.42 in
+Cross-check against GIR Rev.2 Table 8-1. The same equation, evaluated over the stress
+increases tabulated in GIR Table 8-1, reproduces the published values within their 0.1 in
+rounding:
+Table 4-3 — Reproduction of GIR Rev.2 Table 8-1 (report p. 15)
+     q at mid-clay (psf)              GIR Table 8-1 Sc (in)             Computed Sc (in)
+                    100                              0.7                              0.72
+                    300                              2.1                              2.06
+                    600                              3.8                              3.84
+                    900                          not tabulated                        5.42
+                   1,000                             5.9                              5.91
+                   1,200                             6.8                              6.84
+At q = 900 psf the computed value of 5.42 in lies between the tabulated 3.8 in at 600 psf and
+5.9 in at 1,000 psf. Linear interpolation between those points would give 5.38 in, close to the
+exact result over this narrow interval; the exact equation governs, as GIR Table 8-1 notes that
+the relationship scales with log₁₀ of the stress ratio and that linear interpolation is not
+appropriate in general.
+Two-stage Cr/Cc check. A more rigorous calculation applies Cr = 0.045 over the small
+recompression range from σ′₀ = 1,850 psf to σ′p = 1,900 psf and Cc = 0.28 above σ′p: stage 1
+= 0.421875 × log₁₀(1,900/1,850) = 0.00489 ft = 0.06 in; stage 2 = 2.625 × log₁₀(2,750/1,900)
+= 0.42152 ft = 5.06 in; total = 5.12 in. This is not materially different from the 5.42 in result,
+and the GIR’s direct Cc formula is the governing method because σ′p is only about 50 psf
+above σ′₀.
+Finding 2. The long-term consolidation settlement omitted from CB-GEO-007 is about 5.42 in
+at Δσ = 900 psf using the GIR’s own equation and the project-record parameters. The result is
+confirmed by the GIR Table 8-1 cross-check and is not sensitive to the choice between the
+direct Cc and two-stage Cr/Cc methods.
+Finding 3 — The computed settlement exceeds the total-settlement tolerance by a
+wide margin; the calculation’s "SATISFACTORY" conclusion is invalid.
+CB-GEO-007 Rev.0, Sheet 3, row 70 concludes:
+     "Immediate elastic settlement of Block C spread footings computed by the Schmertmann
+     method yields a maximum total settlement of 0.9 in and a maximum differential of 0.2 in
+     between adjacent footings. Both values lie within the 1.0 in total / 0.5 in differential
+     tolerance established in the Owner’s Basis of Design. Block C spread footing
+     serviceability — SATISFACTORY."
+Specification 31 20 00 Rev.3, Article 3.6.A sets the total settlement at 1.0 in maximum.
+Comparing that criterion with the calculation’s immediate settlement and the omitted
+consolidation settlement:
+Table 4-4 — Settlement compared with the total-settlement tolerance
+Component                                                                   Value
+Immediate settlement (CB-GEO-007 Sheet 3, cell F34 and row 50               0.90 in
+maximum)
+Long-term consolidation (GIR Rev.2 §8.1 method, Δσ = 900 psf)               5.42 in
+
+               Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 9 of 17
+Component                                                                 Value
+Combined total (order of magnitude; some overlap possible between         about 6.32 in
+immediate and initial consolidation)
+Total-settlement tolerance (Spec 31 20 00 Rev.3 Art. 3.6.A)               1.0 in
+Utilisation — consolidation alone                                         about 5.4×
+Utilisation — combined total                                              about 6.3×
+The consolidation component alone is more than five times the tolerance. Even if part of the
+0.90 in immediate settlement overlaps with the initial consolidation — the Schmertmann
+sublayers 3 to 6 lie within the clay (CB-GEO-007 Sheet 3, rows 22–25) — the consolidation
+alone governs the failure of the criterion. Deducting the entire 0.90 in immediate settlement
+from the combined total would still leave 5.42 in, or 5.4 times the tolerance.
+Stress increase that would satisfy the tolerance. Solving the GIR equation for the mid-clay
+stress increase that produces 1.0 in of consolidation settlement gives Δσ ≈ 140 psf: 1.0/12 =
+0.08333 ft = 2.625 × log₁₀(1 + Δσ/1,850), so log₁₀(1 + Δσ/1,850) = 0.031746, 1 + Δσ/1,850 =
+1.0757 and Δσ = 140.3 psf. No practicable spread-footing arrangement at Block C can reduce
+the mid-clay stress increase from 900 psf to 140 psf; GIR Table 8-1 gives 2.1 in at 300 psf and
+0.7 in at 100 psf. This is why adjusting footing sizes alone is unlikely to cure the issue and why
+the EOR must evaluate the alternatives identified in GIR §9.1 (footing resizing or combining, a
+mat, or a deep-foundation alternative).
+Supplementary check within the calculation’s own Schmertmann method. Sheet 3 (row
+8) uses C₂ = 1.00, the short-term value corresponding to t = 0.1 yr. At the 6.4-month interval
+represented by the latest monitoring round (0.537 yr), C₂ = 1 + 0.2 log₁₀(0.537/0.1) = 1.146,
+so the calculation’s own immediate settlement becomes 0.90 × 1.146 = 1.03 in — already
+above the 1.0 in tolerance before any consolidation is counted. The use of C₂ = 1.00 is
+therefore not a serviceability-relevant value, and the 0.90 in figure understates even the
+immediate component at the time of the monitoring record.
+Reliability of the 0.90 in immediate settlement. CB-GEO-007 Sheet 3 attributes the clay
+modulus (Es ≈ 150 tsf) to "Vantree CU-triaxial back-figured Eu" (A15) and the sand modulus
+(Es ≈ 130 tsf) to "Kelbrook GIR §5.2" (A14). The Vantree report VMT-2025-0109-CON contains
+D2435 consolidation and index testing only; it reports no CU-triaxial modulus. GIR §5.2 is the
+one-dimensional consolidation testing section and reports no soil modulus; GIR §6.3 reports
+UU triaxial Su = 900–1,100 psf, not a CU modulus. The source of the clay modulus should be
+documented or the immediate settlement re-evaluated. This affects the reliability of the 0.90 in
+immediate value but does not affect the conclusion, because consolidation alone exceeds the
+tolerance.
+The internal arithmetic of Sheet 3 is correct. For F-C6 the sublayer sum Σ(Iz·Δz/Es) =
+0.046808 ft/tsf over 21 ft, C₁ = 0.86 (from σ′₀ = 1,027 psf at the assumed footing base), C₂ =
+1.00 and Δq = 3,730 psf = 1.865 tsf, giving Sᵢ = 0.86 × 1.00 × 1.865 × 0.046808 = 0.07507 ft
+= 0.90 in. The problem is not the arithmetic of Sheet 3; it is that Sheet 3 computes only the
+immediate component and that Sheet 4 computes nothing.
+Finding 3. The computed settlement exceeds the 1.0 in total-settlement tolerance by about
+5.4 times on consolidation alone and by about 6.3 times on the combined total. The
+"SATISFACTORY" conclusion on Sheet 3 is invalid because it is based only on the immediate
+component and, even then, uses a short-term C₂ factor.
+Finding 4 — The monitoring record is consistent with ongoing primary consolidation
+and inconsistent with a total settlement limited to the immediate component.
+Settlement Monitoring Records — Block C, "Readings" sheet, Round 15, 06/26/2026
+records a maximum cumulative settlement of −0.61 in at MP-7 (interior footing FTG-C7,
+column C-7, recorded as the heaviest tributary load). The "Readings" sheet, rows 24–37, gives
+the round-to-round increments at MP-7; the early and recent intervals are:
+Table 4-5 — MP-7 round-to-round settlement rate (Readings sheet, rows 24–37)
+Interval                                 Days         Δ settlement (in)        Rate (in/day)
+12/12/2025 → 12/26/2025                       14              −0.03                       −0.00214
+12/26/2025 → 01/09/2026                       14              −0.03                       −0.00214
+01/09/2026 → 01/23/2026                       14              −0.03                       −0.00214
+
+             Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 10 of 17
+Interval                               Days         Δ settlement (in)        Rate (in/day)
+…                                          …                   …                          …
+05/15/2026 → 05/29/2026                    14                −0.06                    −0.00429
+05/29/2026 → 06/12/2026                    14                −0.06                    −0.00429
+06/12/2026 → 06/26/2026                    14                −0.07                    −0.00500
+The "Trend Chart" sheet annotation records: "Slope increasing over the observation
+window; rate not decreasing. Curvature is downward (concave). Curve has not entered a
+decelerating (concave-up) phase through the latest reading of 06/26/2026." The "Cover" sheet
+(A34–A36) records that round-to-round settlement has not stabilized and that the incremental
+settlement in the most recent three rounds is equal to or greater than that in the first three
+rounds. The "Notes" sheet records that the baseline round of 12/12/2025 was established with
+pins in finished column pedestals after the footings were complete and backfilled.
+Working:
+• 0.61 in is 61% of the 1.0 in total tolerance.
+• 0.61 in is 68% of the 0.90 in maximum immediate settlement computed for F-C6, and 74%
+  of the 0.82 in immediate settlement computed for F-C7 (CB-GEO-007 Sheet 3, rows 43–44)
+  — the footing at MP-7.
+• At the current rate of 0.0050 in/day, the remaining 0.39 in to 1.0 in would be consumed in
+  about 78 days, around 09/12/2026, even before the much larger computed consolidation is
+  realised. This is an indicative linear projection, not a prediction; the actual curve depends
+  on load and on consolidation.
+• At the same constant rate, reaching the computed 5.42 in would take about 963 days (about
+  2.6 years) from 06/26/2026. That is consistent with the GIR statement (p. 15) that primary
+  consolidation should require "on the order of several years".
+• The 0.61 in is only about 11% of the computed ultimate consolidation settlement of 5.42 in
+  — an early stage of the process. The staged loading recorded in the "Notes" sheet (Level-1
+  column and Level-2 slab framing 01–02/2026; Level-2 CMU partitions and Level-3/roof
+  framing 03–05/2026; podium slab-on-grade 06/2026) means the full Block C load had not
+  been applied at the time of the reading.
+• The 0.61 in is post-baseline only. Because the baseline was set after the footings were
+  complete and backfilled, any immediate settlement that occurred before 12/12/2025 is
+  additional. The record does not quantify that pre-baseline settlement, so the 0.61 in is a
+  lower bound on total movement.
+Time-rate context. With cv = 0.0409 ft²/day (the Vantree design mean of 4.4 × 10⁻⁴ cm²/s)
+and a double-drainage path Hdr = 9 ft, t₅₀ ≈ 0.197 × 81/0.0409 ≈ 390 days (about 1.1 years)
+and t₉₀ ≈ 0.848 × 81/0.0409 ≈ 1,679 days (about 4.6 years). The 06/26/2026 record is 196 days
+(about 6.4 months) after baseline, or about 0.50 t₅₀. The record is therefore early in primary
+consolidation, and the measured settlements are consistent with a consolidation process that
+has not yet run its course.
+Reliability of the record. The record is of good quality: readings were taken by precise
+closed-loop differential leveling with a Leica LS15 and Invar staff; all 15 rounds closed on BM-
+SITE-A1 within the 0.004 ft√K tolerance; independent recovery from BM-SITE-A2 varied by not
+more than 0.003 ft (Cover, A31); and no pin disturbance was observed (Notes, A6). The
+readings are therefore suitable for trend assessment. The differential precision of ±0.01 in
+should be borne in mind when considering small point-to-point differences.
+Finding 4. The monitoring record is consistent with ongoing primary consolidation and
+inconsistent with a total settlement limited to the immediate component. It does not validate
+the calculation’s 0.9 in total settlement, and it does not show that the 1.0 in criterion will be
+met; the 0.61 in is an intermediate, still-accelerating reading in a process expected to run for
+several years.
+
+
+
+
+            Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 11 of 17
+Finding 5 — Differential settlement is not verified; the calculation’s 0.20 in
+differential considers only immediate settlement.
+CB-GEO-007 Rev.0, Sheet 3, rows 55–67 computes a maximum differential of 0.20 in for the
+F-C6 to F-C12 diagonal pair, with an angular distortion of 1/2,150, and compares it to 0.5 in
+and to an angular-distortion limit of 1/500 (Cover B24–B25; Sheet 3 row 67). Specification 31
+20 00 Rev.3 Art. 3.6.A (p. 5 of 6) requires differential settlement of 0.5 in maximum over 30
+ft, equivalent to an angular distortion of about 1/720 — more stringent than the calculation’s
+1/500, which corresponds to 0.72 in over 30 ft.
+Because consolidation settlement is logarithmic in stress increase, the footing-to-footing
+variation in Δσ will produce a consolidation differential that the calculation never computes.
+GIR Table 8-1 shows the sensitivity: 300 psf gives 2.1 in and 600 psf gives 3.8 in — a 1.7 in
+spread for a 300 psf difference in stress increase. A Block C footing layout with the same 8.5–
+10.5 ft size range and varying edge, corner and interior loads will have a comparable variation
+in Δσ at mid-clay, so a consolidation differential of the same order as the total settlement is
+plausible. The calculation does not demonstrate otherwise.
+The current monitoring differential is small: MP-6 records −0.58 in and MP-7 −0.61 in on
+06/26/2026, a difference of about 0.03 in over the 26 ft grid spacing between columns C-6 and
+C-7. That is close to the ±0.01 in differential precision of the survey and, more importantly, it
+is an early reading. The record does not demonstrate that the differential will remain within
+0.5 in over 30 ft as consolidation proceeds, particularly because the differential between an
+interior footing and a corner or edge footing is driven by the difference in Δσ, not by the
+difference in immediate settlement.
+Finding 5. Differential settlement is not verified. The calculation’s 0.20 in differential
+considers only immediate settlement, and its 1/500 angular-distortion limit is not the contract
+criterion. The 0.5 in over 30 ft criterion is not demonstrated, either by calculation or by the
+early monitoring record.
+Finding 6 — The calculation geometry is not reconciled with the current sealed
+drawings.
+CB-GEO-007 Rev.0, Sheet 2 uses a design footing underside of El. 740.5 (F6), representative
+footings from 8.5 × 8.5 ft to 10.5 × 10.5 ft, and net bearing pressures of 3,450–3,730 psf (G20–
+G31). Its note at A37 references "structural drawing S-101 Foundation Plan Rev.2
+(09/12/2025)". Sheet S-201 Rev.4, Detail 3/S-201 shows the typical interior Block C spread
+footing as 7′-6″ × 7′-6″ in plan, 2′-0″ thick, with top of footing El. 748.0, underside El. 746.0 and
+allowable bearing pressure 4,000 psf net. DBM Rev.2 §9 (p. 9) independently records the 4,000
+psf net allowable bearing pressure at El. 748 ± 2 ft. Sheet S-101 Rev.4 states in its Block C
+note that the "Bottom-of-footing elevation: varies — see typical spread footing S-201/3" and
+that the design bearing pressure is "see typical spread footing S-201/3"; it provides no
+individual footing schedule.
+The current sealed drawings govern construction geometry, but the calculation uses a
+different footing elevation (El. 740.5 against El. 746.0, a difference of 5.5 ft) and a different
+size range (8.5–10.5 ft against 7′-6″). The calculation’s Δσ = 900 psf is therefore not shown to
+represent the current design. The field record does not resolve the conflict: the
+"Monitoring Points" sheet of the Settlement Monitoring Records lists the Block C
+footings as 8.5 ft × 8.5 ft × 30 in, 9.5 ft × 9.5 ft × 30 in and 10.5 ft × 10.5 ft × 36 in —
+matching the CB-GEO-007 size range, not Detail 3/S-201. An as-built survey is required
+(Section 5, action 4).
+The calculation’s own C₁ factor confirms that it is built on the El. 740.5 geometry.
+Sheet 3 (A7) states C₁ = 1 − 0.5(σ′₀ at footing base 1,027 psf / Δq 3,730 psf) = 0.86. A σ′₀ of
+1,027 psf corresponds to El. 740.5 (9.5 ft below the El. 750.0 grade, 1.5 ft below the water
+table): 9.5 × 118 − 1.5 × 62.4 = 1,121 − 94 = 1,027 psf. At the S-201 Rev.4 underside of El.
+746.0 (4 ft below grade and 4 ft above the design water table El. 742.0), no pore-pressure
+deduction applies: σ′₀ = 4 × 118 = 472 psf and C₁ = 1 − 0.5(472/3,730) = 0.94. The calculated
+immediate settlement would rise by about 9%, from 0.90 in to about 0.98 in — still below the
+1.0 in tolerance. This is a secondary point; the controlling issue remains the omitted
+consolidation. For completeness, if the C₂ = 1.146 time factor from Finding 3 is also applied to
+the current-geometry C₁, the immediate component becomes 0.98 × 1.146 ≈ 1.12 in.
+
+            Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 12 of 17
+Order-of-magnitude check on the current geometry. Using a 2:1 stress distribution for a
+single 7′-6″ × 7′-6″ footing at underside El. 746.0 carrying the F-C6 service load of 432 kips
+(CB-GEO-007 Sheet 2, E25), the load spreads to a 24.5 ft × 24.5 ft area at mid-clay El. 729 (17
+ft below the footing base), giving Δσ ≈ 432,000/(24.5²) ≈ 720 psf. The GIR equation then gives
+Sc ≈ 2.625 × log₁₀(2,570/1,850) × 12 ≈ 4.50 in, still about 4.5 times the tolerance. This is an
+order-of-magnitude check only and is not a verified result: it ignores adjacent-footing
+superposition, which would increase Δσ, and it assumes the full service load is applied to the
+typical footing. The EOR must perform the actual calculation for each governing footing.
+Finding 6. The calculation geometry is not reconciled with the current sealed drawings, and
+the field record does not match the drawings either. The EOR must reconcile the calculation to
+S-101/S-201 Rev.4 or revise the drawings. Even if a more favourable current geometry reduces
+Δσ, the threshold for 1.0 in is only about 140 psf and GIR Table 8-1 gives 2.1 in at 300 psf, so
+the deficiency is not cured by geometry alone.
+Finding 7 — The calculation contains parameter-transcription and document-control
+errors that must be corrected in the revision.
+The following errors were identified:
+Table 4-6 — Parameter-transcription and document-control errors
+#     CB-GEO-007 Rev.0 statement            Governing record                                  Effect
+ 1    Sample elevation B-06 U3: "El.        Nominal El. 729.5 — GIR Rev.2 §4.2 (p. 10)        Transcription error. Affects
+      727.5" (Sheet 5, A3)                  and §5.2 (p. 11); Boring Log B-06 (p. 9);         traceability of the sample, not the
+                                            Vantree Index Test Data row 47; Vantree           adopted parameter values.
+                                            consolidation cover sheet
+ 2    Sample elevation B-08 U2: "El.        Nominal El. 728.7 — GIR Rev.2 §4.2 and §5.2;      Transcription error. Affects
+      731.0" (Sheet 5, A3)                  Boring Log B-08 (p. 11); Vantree Index Test       traceability, not the adopted
+                                            Data row 56; Vantree consolidation cover          parameter values.
+                                            sheet
+ 3    Allowable bearing pressure "per       GIR Rev.2 has no §5.4 (its laboratory testing     Incorrect section citation. The
+      Kelbrook GIR Rev.2, §5.4" (Sheet 2,   sections are §5.1 and §5.2) and states no         4,000 psf value itself is correct.
+      A36)                                  4,000 psf value. The 4,000 psf net value is
+                                            stated on S-201 Rev.4 Detail 3 and in DBM
+                                            Rev.2 §9.
+ 4    Criteria source: "AISC Design         No Owner’s Basis of Design memo Rev.1             Incorrect and superseded criteria
+      Guide 3; Bjerrum limits; Owner’s      dated 06/12/2025 exists in the record. DBM        source.
+      Basis of Design memo (Rev.1,          Rev.1 is dated 07/18/2025 and is superseded
+      06/12/2025)" (Cover, B26)             by DBM Rev.2 dated 11/14/2025, whose §7.3
+                                            adopts Spec 31 20 00 Art. 3.6.
+ 5    Drawing reference "S-101              The record S-101 Rev.2 is dated 12/12/2025;       Incorrect revision and date.
+      Foundation Plan Rev.2                 the current issue is Rev.4 dated 05/29/2026.
+      (09/12/2025)" (Sheet 2, A37)
+ 6    Sand modulus source "Kelbrook         GIR §5.2 is one-dimensional consolidation         Unsupported source. The
+      GIR §5.2" (Sheet 3, A14)              testing and reports no modulus.                   modulus must be documented or
+                                                                                              the immediate settlement re-
+                                                                                              evaluated.
+ 7    Clay modulus source "Vantree CU-      Vantree report VMT-2025-0109-CON contains         Unsupported source. As above.
+      triaxial back-figured Eu" (Sheet 3,   D2435 consolidation and index testing only;
+      A15)                                  GIR §6.3 reports UU triaxial Su = 900–1,100
+                                            psf, not a CU modulus.
+ 8    Coefficient of consolidation cv =     Vantree Summary design mean 4.4 × 10⁻⁴            Minor. Affects rate only, not
+      4.5 × 10⁻⁴ cm²/s ≈ 0.042 ft²/day      cm²/s (B-06 U3 4.5; B-08 U2 4.3) ≈ 0.041          ultimate magnitude.
+      (Sheet 5, C12)                        ft²/day
+ 9    Sheet cross-reference: S-101 Rev.4    S-201 Rev.4 Detail 5 is the basement mat          Drawing cross-reference
+      Block C note directs reinforcement    edge thickening at column. The Block C            correction required by the EOR;
+      to "S-201/5"                          typical spread footing is Detail 3/S-201. S-101   does not affect the settlement
+                                            Rev.4’s Reference Notes also cite S-201/1 as      result.
+                                            the mat section and S-201/2 as mat
+                                            reinforcement, whereas the S-201 index
+                                            assigns those titles to Details 1 and 2.
+ 10   CB-GEO-007 Rev.0 has no entry in      CB-GEO-007 Rev.0 is referenced in DBM             Document-control observation.
+      the Submittal Register (last          Rev.2 §10 (p. 10) and is the subject of this      The revised calculation should be
+      updated 07/13/2026)                   verification.                                     transmitted and logged as a
+                                                                                              record submittal.
+
+
+
+
+               Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 13 of 17
+The parameter values themselves are correct. Cc = 0.28, Cr = 0.045, e₀ = 0.92 and σ′p =
+1,900 psf are taken correctly from Vantree VMT-2025-0109-CON, and σ′₀ = 1,850 psf is the
+value recorded in both GIR Table 5-1 and the Vantree Summary. The sample-elevation errors
+affect traceability, not the adopted values. The unsupported modulus sources (items 6 and 7)
+affect the reliability of the 0.90 in immediate settlement, but not the conclusion, because
+consolidation alone exceeds the tolerance.
+Finding 7. The calculation contains multiple transcription and document-control errors. None
+of them changes the adopted Cc, Cr, e₀ or σ′p values, but all of them must be corrected in the
+revision, and the unsupported soil-modulus sources must be documented or the immediate
+settlement re-evaluated.
+Finding 8 — The stated σ′₀ of 1,850 psf is not reproducible from the GIR profile and
+design water table; Kelbrook should clarify the basis, although the disposition is
+unaffected.
+GIR Rev.2 Table 5-1 (p. 11) and the Vantree Summary — Design Params both record σ′₀
+= 1,850 psf at El. 729, described as "computed from profile, water table El. 742.0"; CB-
+GEO-007 Sheet 2 (F11) and Sheet 5 (C9) repeat the same value. An independent check using
+the GIR design unit weights (118 pcf for the SP-SM sand, 120 pcf for the CL clay) gives the
+following:
+Table 4-7 — Independent check of σ′₀ at El. 729
+Quantity                              Computation                                          Result
+Total vertical stress at El. 729      8 ft × 118 pcf (sand above water) + 4 ft × 118 pcf   2,496 psf
+                                      (sand below water) + 9 ft × 120 pcf (clay)
+Pore pressure at El. 729,             13 ft × 62.4 pcf                                     811 psf
+hydrostatic from water table El.
+742.0
+Effective stress — hydrostatic case   2,496 − 811                                          1,685 psf
+Pore pressure at El. 729, linear      Head at El. 729 = 742.0 − 4.0 × 9/18 = 740.0 ft;     686 psf
+head interpolation from El. 742.0     (740.0 − 729.0) × 62.4 pcf
+at the clay top to El. 738.0 at the
+clay base
+Effective stress — interpolated-      2,496 − 686                                          1,810 psf
+head case
+Adopted design value                  GIR Rev.2 Table 5-1; Vantree Summary                 1,850 psf
+Neither the hydrostatic value of 1,685 psf nor the interpolated-head value of 1,810 psf
+reproduces the recorded 1,850 psf. The 1,850 psf is the adopted geotechnical design value in
+GIR Table 5-1 and the Vantree Summary and governs the current calculation; Kelbrook should
+provide a written clarification of its derivation.
+Robustness. If 1,685 psf is used with the two-stage Cr/Cc calculation, the settlement is about
+4.47 in (stage 1, Cr from 1,685 to 1,900 psf: 0.42 × log₁₀(1.1276) = 0.0220 ft = 0.26 in; stage
+2, Cc from 1,900 to 2,585 psf: 2.625 × log₁₀(1.3605) = 0.3510 ft = 4.21 in). The single-stage Cc
+formula at 1,685 psf gives 5.86 in. Either way the result remains more than four times the 1.0
+in tolerance, so the conclusion is not sensitive to this issue.
+Finding 8. The stated σ′₀ = 1,850 psf is not reproducible from the GIR profile and design
+water table; the independent check gives 1,685 psf hydrostatically or 1,810 psf with a linear
+head interpolation. Kelbrook should clarify the derivation. The disposition is unaffected
+because the settlement remains far above the tolerance at any of these values.
+Finding 9 — Data limitations and minor record corrections.
+• No undisturbed consolidation sample from Block C. Boring B-09, at the approximate
+   centre of the Block C footprint, was sampled by SPT and completed as a shallow standpipe
+   piezometer; no Shelby-tube sample was recovered from Block C. The D2435 parameters
+   come from samples B-06 U3 and B-08 U2 in Block B. The Vantree Summary states that the
+   parameters apply to the full 18-ft clay aquitard across the Package A footprint, and the GIR
+   adopts them site-wide, but Block C ground is at El. 749.9 compared with El. 738.1 at B-06
+   and El. 738.6 at B-08, so the clay beneath Block C carries about 12 ft more sand
+   overburden and may have a different stress history. Kelbrook should confirm in writing that
+   the B-06 U3/B-08 U2 parameters are applicable to Block C, or provide additional testing.
+
+              Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 14 of 17
+• Secondary compression is not quantified. The computed 5.42 in is primary
+  consolidation only. Secondary compression of the clay is not quantified anywhere in the
+  record and would add to the total. The 5.42 in is therefore not an upper bound.
+• Atterberg limits. GIR Rev.2 §5.1 (p. 11) reports LL 34–39, PL 17–20 and PI 15–19. The
+  Vantree Index Test Data for the B-06 U3 and B-08 U2 samples, and for the CL samples
+  generally, record LL 40–41, PL 19–20 and PI 21. The primary laboratory data govern. This
+  does not affect the settlement calculation but should be corrected in the record.
+• Monitoring point designation. Monthly Progress Report No. 14 (issued 07/06/2026), §9
+  and Figure 9-5, refers to "Block C settlement monitoring station SM-3". The Settlement
+  Monitoring Records identify the 0.61 in point as MP-7. The designation should be corrected
+  in the next progress report.
+• B-06 U-3 depth interval. The B-06 boring log (p. 9) records U-3 over the depth interval
+  10.0–12.5 ft below ground El. 738.1, which corresponds to elevations El. 728.1–725.6 (mid-
+  sample about El. 726.9), while the same log, the GIR (§4.2 and §5.2) and the Vantree
+  records assign the sample a nominal El. 729.5. The nominal elevation is the value carried in
+  the governing records and is used in this review; Kelbrook should reconcile the log depth
+  interval in the record. This does not change the adopted parameters.
+• Design unit weight. The Vantree specimens give total unit weights of 118.3 pcf (B-06 U3)
+  and 118.5 pcf (B-08 U2), while GIR Table 5-1 and the Vantree Summary adopt a design
+  value of 120 pcf. The difference is small; because a higher unit weight raises the computed
+  σ′₀ and therefore slightly reduces the computed settlement, the adopted value is marginally
+  unconservative. σ′₀ is, however, an independent adopted input (Finding 8), so this does not
+  alter the calculated settlement.
+• Completeness of the record. All 15 monitoring rounds, all 12 points and all three
+  benchmark checks are present in the workbook, and the CB-GEO-007 calculation includes
+  all five sheets. No data gaps were found in the records relied upon. The limitation is one of
+  content, not completeness: the consolidation calculation and the Block C-specific
+  consolidation parameters are absent.
+Finding 9. The data have limitations that should be addressed by Kelbrook and the
+Contractor, but none of them changes the controlling finding: CB-GEO-007 omits the
+consolidation settlement, and that settlement is far above the tolerance.
+
+5. CONCLUSION AND RECOMMENDATION
+5.1 Determination
+Determination: NOT VERIFIED (design review). Item 051 is not verified. The Structural
+Engineer of Record’s current calculation does not demonstrate compliance with Specification
+31 20 00 Rev.3 Article 3.6.
+The principal reasons are:
+• CB-GEO-007 Rev.0 does not compute long-term consolidation settlement of the clay (Sheet
+  4: "Not computed"), which is the mechanism that governs Block C settlement (GIR Rev.2
+  §§8.1 and 9.1; DBM Rev.2 §7.3).
+• Using the GIR’s own equation and the project-record parameters, the omitted consolidation
+  settlement is about 5.42 in at Δσ = 900 psf, against a total-settlement tolerance of 1.0 in —
+  about 5.4 times the tolerance on consolidation alone and about 6.3 times when the
+  calculation’s 0.90 in immediate settlement is added.
+• The monitoring record of 0.61 in at MP-7 on 06/26/2026 is an intermediate, still-
+  accelerating reading in a consolidation process expected to run for several years; it is not
+  evidence that the 1.0 in criterion will be met, and it does not validate the calculation’s 0.9
+  in total settlement.
+• Differential settlement is not verified, the calculation geometry is not reconciled with the
+  current sealed drawings, and the calculation contains transcription and document-control
+  errors that must be corrected.
+5.2 Register disposition
+Recommended register disposition: Item 051 remains Open. Do not close it. The following
+entry should be recorded in the Register:
+
+            Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 15 of 17
+Table 5-1 — Register disposition for Item 051
+Field                             Entry
+Item                              051 — Block C spread footings: long-term settlement
+Discipline / category             Geotechnical / Design
+Verification date                 07/20/2026
+Determination                     NOT VERIFIED (design review)
+Status                            Open
+Register entry                    "NOT VERIFIED — see Thelbridge Verification Memorandum Item 051 dated
+                                  07/20/2026; revised CB-GEO-007 and EOR disposition required."
+Response required from            Gregory Nash, PE, Calloway Braddock Structural Engineers, LLC (EOR)
+Response target date              08/03/2026 (recommended; the 07/20/2026 verification due date has been met
+                                  by this memorandum, but the item cannot close until the revised package is
+                                  received and reviewed)
+
+5.3 Products required before Item 051 can be closed
+The following products are required before Item 051 can be re-verified and closed. Each is
+assigned to the party that must produce it.
+Table 5-2 — Products required before Item 051 can be closed
+#    Product required                                                      Responsible party              Required before
+ 1   Revised CB-GEO-007 Rev.1 (or replacement), sealed,                    Gregory Nash, PE —             Before Item 051 can
+     containing: a complete one-dimensional consolidation settlement       Calloway Braddock              be re-verified and
+     calculation for each governing Block C footing; explicit Δσ at        Structural Engineers, LLC      before any additional
+     mid-clay including adjacent-footing superposition; total              (EOR)                          load is applied to
+     settlement (immediate + consolidation, and secondary                                                 Block C.
+     compression if applicable); differential settlement over 30 ft;                                      Recommended target
+     correction of the sample elevations and all citations listed in                                      08/03/2026.
+     Finding 7; resolution of the σ′₀ basis in Finding 8; reconciliation
+     of the calculation geometry to S-101/S-201 Rev.4 or a sealed
+     revision of those drawings; and a point-by-point response to
+     each finding in this memorandum.
+ 2   Mitigation or redesign package, if the revised analysis               EOR (Gregory Nash, PE),        Before any
+     confirms an exceedance — revised sealed drawings and                  with Owner review              construction or
+     calculations for the selected alternative (footing resizing or                                       loading beyond the
+     combining, mat, ground improvement, deep foundations or                                              present Block C
+     other).                                                                                              condition.
+ 3   Written clarification of the σ′₀ derivation and written               Kelbrook Geotechnical, Inc.    With the EOR’s
+     confirmation that the B-06 U3 and B-08 U2 consolidation               — Alden Roscombe, PE           revised submission.
+     parameters are applicable to Block C, with additional testing         (Principal-in-Charge)
+     and parameters if they are not.
+ 4   Continued settlement monitoring at the established 14-day             Rowan Bay Constructors,        Monitoring ongoing;
+     frequency, transmitted to Thelbridge and the EOR; and an as-          Inc. — Steven Kendrow          survey with the
+     built survey/record of Block C footing sizes, locations and           (Project Executive) / Marcus   EOR’s revised
+     underside elevations to resolve the calculation-versus-drawing        Whitfield (Superintendent)     submission.
+     geometry conflict.
+ 5   Re-review and closure of Item 051 upon receipt of a                   Rahul Nimkar (Geotechnical     Upon receipt of
+     satisfactory revised package.                                         Reviewer) / Adrian Vance       actions 1–3.
+                                                                           (Project Engineer),
+                                                                           Thelbridge
+ 6   Owner decision on mitigation or change order, if required.            Rachel Marlbeck —              Upon the EOR’s
+                                                                           University Program Director,   mitigation proposal.
+                                                                           Thornbury State University
+ 7   Record corrections: Atterberg limits in GIR §5.1 and the B-06         Kelbrook / Thelbridge / EOR,   With the next
+     U-3 depth interval (Kelbrook); the SM-3 designation in the next       respectively                   revision or report.
+     Monthly Progress Report (Thelbridge); the S-101 Rev.4 cross-
+     references to S-201 details (EOR).
+
+
+5.4 Interim requirements and hold-point status
+• No additional load on Block C. No additional load is to be applied to Block C — including
+   finishes, MEP, occupancy or other loading — until the EOR issues the written disposition
+   required by Spec 31 20 00 Article 3.6.B and Thelbridge re-verifies Item 051.
+• Notification thresholds. The Contractor should continue monitoring at the established 14-
+   day frequency and immediately report any reading approaching 0.75 in total or 0.375 in
+   differential (75% of the respective tolerances). At 1.0 in total or 0.5 in differential, the
+   Specification 31 20 00 Article 3.6.B notification and stop-load provisions apply.
+              Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 16 of 17
+• EOR notification. Because the predicted settlement of about 5.42 in exceeds the
+  tolerances of Article 3.6.A, the EOR is on notice under Article 3.6.B. This memorandum is to
+  be transmitted to the EOR with the verification package, and the Contractor and EOR are
+  copied for action.
+• Construction of further Block C footings. Should any Block C footings remain to be
+  constructed, they should not proceed on the present S-201 Rev.4 Detail 3 until the
+  geometry conflict in Finding 6 is resolved by the EOR.
+Hold-point clarification. Item 051 is a Block C serviceability item. According to the Register
+SCHEDULE, it is not one of the items conditioning the 07/22/2026 Level-3 Block A/B
+placement (Items 052, 053 and 057 at minimum; Items 050 and 055 supporting). This
+memorandum therefore does not, by itself, withhold that placement. It does mean that the
+Package A verification set is not fully cleared by 07/20/2026 and that Item 051 must be
+reported to the Owner as not verified. The overall hold-point status is to be confirmed by
+Adrian Vance.
+5.5 Re-verification and closure
+On receipt of actions 1 to 3, Rahul Nimkar will re-review the revised calculation and
+clarifications against this memorandum and the GIR and record the revised determination.
+Adrian Vance will issue the final register closure and any hold-point release on Thelbridge
+letterhead. Until then Item 051 remains Open and this memorandum stands as its written
+verification disposition.
+Copies: G. Nash (EOR) and S. Kendrow / M. Whitfield (Rowan Bay) for action; project file.
+
+
+
+Rahul Nimkar
+Geotechnical Reviewer
+Thelbridge Project Management Services - Owner's Representative
+07/20/2026
+
+
+
+
+           Thelbridge | Item 051 — Block C Long-Term Settlement | 07/20/2026 | Page 17 of 17
+

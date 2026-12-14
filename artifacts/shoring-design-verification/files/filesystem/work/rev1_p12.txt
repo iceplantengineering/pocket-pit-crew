@@ -1,0 +1,21 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 12
+Earth pressure triangle (11,400 lb/ft at El. 734.0):
+   arm = 745.5 − 734.0 = 11.5 ft (below tieback)
+   Moment = 11,400 · 11.5 = 131,100 ft-lb/ft
+Surcharge rectangle (1,992 lb/ft at El. 738.0):  arm = 7.5 ft
+   Moment = 1,992 · 7.5 = 14,940 ft-lb/ft
+Earth pressure below subgrade (4,120 lb/ft at El. 724.0):  arm = 21.5 ft
+   Moment = 4,120 · 21.5 = 88,580 ft-lb/ft
+Surcharge below subgrade (332 lb/ft at El. 724.0):  arm = 21.5 ft
+   Moment = 332 · 21.5 = 7,138 ft-lb/ft
+Total driving moment about tieback:  M_driv = 241,758 ft-lb/ft
+Resisting side (moments taken about El. 745.5):
+Passive resistance (2,490 lb/ft at El. 724.0):  arm = 21.5 ft
+   Moment = 2,490 · 21.5 = 53,535 ft-lb/ft
+Net moment about tieback (must be balanced by wall bending; anchor force in Section 7.3 is confirmed):
+M_net = M_driv − M_pass_about_tb = 241,758 − 53,535 = 188,223 ft-lb/ft
+The wall section (Section 11) is sized to develop this moment as a simply-supported beam between the tieback
+and the passive block, with the tieback reaction as computed in Section 7.3.

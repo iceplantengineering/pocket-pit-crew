@@ -1,0 +1,1306 @@
+             SUNDIAL ENGINEERING & SURVEY
+                     4720 South Rainbow Boulevard, Suite 210 · Las Vegas, Nevada 89103
+                                Telephone (702) 555-0142 · NV COA #C-3874
+                                       Professional Engineering · Land Surveying
+
+
+
+                                             MEMORANDUM
+Date:         October 31, 2026 (10/31/2026)
+To:           Garrett Nokes, Vice President — Land Development
+              Callaway Land Partners
+              8880 W. Sunset Road, Suite 400, Las Vegas, NV 89148
+From:         Max Braddock, Project Manager
+              Sundial Engineering & Survey
+CC:           Jonathan R. Kessler, PE, Principal-in-Charge
+              Project File 2201-03
+Re:           Desert Sage Ranch Phase 3 — Section 2 Storm Drain and Detention Reconciliation and
+              Revised Performance Bond Amount
+Project:      Desert Sage Ranch Phase 3 · Job No. 2201-03 · APN 177-27-201-001 (portion)
+              Rainbow Blvd. & Windmill Ln., Las Vegas, NV 89178
+Applications: TM-22-500041 (Tentative Map) · IP-26-100288 (Improvement Plans) · FM-26-100290
+              (Final Map)
+Reference:    Engineer's Estimate of Probable Cost, Estimate Revision 0 — Initial Issue, dated 10/10/2026
+
+
+
+
+1. Purpose and Bottom Line
+At your request, Sundial has checked Section 2 — Storm Drain and Detention of the Phase 3
+Engineer's Estimate against the drainage sheets C-6, C-8 and C-9 of the Phase 3
+Improvement Plans (First Submittal, 08/21/2026) and against the pipe reaches scheduled in
+DSR_Ph3_StormDrain_HGL (issued 07/2026). Every Section 2 quantity has been traced to a
+plan dimension, a station, or a scheduled reach; every Section 2 unit price has been checked
+against the Clark County Uniform Unit Cost Schedule effective 01/01/2026, as supplemented
+by Addendum No. 1 effective 03/01/2026. The results are as follows.
+                                 Bottom-line item                                     Amount
+Section 2 subtotal as carried in Estimate Revision 0                                      $1,276,934.00
+Net Section 2 corrections (this memo)                                                      +$29,956.00
+Corrected Section 2 subtotal                                                             $1,306,890.00
+Revised construction subtotal, Sections 1–8                                               $4,886,521.75
+Section 9 allowances, unchanged                                                            $500,000.00
+Revised estimate total                                                                    $5,386,521.75
+Revised performance bond, rounded up to the next $1,000                                  $5,387,000.00
+
+The revised bond of $5,387,000.00 supersedes the $5,357,000 figure stated in the Estimate
+Revision 0 Summary and in prior correspondence. The $30,000 increase in the rounded
+bond is the Section 2 net change of $29,956.00 carried through the construction subtotal
+and rounded up to the next $1,000 under Schedule §12.02.
+The net change is made up of four line-item corrections: (i) addition of 100 LF of 30-inch
+RCP, item 2.03 (+$13,800.00); (ii) replacement of the 14 EA 48-inch manholes, item 2.35,
+with 10 EA 60-inch manholes, item 2.36 (−$2,100.00); (iii) addition of 22.02 VF of manhole
+additional depth, item 2.38 (+$15,084.00); and (iv) correction of detention basin excavation,
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3               Page 1 of 20
+item 2.44, from 10,000 CY to 10,325.33 CY (+$3,172.00). No other Section 2 quantity or
+unit price changes. The detailed takeoff and the full corrected Section 2 schedule follow in
+Sections 4 and 5.
+    Item                                          Change                                              Amount
+2.03            Add 30-inch RCP, Class III — 100 LF at $138.00                                            +$13,800.00
+2.35 →          Replace 48-inch manholes with 60-inch manholes — 14 EA → 10
+                                                                                                           −$2,100.00
+2.36            EA
+2.38            Add manhole additional depth over 10 ft — 22.02 VF at $685.00                             +$15,084.00
+2.44            Correct basin excavation — 10,000 CY → 10,325.33 CY at $9.75                               +$3,172.00
+Net             Section 2 corrections                                                                   +$29,956.00
+
+
+Three items are flagged and retained at their carried amounts because the published
+schedule has no item matching what the plans show: item 2.30 (Type G curb inlets versus
+schedule Type A), item 2.42 (grouted D50 = 12-inch riprap versus schedule ungrouted D50
+= 12-inch or grouted D50 = 18-inch), and item 2.99 (field connections; no schedule item).
+These flags total $103,500.00 of carried Section 2 value and are described in Section 6. Plan
+features not priced in Section 2 — the basin access ramp, emergency-spillway articulated
+concrete block, vehicle gate, maintenance path and S-15 basin inflow structure — are listed
+in Section 7; none is included in the $1,306,890.00.
+This memo is issued as an interim Section 2 reconciliation in support of the surety-broker
+conversation. It is based on the 08/21/2026 First Submittal plans, which do not incorporate
+the County's 10/09/2026 first-round comments. The Section 2 figures will be rechecked
+against the resubmittal plans and the County's final comment responses before the bond is
+posted.
+
+2. Documents and Governing Revisions
+The following documents were used to set the quantities and prices in this memo. The
+governing revision and date are stated for each.
+                                          Governing revision /
+             Document                                                           Use in this reconciliation
+                                                 date
+                                       First Submittal
+DSR_Ph3_Improvement_Plans_C1-
+                                       08/21/2026; Revision 0 —    Governs plan quantities. Sheets C-6, C-8 and C-9 are
+C9.pdf
+                                       no revision triangles       the Section 2 sources.
+(Design-Drafting/Phase 3)
+                                       issued; unsigned review set
+                                       Issued 07/2026 in support
+DSR_Ph3_StormDrain_HGL.xlsx                                         Governs pipe-reach lengths and structure stations;
+                                       of the 08/21/2026 first
+(Reports-Studies)                                                   reaches R1–R14.
+                                       submittal
+                                       Effective 01/01/2026;
+CC_Unit_Cost_Schedule.pdf              supersedes the 01/01/2025    Governs unit prices, Section 11 allowances, rounding
+(Cost Estimates)                       schedule; Addendum No. 1     and alternate-price procedure.
+                                       effective 03/01/2026
+                                       Estimate Revision 0 —
+DSR_Ph3_Engineers_Estimate.xlsx
+                                       Initial Issue, dated         Baseline being corrected.
+(Cost Estimates)
+                                       10/10/2026
+                                       Revision 1, February 2022;
+DSR_Master_Drainage_Study.pdf                                       Governs the Phase 3 detention allocation of 6.4 acre-
+                                       accepted by CCRFCD
+(Reports-Studies)                                                   feet (Table 4-1).
+                                       02/28/2022
+TM-22-
+500041_Conditions_of_Approval_03                                    Condition 8 requires the bond in the full amount of
+                                       Approved 03/14/2022
+142022.pdf                                                          the engineer's estimate.
+(Correspondence/Agency)
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                             Page 2 of 20
+                                          Governing revision /
+             Document                                                            Use in this reconciliation
+                                                 date
+CC-
+                                                                    Binding for resubmittal, but not incorporated in the
+PW_1stReview_Comments_1009202          First-round comments
+                                                                    08/21/2026 plan quantities. G-4, G-5, G-6 and G-7
+6.pdf                                  dated 10/09/2026
+                                                                    are follow-up items that may affect future quantities.
+(Correspondence/Agency)
+
+
+Precedence applied in this memo: Clark County Code and the tentative-map conditions,
+together with the published unit-cost schedule, govern over the accepted Master Drainage
+Study; the Master Drainage Study and CCRFCD criteria govern over the current Phase 3
+plans; the plans govern over the HGL workbook; the HGL workbook governs over Estimate
+Revision 0; and Estimate Revision 0 governs over internal or preliminary working
+documents.
+Documents read but not used as authority
+ DSR_Ph3_Detention_Calc_prelim.xlsx — marked “PRELIMINARY — internal working
+  file,” dated 09/25/2026. It gives 8.1 ac-ft required storage, a 2-acre footprint, 5.05-ft total
+  depth and a 66.5-acre composite tributary. It conflicts with C-9 and the accepted Master
+  Drainage Study (6.4 ac-ft) and is not a design authority. See Section 9.
+ DSR_Ph3_QAQC_Checklist.xlsx — internal pre-submittal checklist dated 08/18/2026, not
+  a design authority. Its Type A/Type B catch-basin detail references conflict with C-8's
+  Type G note.
+ TM-22-500041_DetailedTeamReview_draft_conditions.pdf — marked “DRAFT — NOT
+  FINAL — DO NOT CITE.” The approved 03/14/2022 conditions were used instead.
+ DSR_Ph2_SIA_and_Bond.pdf, DSR_Ph2_AsBuilts.pdf and other Phase 2 documents —
+  another phase. Read for format and for the existing stub record only; the Phase 2 bond
+  amount is not used.
+ DSR_Ph1-2_Landscape_APPROVED_2022.pdf — prior-phase landscape approval; not
+  Phase 3.
+ Health and Safety documents named “*_original.pdf” and NOT_NVR100000_Ph1-2.pdf —
+  original or terminated documents; not Section 2 authority.
+ Landscape, irrigation, dry utility, street/fire-access, traffic, geotechnical, water-budget,
+  title and survey documents — current or prior documents outside Section 2; read for
+  context only.
+Two documents require particular mention. First, the 10/09/2026 County comment letter is
+binding on the resubmittal but post-dates the 08/21/2026 plans; its General Comments G-4
+(emergency spillway freeboard and apron), G-5 (pipe cover at Sta. 4+80), G-6 (inlet
+capacity) and G-7 (Phase 2 temporary stub tie-in) may affect future quantities but are not
+reflected in the quantities in this memo. Second, the preliminary detention calculation dated
+09/25/2026 has not been used; the accepted Master Drainage Study allocation of 6.4 acre-
+feet and the C-9 Storage Summary Table govern.
+
+3. Conventions and Takeoff Basis
+   Units and currency: U.S. survey feet (LF for pipe, EA for structures, VF for additional
+    manhole depth, CY for excavation, SF/SY for areas, acre-feet for detention storage); U.S.
+    dollars (USD), unit prices to the cent as published, line extensions to the dollar.
+   Datum and coordinate system: NAVD 88 elevations; Nevada State Plane, NAD 83/94
+    HARN, East Zone; basis of bearings N 89°57′42″ E per C-1 General Note 7; ground-to-
+    grid combined factor 1.00006428.
+   Scales: C-6 and C-8 plan views 1″ = 40′; C-8 profile 1″ = 40′ horizontal / 1″ = 4′ vertical;
+    C-9 as noted on the sheet.
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                             Page 3 of 20
+   Takeoff method: quantities are computed from dimensions and stationing, not scaled
+    measurements, except HGL reach R14, which is identified in the HGL workbook as the
+    240-LF plan-view length scaled from Sheet C-6.
+   Stationing: Line A begins at STA 0+00.00 at S-1; S-14 is STA 26+49.65 = 2,649.65 LF.
+    Line B begins at 0+00 at S-14; HGL R14 is 240 LF.
+   Definitions: “curb inlet” means a catch basin/inlet structure; “curb inlet + junction
+    manhole” denotes a combined structure counted as both a curb-inlet component and a
+    manhole component; all manholes are 5-ft inside diameter unless noted; “Actual” means
+    the schedule publishes no unit price; “additional depth” is depth beyond the schedule
+    base depth, measured from rim to invert.
+   Rounding: pipe lengths are rounded up to the next whole foot per the instruction for this
+    check; line extensions are rounded to the dollar; the final bond is rounded up to the next
+    $1,000 per Schedule §12.02.
+   Extraction and document control: the plan sheets were extracted with pdftotext -layout;
+    the C-6, C-8 and C-9 text, the C-8 Structure Schedule and the C-9 Storage Summary
+    Table all extract cleanly. pdfimages -list reports no raster images in the plan set, so no
+    OCR was required. The schedule and storage tables were spot-checked against a 300-dpi
+    rendering before any number was used.
+
+4. Section 2 Reconciliation
+Section 2 of the estimate contains 13 line items in Estimate Revision 0. Each is addressed
+below. The takeoff is organized by pipe, structure/manhole and basin excavation, followed
+by the line-by-line change table.
+
+4.1 Pipe lengths — confirmed, no change
+The HGL workbook schedules 14 reaches (R1–R14). Reaches R1 through R13 comprise the
+Line A trunk from S-1 at STA 0+00.00 to S-14 at STA 26+49.65; reach R14 is the 60-inch
+RCP outfall segment from S-14 south along Line B to S-15, 240 LF. Summing the reaches by
+pipe diameter and rounding each total up to the next whole foot reproduces the three pipe
+quantities carried in Estimate Revision 0. No pipe length changes.
+                                                                                     Rounded       Rev. 0
+     Item          Reach / segment        Calculation from HGL reaches (LF)                                    Result
+                                                                                       (LF)         (LF)
+2.04 — 36″                              213.58 + 183.07 + 213.58 + 259.35 =
+                 R1–R4; S-1 to S-5                                                          870        870   No change
+RCP                                     869.58
+2.06 — 48″
+                 R5–R7; S-5 to S-8      259.35 + 183.07 + 244.09 = 686.51                   687        687   No change
+RCP
+2.08 — 60″       R8–R14; S-8 to S-14    205.95 + 213.58 + 133.49 + 194.51 +
+                                                                                          1,334      1,334   No change
+RCP              plus Line B            198.33 + 147.70 + 240.00 = 1,333.56
+Sources: DSR_Ph3_StormDrain_HGL.xlsx, Pipe Schedule, reaches R1–R14; DSR_Ph3_Improvement_Plans_C1-C9.pdf,
+Sheet C-8 Structure Schedule and profile; Estimate Revision 0, items 2.04, 2.06 and 2.08. C-8's narrative gives the Line A
+total run as 2,649.67 LF while the station table gives 26+49.65 = 2,649.65 LF; the 0.02-ft difference is immaterial and
+the station table was used.
+
+4.2 New 30-inch RCP — item 2.03
+Sheet C-9's Outlet Control Structure detail shows a 30-inch RCP downstream of the
+detention basin outlet headwall. The invert at the headwall face is 2,851.00 ft, and the pipe
+is sloped at 0.25% to the existing shared outfall stub. Sheet C-6 identifies the existing 30-
+inch outfall stub at the southwest corner of the parent parcel with an invert of 2,850.75 ft
+(per the Phase 2 as-builts). The fall is 0.25 ft over a 0.25% slope, giving 100.0 LF. The 30-
+inch RCP is shown on the plans and is within Section 2, but it is not carried in Estimate
+Revision 0. It is added as item 2.03 at the published price of $138.00/LF.
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                             Page 4 of 20
+                  Step                                   Value                                           Source
+                                                                                   C-9, Detail — Outlet Control Structure and
+Invert at basin outlet headwall face          2,851.00 ft
+                                                                                   Orifice Plate
+Invert at existing shared outfall stub        2,850.75 ft                          C-6, Detention Basin — Plan View callouts
+Fall                                          0.25 ft                              2,851.00 − 2,850.75
+                                                                                   C-9, Detail — Outlet Control Structure and
+Slope                                         0.25%
+                                                                                   Orifice Plate
+Calculated length                             0.25 ÷ 0.0025 = 100.0 LF             Calculation
+Rounded length                                100 LF                               Round up to the next whole foot
+Unit price                                    $138.00 / LF                         Schedule item 2.03 — 30-inch RCP
+Extension                                     $13,800.00                           100 LF × $138.00
+The 30-inch RCP is a plan feature missing from Estimate Revision 0. It is added to Section 2, not carried as an unpriced
+reconciliation item.
+
+4.3 Storm drain structures and manhole depth — C-8
+The C-8 Structure Schedule contains 14 structures, S-1 through S-14. Reading each “curb
+inlet + junction manhole” as both a curb-inlet component and a manhole component gives 9
+curb-inlet components (S-2, S-3, S-4, S-5, S-6, S-8, S-9, S-12 and S-13) and 10 manhole
+components (S-1, S-2, S-4, S-6, S-7, S-8, S-10, S-11, S-12 and S-14). S-1 is the 5-ft manhole /
+headwall / cleanout at the upstream end; the second headwall is the C-9 outlet headwall. All
+manholes are 5-ft (60-inch) inside diameter per the C-8 Storm Drain Design Notes (“All
+manholes are 5-foot inside diameter unless noted otherwise”).
+Estimate Revision 0 carries item 2.35 as 14 EA of 48-inch manholes at depth ≤ 8 ft. That
+item does not match the plans: the plan count is 10 manholes, the diameter is 60 inches, and
+several depths exceed the 10-ft base depth of schedule item 2.36. The correct pricing is item
+2.36 (storm drain manhole, 60-inch diameter, depth ≤ 10 ft) for 10 EA, plus item 2.38
+(additional depth beyond the schedule base, per foot) for the depth over 10 ft at S-6, S-7,
+S-8, S-10, S-11, S-12 and S-14.
+                                                                       Invert in    Invert       Depth     Addl. depth
+        Struct.        Type per C-8           Station    Rim (ft)                                                         Manhole?
+                                                                          (ft)      out (ft)      (ft)     > 10 ft (VF)
+                  5′ dia. manhole (headwall
+  S-1                                         0+00.00       2,879.10          —     2,872.10        7.00           0.00     Yes
+                  / cleanout)
+                  Curb inlet + junction
+  S-2                                         2+13.58       2,878.60    2,871.05    2,870.83        7.77           0.00     Yes
+                  manhole
+  S-3             Curb inlet                  3+96.65       2,878.05    2,869.94    2,869.74        8.31           0.00      No
+                  Curb inlet + junction
+  S-4                                         6+10.23       2,877.42    2,868.69    2,868.47        8.95           0.00     Yes
+                  manhole
+  S-5             Curb inlet                  8+69.58       2,876.78    2,867.13    2,866.93        9.85           0.00      No
+                  Curb inlet + junction
+  S-6                                         11+28.93      2,876.10    2,865.61    2,865.39       10.71           0.71     Yes
+                  manhole
+  S-7             Junction manhole            13+12.00      2,875.60    2,864.53    2,864.31       11.29           1.29     Yes
+                  Curb inlet + junction
+  S-8                                         15+56.09      2,874.94    2,863.12    2,862.86       12.08           2.08     Yes
+                  manhole
+  S-9             Curb inlet                  17+62.04      2,874.40    2,861.83    2,861.63       12.77           2.77      No
+                  Junction manhole (PC
+  S-10                                        19+75.62      2,873.85    2,860.58    2,860.36       13.49           3.49     Yes
+                  curve area)
+                  Junction manhole (PT
+  S-11                                        21+09.11      2,873.60    2,859.79    2,859.57       14.03           4.03     Yes
+                  curve area)
+                  Curb inlet + junction
+  S-12                                        23+03.62      2,873.10    2,858.64    2,858.42       14.68           4.68     Yes
+                  manhole
+  S-13            Curb inlet                  25+01.95      2,872.55    2,857.46    2,857.24       15.31           5.31      No
+                  Junction manhole (tie to
+  S-14                                        26+49.65      2,872.10    2,856.58    2,856.36       15.74           5.74     Yes
+                  Line B)
+                  total — 10 manhole
+                  components; 9 curb-
+  Manhole-only                                                                                   115.74           22.02      10
+                  inlet components
+                  excluded
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                         Page 5 of 20
+                                                                    Invert in    Invert       Depth     Addl. depth
+      Struct.             Type per C-8        Station    Rim (ft)                                                        Manhole?
+                                                                       (ft)      out (ft)      (ft)     > 10 ft (VF)
+                   14 structures — depth
+  All structures   and additional-depth                                                       161.98            30.10     10 of 14
+                   columns include all 14
+Source: DSR_Ph3_Improvement_Plans_C1-C9.pdf, Sheet C-8, Structure Schedule — Line A (S-1 through S-14). Depth is
+rim elevation minus invert-out elevation (the lower invert); S-1 has no invert-in. S-3, S-5, S-9 and S-13 are curb inlets only
+and are not counted as manhole components; their depths are shown for completeness but are not included in the 115.74
+ft / 22.02 VF manhole-only totals for items 2.36/2.38. All 14 structures total 161.98 ft and 30.10 VF; the manhole-only
+totals are 115.74 ft and 22.02 VF.
+
+                             Manhole correction                                   Quantity      Unit price             Amount
+Item 2.36 — 60-inch storm drain manhole, depth ≤ 10 ft                               10 EA       $8,750.00               $87,500.00
+Item 2.38 — additional depth beyond 10 ft                                          22.02 VF           $685.00            $15,084.00
+Less: item 2.35 carried in Revision 0 — 48-inch manhole, depth ≤ 8
+                                                                                     14 EA       $6,400.00              −$89,600.00
+ft
+Net manhole correction                                                                                              +$12,984.00
+22.02 VF = 0.71 (S-6) + 1.29 (S-7) + 2.08 (S-8) + 3.49 (S-10) + 4.03 (S-11) + 4.68 (S-12) + 5.74 (S-14). The unrounded
+extension of item 2.38 is $15,083.70; rounded to the dollar per Schedule §12.02 it is $15,084.00.
+
+S-1 is intentionally counted in both item 2.36 and item 2.40. The C-8 Structure Schedule
+types S-1 as “5′ dia. manhole (headwall / cleanout)”; the HGL Junction Losses tab treats S-1
+as a 5-ft manhole with an entrance loss; and the C-8 profile shows the headwall/cleanout at
+the upstream terminus. Item 2.36 prices the precast 5-ft manhole, frame and cover; item
+2.40 prices the cast-in-place headwall/cleanout. The dual classification is not a double count
+of the same work and is retained in the primary figure. Sensitivities for either single
+classification are shown in Section 6.
+
+4.4 Detention basin excavation — item 2.44
+The C-9 Storage Summary Table computes storage by the average-end-area method
+between contours at 1-foot intervals from the basin bottom (elevation 2,851.00) to the 100-
+year water surface (elevation 2,857.91). The cumulative storage at the 100-year water
+surface is 6.40 acre-feet, and the table is keyed to the accepted Master Drainage Study
+allocation. The Master Drainage Study, Revision 1 (February 2022), Table 4-1, assigns Phase
+3 a detention volume of 6.4 acre-feet, consistent with C-9. Estimate Revision 0 describes
+item 2.44 as the “6.4 ac-ft allocation” but carries a rounded quantity of 10,000 CY.
+Converting the 6.40 acre-foot storage volume to cubic yards gives 10,325.33 CY. The
+quantity is corrected; the unit price of $9.75/CY is unchanged.
+                   Step                                  Value                                        Source
+                                                                                C-9 Storage Summary Table at 100-yr WSEL
+Phase 3 detention allocation                6.40 acre-feet
+                                                                                2,857.91; MDS Rev. 1 Table 4-1
+                                            6.40 × 43,560 ÷ 27 =
+Conversion                                                                      Calculation (43,560 SF/acre; 27 CF/CY)
+                                            10,325.33 CY
+                                                                                Schedule item 2.44 — detention basin
+Unit price                                  $9.75 / CY
+                                                                                excavation
+Calculated extension                        $100,671.97 → $100,672.00           10,325.33 CY × $9.75; round to dollar
+Carried in Revision 0                       10,000 CY / $97,500.00              Estimate Revision 0, item 2.44
+Change                                      +325.33 CY / +$3,172.00             Calculation
+The preliminary detention calculation (DSR_Ph3_Detention_Calc_prelim.xlsx) shows 8.1 ac-ft and a 2-acre footprint with
+5.05-ft total depth. It is marked “PRELIMINARY — internal working file,” is dated 09/25/2026, and includes a 66.5-acre
+composite tributary; it is not consistent with C-9 or the accepted MDS and was not used. See Section 9.
+
+4.5 Line-by-line quantity and unit-price changes
+The following table lists every Section 2 quantity or unit-price change from Estimate
+Revision 0, with the sheet or schedule basis for each. No other Section 2 line changes.
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                      Page 6 of 20
+                                                                                 Revision 0           Corrected
+  Item       Change and description                  Sheet basis              (quantity @ unit     (quantity @ unit       Change
+                                                                              price = amount)      price = amount)
+            Add 30-inch RCP, Class III,     C-9 Outlet Control Structure
+            complete in place. The 30-      detail (invert at headwall
+                                                                                   0 LF @ — =      100 LF @ $138.00
+2.03        inch outfall from the basin     2,851.00; 0.25% slope); C-6                                                  +$13,800.00
+                                                                                         $0.00         = $13,800.00
+            outlet headwall is shown on     Plan View (existing 30-inch
+            C-9 but is not in Revision 0.   stub invert 2,850.75)
+            Replace 48-inch storm drain     C-8 Structure Schedule (10
+            manholes, depth ≤ 8 ft, with    manhole components); C-8
+                                                                                      14 EA @              10 EA @
+2.35 →      60-inch storm drain             Storm Drain Design Notes
+                                                                                   $6,400.00 =          $8,750.00 =       −$2,100.00
+2.36        manholes, depth ≤ 10 ft;        (“All manholes are 5-foot
+                                                                                    $89,600.00           $87,500.00
+            correct quantity from 14 to     inside diameter unless noted
+            10.                             otherwise”)
+                                            C-8 Structure Schedule rim
+            Add storm drain manhole                                                                      22.02 VF @
+                                            and invert-out elevations              0 VF @ — =
+2.38        additional depth beyond the                                                                   $685.00 =      +$15,084.00
+                                            (S-6, S-7, S-8, S-10, S-11,                  $0.00
+            10-ft schedule base.                                                                         $15,084.00
+                                            S-12, S-14)
+            Correct detention basin
+                                            C-9 Storage Summary Table
+            excavation quantity from                                              10,000 CY @        10,325.33 CY @
+                                            (6.40 ac-ft at 100-yr WSEL
+2.44        10,000 CY to the 6.40 acre-                                                $9.75 =               $9.75 =      +$3,172.00
+                                            2,857.91); C-6 basin plan;
+            foot storage conversion;                                               $97,500.00           $100,672.00
+                                            MDS Rev. 1 Table 4-1
+            unit price unchanged.
+
+Net         Total Section 2 change                                                                                      +$29,956.00
+All other Section 2 items are unchanged or are flagged and retained; see Sections 5 and 6. The unrounded corrected
+Section 2 total is $1,306,889.70; line extensions rounded to the dollar give $1,306,890.00.
+
+4.6 Arithmetic proof of the corrected subtotal
+                                      Reconciliation step                                                      Amount
+Section 2 subtotal, Estimate Revision 0                                                                               $1,276,934.00
+Less: item 2.35 — 14 EA 48-inch manholes                                                                               −$89,600.00
+Add: item 2.36 — 10 EA 60-inch manholes                                                                                +$87,500.00
+Add: item 2.38 — 22.02 VF additional depth                                                                             +$15,084.00
+Add: item 2.03 — 100 LF 30-inch RCP                                                                                    +$13,800.00
+Add: item 2.44 — 325.33 CY additional excavation                                                                        +$3,172.00
+Corrected Section 2 subtotal (sum of rounded line extensions)                                                     $1,306,890.00
+Memo only: unrounded corrected Section 2 total                                                                        $1,306,889.70
+The $1,276,934.00 starting subtotal is the sum of the 13 Section 2 line extensions in the Estimate workbook (items 2.04
+through 2.99). The $1,306,890.00 result is the sum of the 15 corrected line extensions in Section 5.
+
+
+5. Corrected Section 2 Schedule
+The complete corrected Section 2 is reproduced below so that the subtotal can be checked
+line by line. The “Status / basis” column identifies whether the line is unchanged, revised,
+added, or flagged and retained at the carried amount. The subtotal is the sum of the
+extended amounts shown.
+ Item             Description                 Qty         Unit   Unit price        Extended                  Status / basis
+         30-inch RCP, Class III,                                                                 Added — C-9 outlet detail; C-6 stub
+2.03                                                100   LF         $138.00          $13,800.00
+         complete in place                                                                       invert
+         36-inch RCP, Class III, in
+2.04                                                870   LF         $172.00         $149,640.00 Unchanged — C-8 / HGL R1–R4
+         trench, complete in place
+         48-inch RCP, Class III, in
+2.06                                                687   LF         $258.00         $177,246.00 Unchanged — C-8 / HGL R5–R7
+         trench, complete in place
+         60-inch RCP, Class III, in
+2.08                                            1,334     LF         $372.00         $496,248.00 Unchanged — C-8 / HGL R8–R14
+         trench, complete in place
+                                                                                                 Flagged — C-8 specifies Type G; no
+         Catch basin, Type A, standard
+2.30                                                12    EA       $4,850.00          $58,200.00 Type G schedule item; carried
+         curb inlet, depth ≤ 6 ft
+                                                                                                 amount retained
+                                                                                                   Retained — no plan dimension or
+2.34     Drop inlet, area drain                      2    EA       $3,900.00           $7,800.00
+                                                                                                   stationing
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                        Page 7 of 20
+ Item             Description               Qty           Unit   Unit price        Extended                    Status / basis
+         Storm drain manhole, 60-inch
+2.36                                               10     EA        $8,750.00         $87,500.00 Revised — C-8 Structure Schedule
+         dia., depth ≤ 10 ft
+         Storm drain manhole
+2.38                                             22.02    VF         $685.00          $15,084.00 Added — C-8 rim/invert elevations
+         additional depth beyond 10 ft
+         Junction structure, cast-in-
+2.39                                               60     CY        $1,150.00         $69,000.00 Retained — no plan dimension
+         place, sized per plan
+         Headwall, cast-in-place, up to
+2.40                                                  2   EA        $5,400.00         $10,800.00 Unchanged — C-8 S-1 and C-9 outlet
+         48-inch pipe
+                                                                                                 Flagged — C-9 specifies grouted
+         Riprap, D50 = 12 inches, on
+2.42                                              500     SY           $86.00         $43,000.00 D50 = 12 in.; no exact schedule
+         filter fabric
+                                                                                                 item; carried amount retained
+         Detention basin excavation,
+2.44                                       10,325.33      CY            $9.75        $100,672.00 Revised — C-9 storage 6.40 ac-ft
+         unclassified material
+         Detention basin outlet                                                                     Unchanged — schedule “Actual”;
+2.45                                                  1   LS      $28,000.00          $28,000.00
+         structure, per plan                                                                        carried amount stands
+         Detention basin fencing, 6-ft
+2.46     chain link with 3-strand                1,400    LF           $34.00         $47,600.00 Retained — no plan length
+         barbed
+         Field connections to Phase 2
+                                                                                                    Flagged — no schedule item; carried
+2.99     storm outfall and adjustments,               1   LS        $2,300.00          $2,300.00
+                                                                                                    amount retained
+         allowance
+         Section 2 subtotal — Storm                                                                 Sum of the 15 line extensions
+                                                                                  $1,306,890.00
+         Drain and Detention                                                                        above
+Unit prices are from CC_Unit_Cost_Schedule.pdf effective 01/01/2026 (item numbers as shown). The removed item 2.35
+(14 EA × $6,400.00 = $89,600.00) is not carried; its replacement is item 2.36 plus item 2.38. Line extensions are
+rounded to the dollar; the sum of the rounded extensions is $1,306,890.00.
+
+
+6. Flagged and Retained Items
+The following items remain in the corrected Section 2 subtotal at the amounts carried in
+Estimate Revision 0. They are identified so that the surety broker and the County can see
+what is unresolved. Each is either (i) an item for which the published schedule has no
+matching item for what the plans show, (ii) an item for which the 08/21/2026 plans give no
+dimension or stationing, or (iii) an item the schedule prices as “Actual” for which the carried
+amount stands. None has been deleted or repriced.
+                                                                                                                             Amount
+       Item               Issue and plan basis                   Schedule status                     Disposition
+                                                                                                                             carried
+                                                                                             Flagged. No exact
+              C-8 Storm Drain Design Notes: “Curb
+                                                                                             schedule item. The carried
+              inlets are Type G with 8-foot opening        Schedule 2.30 is Type A,
+                                                                                             12 EA / $58,200.00 is
+              per Clark County Standard Drawing            standard curb inlet, depth ≤
+2.30                                                                                         retained. The 9-versus-12
+              SD-305.” C-8 Structure Schedule              6 ft; 2.31 is Type A additional
+Catch basin,                                                                                 count difference and the        $58,200.00
+              shows 9 curb-inlet components (S-2,          depth; 2.32 is Type B; 2.33 is
+Type A, 12 EA                                                                                Type G configuration are
+              S-3, S-4, S-5, S-6, S-8, S-9, S-12,          a combination inlet. No Type
+                                                                                             unresolved pending County
+              S-13). Estimate carries 12 EA of Type        G item exists.
+                                                                                             direction or an approved
+              A.
+                                                                                             alternate price.
+               C-9 Emergency Spillway detail:                                                Flagged. No exact
+               downstream apron is 15′ × 20′               Schedule 2.42 is ungrouted        schedule item. The carried
+               grouted riprap, D50 = 12 in.; C-6           riprap D50 = 12 in. at            500 SY / $43,000.00 is
+2.42
+               notes riprap protection at the outfall      $86.00/SY; 2.43 is grouted        retained. The grouted D50
+Riprap, D50 =                                                                                                                $43,000.00
+               pipe invert and at the spillway             riprap D50 = 18 in. at            = 12 in. specification is not
+12 in., 500 SY
+               discharge point per SD-402. The             $128.00/SY. No grouted D50        priced; an approved
+               outfall riprap quantity is not              = 12 in. item exists.             alternate would be
+               dimensioned.                                                                  required.
+               No schedule item for field
+               connections to the Phase 2 storm
+2.99
+               outfall structure and adjustments.                                            Flagged. The carried
+Field
+               C-8 requires the contractor to expose       No matching schedule item.        $2,300.00 allowance is             $2,300.00
+connections, 1
+               and verify the existing Phase 2 stub                                          retained.
+LS
+               at Sta. 3+60 prior to the Line B tie-in
+               at S-14.
+2.34             The 08/21/2026 plans give no                                                Retained. The carried 2 EA
+                                                           Schedule 2.34 matches the
+Drop inlet, 2    dimension or stationing for a drop                                          / $7,800.00 stands under           $7,800.00
+                                                           description.
+EA               inlet / area drain.                                                         the no-dimension rule.
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                          Page 8 of 20
+                                                                                                                          Amount
+     Item               Issue and plan basis                   Schedule status                   Disposition
+                                                                                                                          carried
+                                                                                          Retained. The carried 60
+                 The 08/21/2026 plans give no
+2.39                                                                                      CY / $69,000.00 stands
+                 dimension for a cast-in-place junction
+Junction                                                  Schedule 2.39 matches the       under the no-dimension
+                 structure. S-15 is shown as a basin                                                                     $69,000.00
+structure, 60                                             description.                    rule; it is the allowance
+                 inflow structure but has no type or
+CY                                                                                        used to absorb S-15
+                 dimensions.
+                                                                                          pending confirmation.
+2.46             The 08/21/2026 plans identify basin                                      Retained. The carried
+Detention        appurtenances and HOA ownership          Schedule 2.46 matches the       1,400 LF / $47,600.00
+                                                                                                                         $47,600.00
+basin fencing,   but give no fence length or              description.                    stands under the no-
+1,400 LF         stationing.                                                              dimension rule.
+2.45
+                 C-9 shows a 4′ × 4′ reinforced                                           Carried amount stands.
+Detention
+                 concrete headwall with a 12″ × 18″       Schedule 2.45 is “Actual, ≥     The $28,000.00 lump sum
+basin outlet                                                                                                             $28,000.00
+                 orifice plate and trash rack at the      $18,000.”                       is retained per the “Actual”
+structure, 1
+                 basin outlet.                                                            rule.
+LS
+Flagged total: $58,200.00 + $43,000.00 + $2,300.00 = $103,500.00. Retained total (2.34, 2.39, 2.46 and 2.45):
+$152,400.00. All of these amounts are included in the $1,306,890.00 subtotal.
+
+Flag rule applied. The instructions for this check were: price off the published schedule;
+where the schedule gives an “Actual,” the amount already carried stands; flag an item only
+where the schedule has nothing matching what the plans show, and leave the amount
+already carried in the subtotal for anything flagged; and where the plans give no dimension
+or stationing for a line item already in the estimate, the quantity already carried stands.
+Items 2.30, 2.42 and 2.99 meet the flag test; items 2.34, 2.39 and 2.46 meet the no-
+dimension test; item 2.45 meets the “Actual” test. All are retained at the carried amounts
+shown.
+Sensitivity — not part of the $5,387,000 primary figure
+For information only, the following outcomes would change the Section 2 subtotal if the
+County or the design team resolves a flag differently. They are not included in the primary
+bond figure and are not a recommendation.
+                                                                   Change to            Indicative Section
+                         Scenario                                                                                 Indicative bond
+                                                                   Section 2                     2
+Primary figure in this memo                                                      —           $1,306,890.00               $5,387,000
+Type G inlets accepted and priced as Type A with
+                                                                       +$7,504.25            $1,314,394.25               $5,395,000
+additional depth (9 EA + 46.43 VF under 2.31)
+Access ramp approved under item 2.47 (227.78 SY ×
+                                                                       +$7,288.89            $1,314,178.89               $5,394,000
+$32.00)
+Type G + access ramp (both of the above)                             +$14,793.14             $1,321,683.14               $5,402,000
+S-1 treated solely as a headwall, not a manhole
+                                                                       −$8,750.00            $1,298,140.00               $5,378,000
+(removes 1 EA from 2.36)
+S-1 treated solely as a manhole, not a headwall
+                                                                       −$5,400.00            $1,301,490.00               $5,382,000
+(removes 1 EA from 2.40)
+Sensitivity calculations: Type G as Type A = 9 × $4,850 + 46.43 VF × $475 = $65,704.25 versus $58,200.00 carried, a
+difference of +$7,504.25. Access ramp = (2,859.20 − 2,851.00) ÷ 0.06 = 136.67 LF × 15 ft = 2,050 SF = 227.78 SY ×
+$32.00 = $7,288.89. Type G + access ramp = $7,504.25 + $7,288.89 = $14,793.14. S-1 removed from 2.36 = 1 EA ×
+$8,750.00 = $8,750.00; S-1 removed from 2.40 = 1 EA × $5,400.00 = $5,400.00. Changes are shown to the cent; the
+indicative bonds are rounded up to the next $1,000.
+
+
+7. Plan Features Shown but Not Priced in Section 2
+The plans show the following physical features within Section 2 scope that are not priced in
+Estimate Revision 0 and for which the published schedule has no exact item. They are not
+included in the corrected Section 2 subtotal. They are recorded here for the reconciliation
+and for the surety broker's awareness; if any is later priced under an approved alternate or
+a schedule item, the bond will need to be revised.
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                        Page 9 of 20
+         Feature                    Plan basis                     Why not priced                 Potential treatment / note
+                          C-6 Notes (“Maintenance
+                          access ramp … ramp surface        Schedule 2.47 is an access
+                                                                                              If approved under 2.47: ramp length
+                          to be 6-inch aggregate base       ramp of 4″ AC over 6″
+Basin access ramp —                                                                           = 8.20 ft ÷ 0.06 = 136.67 LF; area =
+                          course”); C-9 Detail — Access     aggregate base — a different
+15′ wide, 6% grade, 6″                                                                        15 ft × 136.67 LF = 2,050 SF =
+                          Ramp (15′ wide; 6% grade; 6″      surface section. No exact
+aggregate base                                                                                227.78 SY; 227.78 SY × $32.00 =
+                          aggregate base over               schedule match; no alternate
+                                                                                              $7,288.89. Not included.
+                          compacted subgrade; ramp          price has been approved.
+                          within east berm).
+                          C-9 Detail — Emergency
+Emergency spillway —
+                          Spillway (Weir): crest                                              Unpriced. ACB area = 120 SF; apron
+20′ × 6′ articulated                                        No ACB schedule item.
+                          2,858.50; weir length 20′;                                          = 300 SF = 33.33 SY. The grouted
+concrete block over                                         Grouted D50 = 12″ riprap has
+                          weir width 6′; 12″ × 18″ ACB                                        apron is addressed only by the item
+geotextile; 15′ × 20′                                       no exact schedule item (see
+                          over geotextile; downstream                                         2.42 flag; no separate amount is
+grouted riprap apron,                                       item 2.42 flag).
+                          apron 15′ × 20′ grouted                                             added.
+D50 = 12″
+                          riprap D50 = 12″.
+                          C-9 Detail — Access Ramp:
+                                                            Schedule 10.06 is a 12′
+                          “Vehicle gate at top of ramp:                                       Unpriced. If a gate is later approved
+Vehicle gate — 12′                                          tubular-steel vehicular gate
+                          12′ wide swing gate, chain-                                         under 10.06, the schedule price is
+chain-link swing gate                                       with hardware — a different
+                          link with privacy slats, locked                                     $3,850.00 per EA; not included in
+with privacy slats                                          material and type. Section 10
+                          with HOA maintenance                                                Section 2.
+                                                            is outside Section 2.
+                          padlock.”
+                          C-9 Cross-Section B–B′:           No length dimension is given,
+Perimeter maintenance
+                          “Perimeter maintenance path       and there is no schedule item     Unpriced. Length to be confirmed;
+path — 12′ wide, 6″
+                          at top of north berm, 12′ wide,   for an aggregate-base-only        the path is on the north berm only.
+aggregate base
+                          6″ aggregate base.”               path.
+                          C-6 / C-8 narrative: Line B       No structure type or
+                          carries the outfall reach to      dimensions are shown on C-6
+                                                                                              Retained within the item 2.39
+S-15 basin inflow         basin inflow structure S-15       or C-8; S-15 is not in the C-8
+                                                                                              junction-structure allowance pending
+structure                 (shown on Sheet C-6). HGL         Structure Schedule. No
+                                                                                              confirmation; no separate addition.
+                          worksheet: rim 2,859.20;          schedule item can be selected
+                          invert 2,852.50.                  with confidence.
+                                                            Covered by the item 2.45
+Orifice plate, trash rack
+                          C-9 Detail — Outlet Control       “Detention basin outlet           No separate addition; included in the
+and 4′ × 4′ reinforced
+                          Structure and Orifice Plate.      structure, per plan” lump sum     $28,000.00 item 2.45 amount.
+concrete headwall
+                                                            (schedule “Actual”).
+                          C-9 Cross-Section B–B′: “12″
+Basin side-slope
+                          topsoil / hydroseed on side
+topsoil/hydroseed and                                       Landscape and earthwork           Not in Section 2; to be addressed
+                          slopes; basin bottom lined
+6″ compacted native                                         scope outside Section 2.          under Sections 1 and 6 if required.
+                          with 6″ compacted native
+soil basin bottom
+                          soil.”
+                          C-8 Structure Schedule, S-1;      Priced under item 2.40            Included in 2.40; no separate
+S-1 headwall / cleanout
+                          C-8 profile.                      headwall.                         addition.
+Existing Phase 2 stub
+                          C-8 Storm Drain Design
+at Sta. 3+60 on                                             Connection/adjustment             Included in item 2.99; no separate
+                          Notes; C-8 Structure
+Chuckwalla Way and                                          allowance.                        addition.
+                          Schedule S-14.
+S-14 tie-in
+The 30-inch RCP is not listed here because it is priced in the corrected subtotal as item 2.03. The basin outlet headwall,
+orifice plate and trash rack are covered by item 2.45; the S-1 headwall/cleanout is covered by item 2.40; the Phase 2 stub
+connection is covered by item 2.99.
+
+
+8. Revised Bond Calculation
+The revised bond is computed from the corrected Section 2 subtotal and the unchanged
+balances of Sections 1 through 9. Sections 1, 3, 4, 5, 6, 7 and 8 are carried exactly as issued
+in Estimate Revision 0; only Section 2 changes.
+  Sec.                    Description                              Rev. 0                   Corrected               Change
+   1      Earthwork                                                 $504,191.75               $504,191.75                      $0.00
+   2      Storm Drain and Detention                               $1,276,934.00              $1,306,890.00           +$29,956.00
+   3      Streets and Paving                                      $1,037,800.00              $1,037,800.00                     $0.00
+   4      Wet Utilities (Water and Sanitary Sewer)                $1,031,100.00              $1,031,100.00                     $0.00
+          Dry Utilities (Joint Trench and
+   5                                                                $517,200.00               $517,200.00                      $0.00
+          Appurtenances)
+          Landscape and Irrigation (Common
+   6                                                                $389,340.00               $389,340.00                      $0.00
+          Areas)
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                     Page 10 of 20
+  Sec.                  Description                              Rev. 0                 Corrected                   Change
+   7     Monumentation and Survey                                  $40,000.00                 $40,000.00                       $0.00
+   8     Traffic Control and Signage                               $60,000.00                 $60,000.00                       $0.00
+         Construction subtotal, Sections 1–8                  $4,856,565.75             $4,886,521.75               +$29,956.00
+         Mobilization, bonds and insurance
+   9                                                              $500,000.00               $500,000.00                        $0.00
+         ($350,000) plus contingency ($150,000)
+         Revised estimate total                               $5,356,565.75             $5,386,521.75               +$29,956.00
+         Bond — rounded up to the next
+                                                              $5,357,000.00             $5,387,000.00               +$30,000.00
+         $1,000 (Schedule §12.02)
+Sources: Estimate Revision 0, Estimate and Summary sheets (original section subtotals and $5,357,000 bond); corrected
+Section 2 subtotal from Section 5 of this memo; Section 9 per Addendum No. 1 §§11.05 and 11.06.
+
+Calculation: revised construction subtotal $4,886,521.75 + Section 9 allowances
+$500,000.00 = $5,386,521.75. Rounded up to the next $1,000: $5,387,000.00. The $30,000
+increase over the Revision 0 bond is the $29,956.00 Section 2 net change rounded up at the
+final step.
+Per TM-22-500041 Condition 8, the performance bond is furnished in the full amount of the
+engineer's estimate of probable cost of the public improvements associated with the phase.
+Per Schedule §12.02, the final bonded amount is rounded up to the next $1,000. Section 9
+allowances are unchanged: $350,000 mobilization, demobilization, bonds and contractor's
+insurance plus $150,000 contingency = $500,000, as agreed under Addendum No. 1 §§11.05
+and 11.06. Item 11.02 (design, survey and construction inspection) is owner-carried and is
+not applied.
+
+ Bond statement: The $5,357,000 bond statement in the Estimate Revision 0 Summary is
+ superseded for surety-broker purposes by $5,387,000. If a labor-and-material bond is separately
+ required, it is posted at the same amount per the estimate Summary.
+
+
+
+9. Conflicts and Precedence
+The following conflicts were identified in the source documents. For each, the governing
+source and the resolution used in this memo are stated.
+                                                                                                      Governing source and
+       Topic                    Source A                               Source B
+                                                                                                           resolution
+                  C-6 Plan View, C-9 Storage                                                      C-9 / MDS governs. The
+                                                          DSR_Ph3_Detention_Calc_prelim.x
+Phase 3 detention Summary Table and MDS Rev. 1                                                    preliminary calculation is
+                                                          lsx (09/25/2026): 8.1 ac-ft; 2-acre
+storage /         Table 4-1 / Appendix D: 6.4 ac-ft;                                              explicitly preliminary and
+                                                          footprint; 5.05-ft total depth; 66.5-
+geometry          293′ × 195′ top of berm; 129′ bottom                                            includes offsite tributary; 6.4 ac-
+                                                          acre composite tributary.
+                  width; 8.2-ft depth.                                                            ft is used.
+                                                                                                  C-8 current plan sheet governs;
+                                                                                                  the QAQC checklist is an internal
+                   C-8 Storm Drain Design Notes: curb     DSR_Ph3_QAQC_Checklist.xlsx:
+                                                                                                  checklist, not design authority.
+Catch-basin type   inlets are Type G with 8-foot          Type A and Type B catch-basin
+                                                                                                  Type G governs the specification,
+                   opening per SD-305.                    detail references.
+                                                                                                  but no Type G schedule item
+                                                                                                  exists (see item 2.30 flag).
+                                                                                                  C-8 governs the plan count, but
+                                                                                                  because the schedule has no
+                   C-8 Structure Schedule: 9 curb-inlet                                           Type G item, the carried 12 EA /
+Catch-basin
+                   components (S-2, S-3, S-4, S-5, S-6,   Estimate item 2.30: 12 EA Type A.       $58,200.00 is retained per the
+quantity
+                   S-8, S-9, S-12, S-13).                                                         flag rule. The unresolved 9-
+                                                                                                  versus-12 count difference is
+                                                                                                  recorded.
+                   C-8 Storm Drain Design Notes and                                               C-8 governs. Item 2.35 is
+Manhole            Structure Schedule: all manholes 5-                                            replaced by item 2.36 (60-inch,
+                                                          Estimate item 2.35: 14 EA, 48-inch
+diameter and       ft (60-in) inside diameter; rim-to-                                            depth ≤ 10 ft) for 10 EA plus
+                                                          diameter, depth ≤ 8 ft.
+depth              invert-out depths 7.00–15.74 ft; 10                                            item 2.38 additional depth for
+                   manhole components.                                                            22.02 VF.
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                     Page 11 of 20
+                                                                                                    Governing source and
+      Topic                       Source A                              Source B
+                                                                                                         resolution
+                     C-6 / C-9: grouted riprap D50 = 12″                                        C-9 governs the material. No
+                                                           Schedule 2.42: ungrouted D50 =
+                     at the emergency-spillway apron;                                           exact schedule item; item 2.42 is
+Riprap material                                            12″ at $86.00/SY; 2.43: grouted
+                     outfall riprap quantity not                                                flagged and the carried 500 SY /
+                                                           D50 = 18″ at $128.00/SY.
+                     dimensioned.                                                               $43,000.00 is retained.
+                                                                                                The elevations and arithmetic
+Emergency-                                                 C-9 detail text says 0.71 ft above   (0.59 ft) are used for geometry.
+                     C-9 Detail: crest 2,858.50 − 100-yr
+spillway                                                   the 100-year water surface; the      The text discrepancy is noted for
+                     WSEL 2,857.91 = 0.59 ft.
+freeboard                                                  Basin Notes say 0.60 ft.             correction; no Section 2 quantity
+                                                                                                effect.
+                                                                                                The station table is used; the
+                     C-8 Structure Schedule: S-14 at STA   C-8 narrative: Line A total run
+C-8 total run                                                                                   0.02-ft difference is immaterial
+                     26+49.65 = 2,649.65 LF.               2,649.67 LF.
+                                                                                                to pipe quantities.
+                                                                                                C-9 governs the scope. No exact
+                                                                                                schedule match; the ramp is
+                     C-6 / C-9: 15′ wide, 6% grade, 6″     Schedule 2.47: access ramp, 4″ AC
+Access ramp                                                                                     flagged as unpriced, with
+                     aggregate base.                       over 6″ aggregate base.
+                                                                                                potential 2.47 pricing only if
+                                                                                                approved.
+                                                                                                C-9 governs; no exact match,
+                     C-9: 12′ chain-link swing gate with   Schedule 10.06: 12′ tubular-steel
+Vehicle gate                                                                                    and 10.06 is outside Section 2.
+                     privacy slats.                        vehicular gate with hardware.
+                                                                                                Flagged as unpriced.
+                                                                                                Design-review item, not a
+                                                           CC-PW comment G-5:                   quantity change in this memo.
+Pipe cover at Sta.   C-8 profile note: minimum 4.0-ft      approximately 2.6 ft at Sta. 4+80    To be resolved in the comment
+4+80                 clearance below finish grade.         against a 3.0-ft minimum for the     response / resubmittal; if the
+                                                           pipe class shown.                    profile changes, pipe quantities
+                                                                                                will be rechecked.
+Conflict resolution follows the precedence stated in Section 2: codes and conditions and the published schedule; then the
+accepted Master Drainage Study / CCRFCD criteria; then the current Phase 3 plans; then the HGL workbook; then
+Estimate Revision 0; then internal/preliminary documents.
+
+
+10. Requirements and Exclusions
+   Scope discipline: this memo stays strictly in Section 2. No changes are made to Sections
+    1, 3, 4, 5, 6, 7 or 8. The corrected Section 2 subtotal simply flows into the construction
+    subtotal.
+   Section 9 allowances: unchanged at $350,000 mobilization/bonds/insurance plus
+    $150,000 contingency = $500,000. Addendum No. 1 §§11.05 and 11.06 governs; item
+    11.02 is owner-carried and is not applied.
+   Pricing source: only the effective 01/01/2026 Uniform Unit Cost Schedule, as
+    supplemented by Addendum No. 1 effective 03/01/2026. No project-specific pricing and
+    no alternate prices have been approved. Schedule §12.04 requires an “A” suffix and
+    County approval for alternate prices.
+   “Actual” items: where the schedule says “Actual,” the amount already carried stands.
+    Item 2.45, detention basin outlet structure, remains $28,000.00.
+   No matching schedule item: items 2.30 (Type G catch basins), 2.42 (grouted D50 = 12″
+    riprap) and 2.99 (field connections) are flagged, and the carried amounts remain in the
+    subtotal.
+   No plan dimension or stationing: items 2.34 (drop inlet, 2 EA), 2.39 (junction structure,
+    60 CY) and 2.46 (fencing, 1,400 LF) are retained at the carried quantities. Item 2.99 (1
+    LS) is also retained at the carried allowance.
+   Rounding: pipe lengths are rounded up to the next whole foot; line extensions are
+    rounded to the dollar; the final bond is rounded up to the next $1,000 per Schedule
+    §12.02.
+   Exclusions: offsite and prior-phase work; Phase 2 bond items; landscape and irrigation;
+    wet and dry utilities; streets and paving; traffic control and signage; survey and
+    monumentation; geotechnical; and all other non-Section 2 scope. The estimate covers
+    Phase 3 improvements only.
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                  Page 12 of 20
+   Escalation: no escalation reserve is included. Schedule §11.04 would add 3% per year
+    beyond a 24-month bond term if applicable; a term of 24 months or less is assumed in
+    this memo.
+   County comments: the 10/09/2026 first-round comments are binding for the resubmittal
+    but are not incorporated in the 08/21/2026 plan quantities. This memo is an interim
+    Section 2 check, not a substitute for the comment response or a revised plan set.
+
+11. Qualifications and Limitations
+   This memo is based on the Phase 3 Improvement Plans, First Submittal dated 08/21/2026
+    (Revision 0, no revision triangles issued), and the supporting HGL workbook issued
+    07/2026. Those plans do not incorporate the County's 10/09/2026 comments. Comments
+    G-4, G-5, G-6 and G-7 may affect quantities on the resubmittal; the bond should be re-
+    verified against the revised plans before posting.
+   No field verification of quantities was performed. Existing ground was not provided for a
+    basin cut/fill takeoff; the basin excavation quantity is derived from the 6.40 acre-foot
+    storage allocation and the C-9 Storage Summary Table, not from a survey-based cut/fill
+    calculation.
+   No project-specific or alternate pricing has been approved or used. The unit prices are
+    the published Clark County Uniform Unit Cost Schedule prices effective 01/01/2026; no
+    escalation reserve is included.
+   The bond term is assumed to be 24 months or less; if the term exceeds 24 months,
+    Schedule §11.04 would add 3% per year and the bond would increase.
+   Quantities are from dimensions and stationing, not scaled measurements, except HGL
+    reach R14 (240 LF), which the HGL workbook identifies as the scaled plan-view length
+    from C-6.
+   This memo addresses Section 2 only. The other sections of the estimate were not
+    independently rechecked and are carried as issued in Estimate Revision 0.
+   The flagged items remain in the subtotal at the carried amounts. If the County or the
+    design team resolves any flag differently, the Section 2 subtotal and the bond will
+    change. The sensitivities in Section 6 are for information only and are not part of the
+    $5,387,000 primary figure.
+   This memo is provided to Callaway Land Partners for the surety-broker conversation and
+    is not a substitute for the County's plan review, comment response or approval.
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3   Page 13 of 20
+12. Signature
+Respectfully submitted,
+SUNDIAL ENGINEERING & SURVEY
+
+________________________________________
+Max Braddock
+Project Manager
+Direct (702) 555-0144 · mbraddock@sundialensv.com
+Date: 10/31/2026
+
+Reviewed and approved for release:
+SUNDIAL ENGINEERING & SURVEY
+
+________________________________________
+Jonathan R. Kessler, PE
+Principal-in-Charge
+Nevada P.E. License No. 14203
+Date: 10/31/2026
+
+                                                    [Nevada P.E. Seal]
+                                                 Jonathan R. Kessler, P.E.
+                                                Nevada License No. 14203
+
+
+
+       This memo and the quantities in it are for the Phase 3 performance bond and the surety-broker
+         conversation. The Section 2 subtotal is $1,306,890.00; the revised bond is $5,387,000.00.
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3              Page 14 of 20
+Appendix A — Structure and Depth Takeoff (Sheet C-8)
+This appendix records the full C-8 Structure Schedule as transcribed for the Section 2
+check, with the component classification and depth calculation used in Section 4.3.
+Dimensions and elevations are from Sheet C-8 of the Phase 3 Improvement Plans (First
+Submittal 08/21/2026).
+                                                             Invert in   Invert     Depth       Component            Addl. depth >
+  Struct.        Type per C-8          Station    Rim (ft)
+                                                                (ft)     out (ft)    (ft)      classification          10 ft (VF)
+            5′ dia. manhole                                                                  Manhole +
+S-1                                    0+00.00    2,879.10          —    2,872.10     7.00                                       0.00
+            (headwall / cleanout)                                                            headwall
+            Curb inlet + junction                                                            Curb inlet +
+S-2                                    2+13.58    2,878.60   2,871.05    2,870.83     7.77                                       0.00
+            manhole                                                                          manhole
+S-3         Curb inlet                 3+96.65    2,878.05   2,869.94    2,869.74     8.31 Curb inlet                            0.00
+            Curb inlet + junction                                                          Curb inlet +
+S-4                                    6+10.23    2,877.42   2,868.69    2,868.47     8.95                                       0.00
+            manhole                                                                        manhole
+S-5         Curb inlet                 8+69.58    2,876.78   2,867.13    2,866.93     9.85 Curb inlet                            0.00
+            Curb inlet + junction                                                          Curb inlet +
+S-6                                    11+28.93   2,876.10   2,865.61    2,865.39    10.71                                       0.71
+            manhole                                                                        manhole
+S-7         Junction manhole           13+12.00   2,875.60   2,864.53    2,864.31    11.29 Manhole                               1.29
+            Curb inlet + junction                                                          Curb inlet +
+S-8                                    15+56.09   2,874.94   2,863.12    2,862.86    12.08                                       2.08
+            manhole                                                                        manhole
+S-9         Curb inlet                 17+62.04   2,874.40   2,861.83    2,861.63    12.77 Curb inlet                            2.77
+            Junction manhole (PC
+S-10                                   19+75.62   2,873.85   2,860.58    2,860.36    13.49 Manhole                               3.49
+            curve area)
+            Junction manhole (PT
+S-11                                   21+09.11   2,873.60   2,859.79    2,859.57    14.03 Manhole                               4.03
+            curve area)
+            Curb inlet + junction                                                            Curb inlet +
+S-12                                   23+03.62   2,873.10   2,858.64    2,858.42    14.68                                       4.68
+            manhole                                                                          manhole
+S-13        Curb inlet                 25+01.95   2,872.55   2,857.46    2,857.24    15.31 Curb inlet                            5.31
+            Junction manhole (tie to
+S-14                                   26+49.65   2,872.10   2,856.58    2,856.36    15.74 Manhole                               5.74
+            Line B)
+            total — 10 manhole
+Manhole-    components; 9 curb-
+                                                                                    115.74 —                                    22.02
+only        inlet components
+            excluded
+           14 structures — depth
+All
+           and additional depth                                                     161.98 —                                    30.10
+structures
+           include all 14
+Depth = rim − invert out. Additional depth = max(0, depth − 10.00). S-3, S-5, S-9 and S-13 are curb inlets without
+manhole components; their depths (8.31, 9.85, 12.77 and 15.31 ft) and additional depths (0.00, 0.00, 2.77 and 5.31 VF)
+are shown for completeness but are not included in the 115.74 ft / 22.02 VF manhole-only totals used for items 2.36/2.38.
+All 14 structures total 161.98 ft of depth and 30.10 VF of additional depth; the manhole-only totals are 115.74 ft and
+22.02 VF; the four curb-inlet-only components total 46.24 ft and 8.08 VF. S-1 is a 5-ft manhole / headwall / cleanout and
+is intentionally counted as both a manhole component (item 2.36) and a headwall structure (item 2.40); see Section 4.3.
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                      Page 15 of 20
+          Component summary                      Count                              Structure numbers
+Total structures in C-8 Structure
+                                                   14         S-1 through S-14
+Schedule
+Curb-inlet components                               9         S-2, S-3, S-4, S-5, S-6, S-8, S-9, S-12, S-13
+  of which curb inlet only (no manhole)             4         S-3, S-5, S-9, S-13
+Manhole components                                 10         S-1, S-2, S-4, S-6, S-7, S-8, S-10, S-11, S-12, S-14
+                                                              S-1 (headwall/cleanout); C-9 detention basin outlet
+Headwall structures                                 2
+                                                              headwall
+Manhole-only depth total (rim to invert
+                                                115.74 ft     Sum of the 10 manhole-component depths
+out)
+Manhole-only additional depth beyond 10
+                                                22.02 VF      S-6, S-7, S-8, S-10, S-11, S-12, S-14
+ft
+                                                              All 14 structures, including the 4 curb-inlet-only
+All-structure depth total (14 structures)       161.98 ft
+                                                              components
+All-structure additional depth (14                            Includes S-3, S-5, S-9 and S-13 (0.00, 0.00, 2.77 and 5.31
+                                                30.10 VF
+structures)                                                   VF)
+Curb-inlet-only depth total (4 structures)       46.24 ft     S-3, S-5, S-9, S-13
+Curb-inlet-only additional depth (4
+                                                 8.08 VF      S-9 (2.77 VF) + S-13 (5.31 VF)
+structures)
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                               Page 16 of 20
+Appendix B — Plan Features Not Priced: Detail and Calculations
+This appendix expands Section 7. None of the amounts below is included in the
+$1,306,890.00 Section 2 subtotal or the $5,387,000.00 bond. The calculations are provided
+so the design team and the surety broker can see the potential magnitude if a feature is
+later authorized.
+B.1 Basin access ramp
+             Step                               Value                                  Source / calculation
+Ramp width                      15 ft                                  C-9 Detail — Access Ramp
+Ramp grade                      6%                                     C-6 Notes; C-9 Detail — Access Ramp
+Top of berm                     2,859.20 ft                            C-6 Plan View; C-9 Cross-Section A–A′
+Basin bottom                    2,851.00 ft                            C-6 Plan View; C-9 Cross-Section A–A′
+Vertical drop                   8.20 ft                                2,859.20 − 2,851.00
+Ramp length                     8.20 ÷ 0.06 = 136.67 LF                Calculation
+                                15 × 136.67 = 2,050 SF = 227.78
+Ramp area                                                       Calculation (9 SF/SY)
+                                SY
+                                6″ aggregate base over
+Surface section                                                        C-6 Notes; C-9 Detail — Access Ramp
+                                compacted subgrade
+                                2.47 — access ramp, 4″ AC over
+Schedule closest item                                                  CC_Unit_Cost_Schedule.pdf
+                                6″ aggregate base, $32.00/SY
+Potential amount if 2.47
+                                227.78 SY × $32.00 = $7,288.89         Calculation
+approved
+
+B.2 Emergency spillway and apron
+                    Item                         Dimension                Area / quantity              Schedule status
+Articulated concrete block, 12″ × 18″                                                         No ACB schedule item;
+                                          20′ long × 6′ wide          120 SF
+over geotextile                                                                               unpriced
+Downstream grouted riprap apron,                                                              No grouted D50 = 12″ item;
+                                          15′ × 20′                   300 SF = 33.33 SY
+D50 = 12″                                                                                     item 2.42 flag
+                                          2,858.50 ft; 20′ long; 6′                           C-9 Detail — Emergency
+Weir crest                                                            —
+                                          wide                                                Spillway (Weir)
+                                                                                              Elevations/arithmetic; C-9 text
+                                          2,858.50 − 2,857.91 =
+Freeboard above 100-yr WSEL                                           —                       says 0.71 ft and Basin Notes
+                                          0.59 ft
+                                                                                              say 0.60 ft — note discrepancy
+
+B.3 Vehicle gate
+             Item                          Plan / schedule description                      Qty               Status
+Vehicle gate at top of        12′ wide swing gate, chain-link with privacy slats,                    Unpriced; no exact
+                                                                                            1 EA
+access ramp                   HOA maintenance padlock (C-9)                                          schedule item
+                                                                                                     Different material/type;
+                              10.06 — vehicular gate, tubular steel, 12-ft wide with
+Closest schedule item                                                                       1 EA     Section 10 outside
+                              hardware, $3,850.00/EA
+                                                                                                     Section 2; not included
+
+B.4 Perimeter maintenance path and S-15
+        Feature                    Plan basis                    Dimension / quantity                        Status
+Perimeter maintenance                                     12′ wide, 6″ aggregate base; length Unpriced; length to be
+                           C-9 Cross-Section B–B′
+path                                                      not given (north berm only)         confirmed
+                                                                                                   Retained within item 2.39
+S-15 basin inflow          C-6 / C-8 narrative; HGL       Rim 2,859.20; invert 2,852.50; no
+                                                                                                   allowance; no separate
+structure                  worksheet                      type or dimensions
+                                                                                                   addition
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                 Page 17 of 20
+Appendix C — Document Register
+The following documents were opened and reviewed for this memo. The status column
+records whether the document was used as authority, used for context, or not used, and
+why.
+                   Document                             Status                                   Basis / use
+Design-Drafting/Phase                                                  First Submittal 08/21/2026; Revision 0. Sheets C-6, C-8 and
+                                                  Governing
+3/DSR_Ph3_Improvement_Plans_C1-C9.pdf                                  C-9 govern Section 2 quantities.
+Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx       Governing            Issued 07/2026. Pipe reaches R1–R14 and structure stations.
+                                                                       Effective 01/01/2026; Addendum No. 1 effective 03/01/2026.
+Cost Estimates/CC_Unit_Cost_Schedule.pdf          Governing
+                                                                       Unit prices, Section 11, rounding, alternate-price procedure.
+                                                                       Estimate Revision 0 — Initial Issue 10/10/2026. Corrected by
+Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx    Baseline
+                                                                       this memo.
+                                                                       Revision 1, February 2022; accepted by CCRFCD 02/28/2022.
+Reports-Studies/DSR_Master_Drainage_Study.pdf     Governing
+                                                                       Phase 3 allocation 6.4 ac-ft (Table 4-1).
+Correspondence/Agency/TM-22-                                           Approved 03/14/2022. Condition 8 — bond in full amount of
+                                                  Governing
+500041_Conditions_of_Approval_03142022.pdf                             the engineer’s estimate.
+                                                  Binding for
+Correspondence/Agency/CC-                         resubmittal; not     First-round comments 10/09/2026. G-4 through G-7 are
+PW_1stReview_Comments_10092026.pdf                incorporated in plan follow-ups that may affect future quantities.
+                                                  quantities
+                                                                       PRELIMINARY internal working file 09/25/2026; 8.1 ac-ft, 2-
+Reports-Studies/
+                                                  Not used             acre footprint, 5.05-ft depth, 66.5-acre composite tributary —
+DSR_Ph3_Detention_Calc_prelim.xlsx
+                                                                       conflicts with C-9/MDS 6.4 ac-ft.
+Design-Drafting/Phase                             Not used as design   Internal pre-submittal checklist 08/18/2026; Type A/B
+3/DSR_Ph3_QAQC_Checklist.xlsx                     authority            references conflict with C-8 Type G.
+Correspondence/Agency/TM-22-                                           Marked “DRAFT — NOT FINAL — DO NOT CITE.” Approved
+                                                  Not used
+500041_DetailedTeamReview_draft_conditions.pdf                         03/14/2022 conditions used instead.
+                                                                       Prior phase (Phase 2) agreement and bond; not Section 2
+Tenders-Contracts/DSR_Ph2_SIA_and_Bond.pdf        Not used
+                                                                       authority; bond amount not used.
+Design-Drafting/Phase 2                                                Prior-phase as-builts; the existing 30-inch outfall stub invert
+                                                  Context only
+As-Builts/DSR_Ph2_AsBuilts.pdf                                         2,850.75 is cited on C-6.
+Design-Drafting/Landscape/DSR_Ph1-
+                                                  Not used             Prior-phase landscape approval; not Phase 3.
+2_Landscape_APPROVED_2022.pdf
+Design-Drafting/Landscape/
+                                                  Context only         Landscape scope outside Section 2.
+DSR_Ph3_Landscape_L1-L4.pdf
+Design-Drafting/Phase
+                                                  Context only         Dry utility scope outside Section 2.
+3/DSR_Ph3_DryUtility_Composite.pdf
+Design-Drafting/Phase
+                                                  Context only         Street and fire access scope outside Section 2.
+3/DSR_Ph3_Street_FireAccess_Plan.pdf
+Reports-Studies/
+                                                  Context only         Traffic scope outside Section 2.
+DSR_Ph3_Traffic_Impact_Statement.pdf
+Reports-Studies/DSR_Geotechnical_Report.pdf       Context only         Geotechnical context; no Section 2 quantity.
+Reports-Studies/                                                       Hydrology supporting the storm drain; quantities from
+                                                  Context only
+DSR_Ph3_Hydrology_Worksheet.xlsx                                       C-8/HGL.
+Reports-Studies/DSR_Ph3_Water_Budget.xlsx /
+                                                  Context only         Landscape/irrigation outside Section 2.
+DSR_Irrigation_Demand_Worksheet.xlsx
+Reference/Title/
+                                                  Context only         Title/entitlement; outside Section 2.
+DSR_Ph3_Preliminary_Title_Report.pdf
+Design-Drafting/Survey/DSR_Ph1-
+                                                  Context only         Recorded prior-phase final map; boundary reference.
+2_FinalMap_recorded_12232024.pdf
+Health and Safety/*_original.pdf,
+NOT_NVR100000_Ph1-2.pdf,                          Not used             Original or terminated documents; not Section 2 authority.
+NOI_and_Authorization_original.pdf
+Health and
+Safety/NVR100000_General_Permit_current.pdf,
+                                                                       Health and safety / permit documents; not Section 2 quantity
+DSR_Ph3_DustControl_Permit.pdf,                   Not used
+                                                                       authority.
+DSR_Ph3_Grading_Permit_Application.pdf,
+DSR_SWPPP_original.pdf
+Meeting
+Notes/DSR_Ph3_Weekly_Meeting_Notes.docx,
+                                                  Context only         Project record; no Section 2 quantity authority.
+DSR_Ph3_PreApp_Meeting_Notes.docx,
+DSR_Ph2_Precon_Meeting_Notes.docx
+Correspondence/Client/*.eml and
+Correspondence/Agency/*.pdf (other than the two   Context only         Project correspondence; no Section 2 quantity authority.
+listed above)
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                                       Page 18 of 20
+Appendix D — Source Arithmetic and Cross-Checks
+This appendix records the arithmetic behind the principal figures. All amounts are U.S.
+dollars.
+D.1 Estimate Revision 0 Section 2 — line items as carried
+    Item                         Description                          Qty          Unit   Unit price      Extended
+   2.04     36-inch RCP, Class III                                         870     LF         $172.00       $149,640.00
+   2.06     48-inch RCP, Class III                                         687     LF         $258.00       $177,246.00
+   2.08     60-inch RCP, Class III                                     1,334       LF         $372.00       $496,248.00
+   2.30     Catch basin, Type A                                              12    EA       $4,850.00        $58,200.00
+   2.34     Drop inlet, area drain                                            2    EA       $3,900.00         $7,800.00
+   2.35     Storm drain manhole, 48-inch, depth ≤ 8 ft                       14    EA       $6,400.00        $89,600.00
+   2.39     Junction structure, cast-in-place                                60    CY       $1,150.00        $69,000.00
+   2.40     Headwall, cast-in-place, up to 48-inch pipe                       2    EA       $5,400.00        $10,800.00
+   2.42     Riprap, D50 = 12 inches, on filter fabric                      500     SY          $86.00        $43,000.00
+   2.44     Detention basin excavation                                10,000       CY           $9.75        $97,500.00
+   2.45     Detention basin outlet structure                                  1    LS      $28,000.00        $28,000.00
+   2.46     Detention basin fencing                                    1,400       LF          $34.00        $47,600.00
+   2.99     Field connections and adjustments, allowance                      1    LS       $2,300.00         $2,300.00
+            Section 2 subtotal — Revision 0                                                             $1,276,934.00
+
+D.2 Corrected Section 2 — line items
+    Item                        Description                           Qty          Unit   Unit price       Extended
+   2.03     30-inch RCP, Class III, complete in place                        100    LF        $138.00        $13,800.00
+   2.04     36-inch RCP, Class III, in trench, complete in place             870    LF        $172.00       $149,640.00
+   2.06     48-inch RCP, Class III, in trench, complete in place             687    LF        $258.00       $177,246.00
+   2.08     60-inch RCP, Class III, in trench, complete in place        1,334       LF        $372.00       $496,248.00
+            Catch basin, Type A, standard curb inlet, depth ≤ 6
+   2.30                                                                       12    EA      $4,850.00        $58,200.00
+            ft
+   2.34     Drop inlet, area drain                                             2    EA      $3,900.00         $7,800.00
+   2.36     Storm drain manhole, 60-inch dia., depth ≤ 10 ft                  10    EA      $8,750.00        $87,500.00
+   2.38     Storm drain manhole additional depth beyond 10 ft           22.02       VF        $685.00        $15,084.00
+   2.39     Junction structure, cast-in-place, sized per plan                 60    CY      $1,150.00        $69,000.00
+   2.40     Headwall, cast-in-place, up to 48-inch pipe                        2    EA      $5,400.00        $10,800.00
+   2.42     Riprap, D50 = 12 inches, on filter fabric                        500    SY         $86.00        $43,000.00
+   2.44     Detention basin excavation, unclassified material      10,325.33        CY          $9.75       $100,672.00
+   2.45     Detention basin outlet structure, per plan                         1    LS     $28,000.00        $28,000.00
+            Detention basin fencing, 6-ft chain link with 3-
+   2.46                                                                 1,400       LF         $34.00        $47,600.00
+            strand barbed
+            Field connections to Phase 2 storm outfall and
+   2.99                                                                        1    LS      $2,300.00         $2,300.00
+            adjustments, allowance
+            Section 2 subtotal — corrected                                                               $1,306,890.00
+
+D.3 Cross-checks
+                   Check                                           Value                                  Result
+Original Section 2 sum of 13 line                                                               Agrees with Estimate
+                                                $1,276,934.00
+extensions                                                                                      Revision 0
+Corrected Section 2 sum of 15 rounded
+                                                $1,306,890.00                                   Agrees with Section 5
+line extensions
+Corrected Section 2 unrounded total             $1,306,889.70                                   Rounds to $1,306,890.00
+Section 2 net change                            $1,306,890.00 − $1,276,934.00 = $29,956.00      Agrees with change table
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                              Page 19 of 20
+                   Check                                             Value                         Result
+Construction subtotal, Sections 1–8           $4,886,521.75                               Sum of section subtotals
+Revised estimate total                        $4,886,521.75 + $500,000.00 = $5,386,521.75 Calculation
+                                              CEILING($5,386,521.75, $1,000) =
+Revised bond                                                                              Schedule §12.02
+                                              $5,387,000.00
+                                              CEILING($5,356,565.75, $1,000) =            Agrees with Summary
+Revision 0 bond
+                                              $5,357,000.00                               sheet
+                                                                                          Agree with HGL reaches
+Pipe quantities                               870 / 687 / 1,334 LF
+                                                                                          R1–R14
+                                                                                          Sum of seven depth
+Manhole additional depth                      22.02 VF
+                                                                                          overruns
+                                                                                          C-9 table and MDS Table
+Basin storage                                 6.40 ac-ft
+                                                                                          4-1
+
+
+                                                    — End of memo —
+
+
+
+
+Sundial Engineering & Survey · Job No. 2201-03 · Desert Sage Ranch Phase 3                       Page 20 of 20
+

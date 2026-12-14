@@ -1,0 +1,45 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 6
+1.  EXECUTIVE SUMMARY
+Kelbrook Geotechnical, Inc. has completed a subsurface investigation and geotechnical engineering analysis for
+Package A of the Birchwood Village Expansion Program at 1802 Larchwood Avenue, Columbus, Ohio.
+Package A comprises three student-housing blocks (Blocks A, B and C) constructed over a shared podium, with
+a single basement level beneath Blocks A and B, and a separate deep plant-room excavation planned beneath
+Block B.
+The finished design grade across Package A is established at El. 750.0 ft. Existing ground surface stands at
+approximately El. 750.0 across the footprints of Blocks A and C but falls to about El. 738.0 across the Block B
+footprint (a former surface drainage swale). Placement of engineered fill of variable thickness — up to
+approximately 12 ft beneath Block B — will therefore be required to bring the site to design grade.
+The subsurface profile consists of three principal strata:
+•  Stratum 1 — Upper sand, classified SP-SM (poorly-graded sand with silt), medium-dense, from
+existing grade down to El. 738.0, total unit weight 118 pcf.
+•  Stratum 2 — Compressible clay aquitard, classified CL (lean clay of medium plasticity),
+normally-consolidated, from El. 738.0 down to El. 720.0 (18 ft thick), total unit weight 120 pcf, low
+permeability. This is the strata governing settlement of shallow foundations and provides the aquitard
+between the shallow and deep groundwater regimes.
+•  Stratum 3 — Dense sand and gravel aquifer, classified SW-GW, below El. 720.0, total unit weight 130
+pcf, confined by the overlying clay.
+Groundwater is present as two distinct regimes:
+•  The design water table in the upper sand is set at El. 742.0 ft. Piezometer readings taken from three
+shallow standpipes over the 11/2024–02/2025 monitoring period range from El. 741.6 to El. 742.4;
+groundwater seepage was observed at El. 741.8 to El. 742.2 in the Block A test-pit excavation.
+•  A confined piezometric head of El. 738.0 ft has been measured in the deep sand-and-gravel aquifer
+through two deep piezometers screened below El. 720.0, with readings ranging El. 737.7 to El. 738.3. The
+confined head is at essentially the same elevation as the top of the clay aquitard.
+Consolidation testing on two undisturbed Shelby-tube samples of the compressible clay (samples B-06 U3 and
+B-08 U2, tested per ASTM D2435) yielded a compression index Cc = 0.28, a recompression index Cr = 0.045,
+an initial void ratio e0 = 0.92, an in-situ vertical effective stress σ'0 = 1,850 psf, and a preconsolidation pressure
+σ'p = 1,900 psf. The margin (σ'p − σ'0 ≈ 50 psf) confirms the clay is essentially normally-consolidated: any net
+stress increase applied at the top of the clay will produce virgin (Cc) compression rather than recompression
+(Cr) compression.
+Principal geotechnical recommendations are as follows:
+1.  Block C — Spread footings may be founded within the upper sand. Consolidation of the underlying
+compressible clay under column-load stress increases at mid-depth of the clay must be explicitly computed
+by the Structural Engineer of Record, using the parameters provided herein, and reconciled against the
+settlement tolerances specified in the project structural criteria.
+2.  Blocks A and B basement mat — A conventional reinforced-concrete mat foundation may be founded
+within the upper sand at the design underside elevation. Hydrostatic uplift from the El. 742.0 water table
+must be resolved by mat self-weight, superimposed permanent loads and, where necessary, tension
+elements. The waterproofing system for the below-grade envelope must be selected for the applicable

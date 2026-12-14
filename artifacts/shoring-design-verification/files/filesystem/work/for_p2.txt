@@ -1,0 +1,50 @@
+Kelbrook Geotechnical, Inc.
+Report No. KGI-FO-2026-0528
+Field Observation Report — Excavation and Groundwater — Package A
+Page 2
+The Block A basement excavation was opened in the northeast quadrant of the Package A footprint on
+07/14/2025 and progressed from existing grade El. 750.0 down to a working subgrade at approximately El.
+730.0 (approximately one foot below the design underside of the basement mat at El. 731.5, to accommodate a
+lean-concrete working mat). The excavation was carried out by the Contractor using a mid-size hydraulic
+excavator with side dumping to trucks; sequence proceeded from the east perimeter westward across the Block
+A footprint over the course of approximately three weeks.
+Perimeter shoring — a combination of soldier pile and timber lagging along the northern and eastern faces, and
+open-cut battered slopes along the interior (Block A / Block B transition) — was installed ahead of the cut face.
+Well-point dewatering, executed per the Contractor’s Dewatering and Groundwater Control Plan Rev.1
+dated 06/04/2025, was activated on 07/12/2025, two days before the first cut, and remained in operation
+continuously through mat placement on 01/12/2026 and thereafter to protect the wall pour sequence.
+2.2 Side Conditions Observed in the Cut Face
+Exposed cut faces along the Block A perimeter revealed the following, consistent with the strata described in
+Section 6 of the reference report:
+•
+From existing grade El. 750.0 down to approximately El. 746.0: approximately 4 ft of loose topsoil,
+root-mat and reworked surface fill of engineering significance limited to the upper 0.5 to 1 ft, transitioning
+downward into weathered upper sand. This layer was over-excavated and hauled off-site as unsuitable for
+structural fill re-use.
+•
+From approximately El. 746.0 down to El. 738.0: the SP-SM upper sand — medium-dense, moist above
+the water table and saturated below it, with a modest silt content and no interbedded fine-grained seams.
+Cut face stability in the sand above the water table was satisfactory at 1H:1V; below the water table (once
+dewatered) the face was cut vertically against the shoring without slumping.
+•
+From El. 738.0 down to the working subgrade at El. 730.0: the top of the CL clay aquitard, exposed as
+a stiff, medium-plasticity lean clay of grey-brown colour. The top of the clay at El. 738.0 was consistent
+within ± 0.5 ft across the Block A footprint. The clay retained a vertical or near-vertical face for the
+excavation duration without noticeable creep or heave; subgrade compaction footprint (proof-rolling)
+produced no rutting or pumping under the loaded haul truck used for the check.
+The transition from Stratum 1 (upper sand) to Stratum 2 (clay) at El. 738.0 was sharp and well-defined in the cut
+face and matched the elevation logged in Borings B-01, B-02, B-07 and B-09 within a few tenths of a foot.
+2.3 Working Subgrade Condition
+Subgrade at El. 730.0 was inspected on 08/06/2025 in the presence of the Contractor’s Superintendent (Mr.
+Marcus Whitfield) and the Owner’s Representative (Mr. 
+). Subgrade was found to be firm,
+uniform, free of standing water within the dewatered footprint, and suitable to receive the lean-concrete
+working mat and subsequently the reinforced mat foundation. No soft spots, disturbed zones or unsuitable
+inclusions were logged. The subgrade approval memorandum was issued separately by Kelbrook on
+08/07/2025.
+3. Groundwater Monitoring — Continuous Record
+Groundwater monitoring under the Package A program continues from the piezometer array installed
+11/22/2024 and reported in the Geotechnical Investigation Report Rev.2. Over the observation period 07/2025
+rounds since installation. Readings are taken monthly (weekly during active excavation and dewatering).
+through 05/2026 an additional eleven monitoring rounds were completed, bringing the total record to eighteen
+Adrian Vance

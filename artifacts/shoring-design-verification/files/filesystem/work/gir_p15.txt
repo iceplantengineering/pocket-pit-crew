@@ -1,0 +1,60 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 14
+Piezometer
+Screen zone
+Range (ft)
+Representative reading (ft)
+B-01 (shallow standpipe)
+Upper sand
+741.7 – 742.3
+742.0
+B-03 (shallow standpipe)
+Upper sand
+741.6 – 742.4
+742.0
+B-09 (shallow standpipe)
+Upper sand
+741.8 – 742.2
+742.0
+B-04 (deep piezometer)
+Deep aquifer (SW-GW below El. 720.0)
+737.7 – 738.3
+738.0
+B-08 (deep piezometer)
+Deep aquifer (SW-GW below El. 720.0)
+737.8 – 738.2
+738.0
+to record readings monthly through construction; monitoring is expected to run through 06/2026 at minimum,
+and to be delivered separately as the Package A groundwater monitoring log. On the basis of the 11-round
+record delivered with Rev.2, the design water table El. 742.0 and the design confined piezometric head
+El. 738.0 are considered representative and appropriate for design.
+8.1  Consolidation of the Clay Aquitard
+The 18-ft-thick CL clay aquitard is normally-consolidated (Section 5.2). Any net stress increase q applied at
+the top of the clay will produce virgin, one-dimensional consolidation settlement along the Cc slope. In terms of
+the standard one-dimensional consolidation equation, in which Sc is the settlement and q the stress increase:
+Sc  = Cc · H / (1 + e0) · log10[ (σ'0 + q) / σ'0 ]
+with:
+•  Cc = 0.28
+•  e0 = 0.92
+•  H (thickness of clay) = 18 ft
+•  σ'0 = 1,850 psf at mid-depth of clay (El. 729)
+For any q > (σ'p − σ'0) ≈ 50 psf, virgin compression governs and the above expression applies. Because σ'p is
+only marginally above σ'0, this threshold is exceeded by essentially any structural or fill load of engineering
+interest.
+The engineering consequences discussed in Sections 8.3 and 9 flow directly from this. Two q scenarios are of
+particular importance at Package A:
+•  Fill surcharge on Block B. Placement of engineered fill from El. 738.0 up to El. 750.0 (nominal 12 ft) at
+Block B applies q ≈ 12 · (γfill − γw_avg) at depth (with an unfactored gross fill weight on the order of
+1,300 psf at El. 738.0, or effectively so as pore pressures dissipate). The Structural Engineer of Record
+must compute the resulting long-term one-dimensional consolidation settlement using the parameters
+above and reconcile the settlement with the project schedule and with the downdrag analysis for the
+Block B piles.
+•  Block C column-load stress increase. Any spread footing at Block C founded on the upper sand
+imposes a stress increase within the underlying clay. That stress increase at mid-depth of the clay is a
+function of the footing size and geometry and must be computed by the Structural Engineer of Record for
+each footing (or the governing footing). The associated consolidation settlement, using Cc = 0.28 and the
+8.  ENGINEERING ANALYSIS
+The 2.5-month, 11-round record in this Rev.2 issue is not yet a full seasonal cycle; monitoring will continue
+through construction.

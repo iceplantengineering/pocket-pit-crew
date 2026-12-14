@@ -1,0 +1,39 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 7
+SECTION 4 — DESIGN LOADS AND SURCHARGE
+4.1 Surcharge
+The following surcharges are applied at the ground surface at El. 750.0 behind the wall:
+Source
+Magnitude
+Type
+Extent
+Construction traffic, laydown, and light equipment
+q_c = 250 psf
+Uniform
+Continuous behind wall
+q_L = 100 psf
+Uniform
+Continuous behind wall
+Total design surcharge
+q = 250 psf
+Uniform
+Governing
+The 250 psf construction surcharge governs and is carried as a uniform load applied at the ground surface
+throughout the calculation. Point loads from heavy equipment (haul trucks, mobile cranes) are excluded from the
+perimeter zone within 10 ft of the wall by operational restriction; this restriction is to be reflected in the site
+logistics plan and enforced by the Superintendent.
+4.2 Lateral Pressure from Surcharge
+Under Rankine theory with a uniform surface surcharge, the additional horizontal pressure applied to the wall is:
+p_q = Ka · q = 0.333 · 250 = 83 psf
+This 83 psf is constant with depth over the retained height (rectangular distribution, top to subgrade).
+4.3 Water-Bearing Load
+No water-bearing lateral pressure is included in the active pressure diagram, because groundwater within the
+excavation footprint is to be drawn down per the Contractor's dewatering plan (Reference R-3, Submittal
+31-DW-A) prior to and throughout excavation. The design case is dry above subgrade El. 726.0.
+4.4 Other Loads
+No adjacent building loads are within the zone of influence of the excavation; the nearest permanent structure is
+the Blocks A/B basement mat, whose exterior face is beyond the 1H:1V influence line from the wall. No seismic
+case is required for a temporary support of excavation of this duration (< 6 months planned).
+Adopted nominal live load allowance

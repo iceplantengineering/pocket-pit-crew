@@ -1,0 +1,18 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 18
+SECTION 12 — WALL DEFLECTION ESTIMATE
+12.1 Method
+The lateral deflection of the sheet-pile wall is estimated by beam-on-elastic-foundation analog (Broms simplified
+method), for a single-tieback wall with the anchor at El. 745.5.
+12.2 Result
+• Maximum deflection at the top of the wall (El. 750.0): δ ≈ 0.8 in
+• Maximum deflection at mid-height (El. 738.0): δ ≈ 1.2 in
+• Deflection at subgrade (El. 726.0): δ ≈ 0.4 in
+• Deflection at toe (El. 722.0): δ ≈ 0.1 in
+12.3 Tolerance and Comparison
+maximum of 1.2 in at mid-height is within this tolerance. Behind-wall settlement (empirical from
+FHWA-IF-99-015 §9) is estimated at ≤ 0.5 in at the wall face, decreasing to zero at approximately 1.5H = 36 ft
+behind the wall — no adjacent structures fall within this zone.
+Adopted design criterion — allowable maximum wall deflection H/200 = 24·12/200 = 1.44 in. Predicted

@@ -1,0 +1,233 @@
+{
+  "units": "U.S. Survey Feet (NAVD 88) for elevations; inches for settlement (negative = downward); psf for stresses; pcf for unit weights; feet for depths and layer thicknesses; psi for concrete strength; compression indices log10 base",
+  "authority": {
+    "Geotechnical_Investigation_Report_PkgA_Rev2.pdf": "Governing geotechnical report. Rev.2 dated 02/14/2025 supersedes Rev.1 dated 12/12/2024. Source of the consolidation equation (§8.1), the EOR requirement to compute each footing (§9.1), Table 5-1 parameters and Table 8-1 sensitivity values.",
+    "Geotechnical_Investigation_Report Rev.1 (12/12/2024)": "Superseded by GIR Rev.2 02/14/2025; read for background only, not a basis.",
+    "Boring_Logs_and_GW_Monitoring_B01-B09.pdf": "Governing subsurface and groundwater record (Appendix A to GIR Rev.2). Confirms nominal sample elevations B-06 U3 El. 729.5 and B-08 U2 El. 728.7 and that B-09 (Block C) was SPT-sampled.",
+    "Consolidation_Test_Data_D2435.xlsx (Vantree VMT-2025-0109-CON)": "Governing source of Cc = 0.28, Cr = 0.045, e0 = 0.92, sigma'0 = 1,850 psf, sigma'p = 1,900 psf and cv (design mean 4.4e-4 cm2/s; B-06 U3 4.5e-4, B-08 U2 4.3e-4).",
+    "Geotech_Index_Test_Data.xlsx (Vantree VMT-2024-0917-PkgA-INDEX)": "Governing classification, Atterberg limits (LL 40-41, PL 19-20, PI 21) and design unit weights (sand 118 pcf, clay 120 pcf, aquifer 130 pcf).",
+    "CB-GEO-007_Settlement_BlockC.xlsx": "Calculation under verification (Rev.0, 09/30/2025). Subordinate to the Contract Documents, DBM Rev.2 and GIR Rev.2. Sheet 4 is a stub ('Not computed') and is not treated as a result.",
+    "CB-GEO-007 Sheet 4 (Consolidation)": "Ignored as a result: the parameter table is blank and cell A15 states 'Not computed. Serviceability taken from the immediate settlement result on Sheet 3.' Read only to establish that consolidation settlement was omitted.",
+    "Spec_312000_Earth_Moving_Rev3.pdf": "Governing settlement tolerance (Article 3.6.A: 1.0 in total, 0.5 in differential over 30 ft) and notification/stop-load requirement (Article 3.6.B). Rev.3 dated 03/06/2026 supersedes Rev.0, Rev.1 and Rev.2.",
+    "Spec 31 20 00 Rev.0, Rev.1 and Rev.2": "Superseded by Rev.3 dated 03/06/2026; not a basis.",
+    "Design_Basis_Memorandum_Rev2.pdf": "Governing structural design basis. Rev.2 dated 11/14/2025 supersedes Rev.1 dated 07/18/2025. §7.3 adopts the Spec 31 20 00 Article 3.6 tolerances; §9 records the 4,000 psf net allowable bearing pressure.",
+    "Design Basis Memorandum Rev.1 (07/18/2025)": "Superseded by DBM Rev.2 11/14/2025; not a basis.",
+    "S-101_Foundation_Plan_Rev4.pdf": "Governing foundation plan. Rev.4 dated 05/29/2026 supersedes Rev.0 (08/22/2025), Rev.1 (10/03/2025), Rev.2 (12/12/2025) and Rev.3 (03/06/2026). Refers Block C to S-201/3 and provides no individual footing schedule.",
+    "Sheet S-101 Rev.0 through Rev.3": "Superseded by S-101 Rev.4 (05/29/2026); not a basis.",
+    "S-201_Foundation_Sections_Details_Rev4.pdf": "Governing typical details. Rev.4 dated 05/29/2026 supersedes Rev.1 (06/13/2025), Rev.2 (09/26/2025) and Rev.3 (02/20/2026). Detail 3/S-201 is the Block C typical spread footing: 7'-6\" x 7'-6\", 2'-0\" thick, top El. 748.0, underside El. 746.0, 4,000 psf net.",
+    "Sheet S-201 Rev.1 through Rev.3": "Superseded by S-201 Rev.4 (05/29/2026); not a basis.",
+    "Settlement_Monitoring_BlockC.xlsx": "Governing settlement monitoring record, MP-1 through MP-12, baseline 12/12/2025, Round 15 on 06/26/2026; maximum -0.61 in at MP-7.",
+    "Thelbridge_Verification_Register_PkgA.xlsx": "Governing Item 051 scope, status (Open) and schedule; records the 1 in total / 0.5 in differential tolerance, the 900 psf delta-sigma and the 0.61 in reading.",
+    "Project_Directory_Distribution_List.xlsx": "Governing names, roles and distribution (Rev.4, 06/30/2026).",
+    "Monthly_Progress_Report_014_June2026.pdf": "Informational only. Corroborates the 0.61 in reading; contains the 'SM-3' designation error noted in Finding 9.",
+    "Progress_Meeting_Minutes_026_20260709.docx": "Informational only. Corroborates the 0.61 in reading and the 07/20/2026 verification schedule.",
+    "Owner directive email 20260706_Marlbeck": "Context for the written-verification requirement only; not a technical basis for the settlement determination.",
+    "CB-GEO-004, CB-STR-011, CB-STR-018": "Other verification items (049, 050, 055) and other scope; read for completeness only, not relied on.",
+    "Spec 03 20 00, 03 30 00, 09 21 16; MTRs; Ready-Mix tickets; pile/fill records; Proctor; field density; waterproofing records; daily field reports": "Other verification items (048, 052-057) and other scope; read for completeness only, not relied on for Item 051."
+  },
+  "checks": [
+    {
+      "claim": "Long-term consolidation settlement of the 18-ft clay at delta-sigma = 900 psf",
+      "value": "5.42 in",
+      "sources": [
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf (Table 5-1 p. 11; §8.1 pp. 14-15)",
+        "CB-GEO-007_Settlement_BlockC.xlsx (Sheet 2 F12; Sheet 5 C6-C13)"
+      ],
+      "status": "ok",
+      "note": "0.28 x 18 / 1.92 = 2.625 ft; 2,750/1,850 = 1.48649; log10 = 0.17216; 2.625 x 0.17216 x 12 = 5.42 in. Recomputed by check.py as 5.4231 in."
+    },
+    {
+      "claim": "Two-stage Cr/Cc consolidation settlement at delta-sigma = 900 psf",
+      "value": "5.12 in",
+      "sources": [
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf (Table 5-1)",
+        "Consolidation_Test_Data_D2435.xlsx (Summary - Design Params B11-B15)"
+      ],
+      "status": "ok",
+      "note": "Stage 1 (Cr, 1,850->1,900 psf) = 0.06 in; stage 2 (Cc, 1,900->2,750 psf) = 5.06 in; total 5.12 in. Not materially different from the 5.42 in direct Cc result."
+    },
+    {
+      "claim": "Reproduction of published GIR Table 8-1 sensitivity values from the GIR equation",
+      "value": "0.72 / 2.06 / 3.84 / 5.91 / 6.84 in at q = 100 / 300 / 600 / 1,000 / 1,200 psf vs published 0.7 / 2.1 / 3.8 / 5.9 / 6.8 in",
+      "sources": [
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf (Table 8-1 p. 15)",
+        "Independent computation in check.py"
+      ],
+      "status": "ok",
+      "note": "All computed values agree with the published table within its 0.1-in rounding; the same code that produces the 5.42 in result reproduces the published example."
+    },
+    {
+      "claim": "Immediate settlement of F-C6 per CB-GEO-007 Sheet 3",
+      "value": "0.90 in",
+      "sources": [
+        "CB-GEO-007_Settlement_BlockC.xlsx (Sheet 3 F34, F7, F8, F32, G20:G26)"
+      ],
+      "status": "ok",
+      "note": "Recomputed from the sheet's own sublayer cells: 0.86 x 1.00 x 1.865 x 0.046808 x 12 = 0.9009 in. Sheet 3 arithmetic is internally correct."
+    },
+    {
+      "claim": "Combined settlement (immediate + consolidation)",
+      "value": "6.32 in",
+      "sources": [
+        "CB-GEO-007_Settlement_BlockC.xlsx (Sheet 3 F34)",
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf (Table 5-1; §8.1)"
+      ],
+      "status": "ok",
+      "note": "0.90 + 5.42 = 6.32 in; utilisation about 6.3x the 1.0 in tolerance. Consolidation alone is 5.4x."
+    },
+    {
+      "claim": "Total settlement tolerance",
+      "value": "1.0 in",
+      "sources": [
+        "Spec_312000_Earth_Moving_Rev3.pdf (Article 3.6.A, p. 5 of 6)",
+        "CB-GEO-007_Settlement_BlockC.xlsx (Cover B23)",
+        "Design_Basis_Memorandum_Rev2.pdf (§7.3 p. 8)"
+      ],
+      "status": "ok",
+      "note": "All three sources state 1.0 in; the Specification governs and the DBM adopts it."
+    },
+    {
+      "claim": "Differential settlement criterion",
+      "value": "0.5 in maximum over 30 ft (about 1/720) vs 0.5 in between adjacent footings and 1/500 in CB-GEO-007",
+      "sources": [
+        "Spec_312000_Earth_Moving_Rev3.pdf (Article 3.6.A)",
+        "CB-GEO-007_Settlement_BlockC.xlsx (Cover B24-B25; Sheet 3 F61)"
+      ],
+      "status": "mismatch",
+      "note": "The Specification governs; the calculation's 1/500 limit is not the contract criterion and is less stringent (1/500 corresponds to 0.72 in over 30 ft)."
+    },
+    {
+      "claim": "Maximum cumulative settlement on 06/26/2026",
+      "value": "-0.61 in at MP-7",
+      "sources": [
+        "Settlement_Monitoring_BlockC.xlsx (Readings row 19; Monitoring Points row 10; Cover A34)",
+        "Monthly_Progress_Report_014_June2026.pdf (§5.5)"
+      ],
+      "status": "ok",
+      "note": "The workbook and the progress report agree on the 0.61 in magnitude. The progress report mislabels the station as 'SM-3' (Figure 9-5); the monitoring record designates it MP-7."
+    },
+    {
+      "claim": "MP-7 settlement rate in the latest interval (06/12/2026-06/26/2026)",
+      "value": "-0.0050 in/day",
+      "sources": [
+        "Settlement_Monitoring_BlockC.xlsx (Readings rows 24-37; F37 = E37/D37)"
+      ],
+      "status": "ok",
+      "note": "Early rate -0.00214 in/day (rows 24-26); latest -0.07 in / 14 days = -0.0050 in/day. Rate is increasing, not decreasing (Trend Chart annotation)."
+    },
+    {
+      "claim": "In-situ effective stress at mid-clay El. 729",
+      "value": "1,850 psf recorded vs 1,685 psf (hydrostatic) or 1,810 psf (linear head interpolation) computed",
+      "sources": [
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf (Table 5-1 p. 11; Table 6-1 unit weights; §7.1 design water table El. 742.0; §7.2 confined head El. 738.0)",
+        "Consolidation_Test_Data_D2435.xlsx (Summary B14)"
+      ],
+      "status": "mismatch",
+      "note": "Total stress 2,496 psf; hydrostatic pore pressure 811 psf gives 1,685 psf; interpolated head 740.0 ft gives 686 psf and 1,810 psf. Neither reproduces 1,850 psf. The 1,850 psf adopted value governs pending Kelbrook clarification; the two-stage result at 1,685 psf is 4.47 in, still more than four times the tolerance."
+    },
+    {
+      "claim": "Block C typical footing geometry",
+      "value": "7'-6\" x 7'-6\", 2'-0\" thick, top El. 748.0, underside El. 746.0, 4,000 psf net vs CB-GEO-007 underside El. 740.5 and 8.5-10.5 ft sizes",
+      "sources": [
+        "S-201_Foundation_Sections_Details_Rev4.pdf (Detail 3/S-201)",
+        "S-101_Foundation_Plan_Rev4.pdf (Block C notes)",
+        "CB-GEO-007_Settlement_BlockC.xlsx (Sheet 2 F6, F20-F31)"
+      ],
+      "status": "mismatch",
+      "note": "Current sealed drawings govern construction geometry; the EOR must reconcile CB-GEO-007 to them or revise the drawings. The monitoring 'Monitoring Points' sheet records 8.5-10.5 ft footings 30-36 in thick, also inconsistent with Detail 3/S-201; an as-built survey is required."
+    },
+    {
+      "claim": "Linear interpolation of GIR Table 8-1 between q = 600 and q = 1,000 psf, evaluated at q = 900 psf",
+      "value": "5.38 in",
+      "sources": [
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf (Table 8-1 p. 15)",
+        "CB-GEO-007_Settlement_BlockC.xlsx (Sheet 2 F12)"
+      ],
+      "status": "ok",
+      "note": "3.8 + (300/400)(5.9 - 3.8) = 5.38 in, close to the exact GIR-equation result of 5.42 in over this narrow interval. The exact equation governs, as GIR Table 8-1 states that linear interpolation is not appropriate in general."
+    },
+    {
+      "claim": "C1 factor and immediate settlement if the S-201 Rev.4 underside El. 746.0 is used",
+      "value": "C1 = 0.94; immediate settlement about 0.98 in (about 1.12 in with C2 = 1.146)",
+      "sources": [
+        "CB-GEO-007_Settlement_BlockC.xlsx (Sheet 3 A7, F7, F34)",
+        "S-201_Foundation_Sections_Details_Rev4.pdf (Detail 3/S-201)",
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf (SS7.1 design water table El. 742.0)"
+      ],
+      "status": "ok",
+      "note": "El. 746.0 is 4 ft below grade and 4 ft ABOVE the design water table El. 742.0, so no pore-pressure deduction applies: sigma'0 = 4 x 118 = 472 psf; C1 = 1 - 0.5(472/3,730) = 0.94; immediate settlement = 0.90 x 0.94/0.86 = 0.98 in (an increase of about 9%). Applying C2 = 1.146 gives 1.12 in. A below-water-table assumption would give 222 psf, C1 = 0.97 and 1.01 in, which is incorrect."
+    },
+    {
+      "claim": "Consolidation sample elevations",
+      "value": "El. 729.5 (B-06 U3) and El. 728.7 (B-08 U2) vs El. 727.5 and El. 731.0 in CB-GEO-007",
+      "sources": [
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf (§4.2, §5.2)",
+        "Boring_Logs_and_GW_Monitoring_B01-B09.pdf (B-06 p. 9; B-08 p. 11)",
+        "Geotech_Index_Test_Data.xlsx (INDEX TESTS rows 47 and 56)",
+        "CB-GEO-007_Settlement_BlockC.xlsx (Sheet 5 A3)"
+      ],
+      "status": "mismatch",
+      "note": "Primary records govern. CB-GEO-007 contains transcription errors; the adopted Cc, Cr, e0 and sigma'p values are nevertheless correctly taken from the Vantree report."
+    },
+    {
+      "claim": "Atterberg limits of the CL clay",
+      "value": "LL 41, PL 20, PI 21 (Vantree) vs LL 34-39, PL 17-20, PI 15-19 (GIR §5.1)",
+      "sources": [
+        "Geotech_Index_Test_Data.xlsx (INDEX TESTS B-06 U3 / B-08 U2)",
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf (§5.1 p. 11)"
+      ],
+      "status": "mismatch",
+      "note": "Vantree primary laboratory data govern. Not used in the settlement calculation; record correction only."
+    },
+    {
+      "claim": "Coefficient of consolidation cv",
+      "value": "4.5e-4 cm2/s (~0.042 ft2/day) in CB-GEO-007 vs design mean 4.4e-4 cm2/s (~0.041 ft2/day) in the Vantree Summary",
+      "sources": [
+        "CB-GEO-007_Settlement_BlockC.xlsx (Sheet 5 C12)",
+        "Consolidation_Test_Data_D2435.xlsx (Summary B17, D30)"
+      ],
+      "status": "mismatch",
+      "note": "Vantree Summary governs for the design mean. cv affects the rate of consolidation, not the ultimate magnitude; the difference is not material (t50 390 vs 381 days)."
+    },
+    {
+      "claim": "Mid-clay stress increase that would keep consolidation settlement within 1.0 in",
+      "value": "140 psf",
+      "sources": [
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf (§8.1 equation; Table 8-1)"
+      ],
+      "status": "ok",
+      "note": "Solved from 1.0/12 = 2.625 log10(1 + delta-sigma/1,850): delta-sigma = 1,850 (10^(0.031746) - 1) = 140.3 psf. No practicable spread-footing layout at Block C achieves this."
+    },
+    {
+      "claim": "Indicative date at which the current MP-7 rate reaches the 1.0 in tolerance",
+      "value": "78 days from 06/26/2026, i.e. 09/12/2026",
+      "sources": [
+        "Settlement_Monitoring_BlockC.xlsx (Readings row 37; F37)"
+      ],
+      "status": "ok",
+      "note": "(1.0 - 0.61) / 0.0050 = 78 days. Indicative linear projection only, not a prediction."
+    },
+    {
+      "claim": "Time for 50% and 90% primary consolidation",
+      "value": "t50 about 390 days (1.1 years); t90 about 1,679 days (4.6 years)",
+      "sources": [
+        "Consolidation_Test_Data_D2435.xlsx (Summary B17-B19: design cv 4.4e-4 cm2/s; Hdr 9 ft)"
+      ],
+      "status": "ok",
+      "note": "t50 = 0.197 x 81 / 0.0409 = 390 days; t90 = 0.848 x 81 / 0.0409 = 1,679 days. The 06/26/2026 record is 196 days (about 0.50 t50) after baseline, consistent with the GIR statement that primary consolidation requires 'on the order of several years'."
+    },
+    {
+      "claim": "Item 051 register status and hold-point relationship",
+      "value": "Open; Level-3 07/22/2026 conditioned on Items 052, 053 and 057 at minimum (050 and 055 supporting), not on Item 051",
+      "sources": [
+        "Thelbridge_Verification_Register_PkgA.xlsx (REGISTER row 53; SCHEDULE row 5)"
+      ],
+      "status": "ok",
+      "note": "Item 051 is a Block C serviceability item. This memorandum does not by itself withhold the Level-3 Block A/B placement, but Item 051 must be reported to the Owner as not verified; overall hold-point status is confirmed by Adrian Vance."
+    }
+  ],
+  "open_questions": [
+    "Derivation of the adopted sigma'0 = 1,850 psf at El. 729 is not reproducible from the GIR profile and design water table; Kelbrook Geotechnical written clarification required (Finding 8).",
+    "No undisturbed consolidation sample was recovered from Block C (B-09 was SPT-sampled); Kelbrook to confirm applicability of the B-06 U3 / B-08 U2 parameters to Block C or provide additional testing (Finding 9)."
+  ]
+}

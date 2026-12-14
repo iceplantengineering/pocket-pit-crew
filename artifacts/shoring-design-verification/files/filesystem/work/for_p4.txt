@@ -1,0 +1,45 @@
+Kelbrook Geotechnical, Inc.
+Report No. KGI-FO-2026-0528
+Field Observation Report — Excavation and Groundwater — Package A
+Page 4
+4.2 Well-Point Dewatering Response — Upper Sand
+Well-point dewatering, executed per the Contractor’s Dewatering and Groundwater Control Plan Rev.1
+was operated continuously across the Block A footprint from 07/12/2025 through the mat placement
+date and beyond. Piezometer readings taken from a spare standpipe drop set inside the dewatered perimeter, in
+combination with well-point riser inspections, showed the upper sand water level drawn down to approximately
+El. 728 within the dewatered perimeter — approximately 14 feet below the ambient design water table and
+approximately 2 feet below the working subgrade at El. 730.0. Drawdown within the perimeter was achieved
+within approximately 48 hours of well-point activation and was maintained at that level throughout the
+excavation and mat construction window.
+The dewatering system performed as designed for the shallow phreatic surface in the upper sand across the
+Block A footprint. Cut faces below the ambient water table, once well-point drawdown was established,
+presented no free seepage during the balance of the mat construction sequence.
+4.3 Deep Piezometer Response — Confirms Confined Aquifer Independence
+Deep piezometer readings from B-04 and B-08 (both screened in the deep SW-GW aquifer below El. 720.0 and
+located within the Block A / Block B footprint) were taken throughout the Block A dewatering campaign.
+Across the full period of well-point operation, both deep piezometers continued to read within the range El.
+737.7 to El. 738.3, with individual monthly means at or within a few tenths of El. 738.0.
+Deep piezometer readings within the Block A footprint were unaffected by upper-sand well-point dewatering.
+The upper sand and the deep aquifer are separated by the 18-ft-thick CL clay aquitard from El. 738.0 down to
+El. 720.0, and the well-point system draws only from the upper sand. The observed independence of the two
+regimes during active dewatering directly confirms the confined character of the deep aquifer and the aquitard
+behaviour of the clay, as characterized in the reference report.
+5. Notes on Block B — Engineered Fill Placement and Subsequent Monitoring
+5.1 Engineered Fill Placement, 10/06/2025 through 11/02/2025
+Engineered fill was placed across the Block B footprint over the period 10/06/2025 through 11/02/2025 to bring
+the site from natural ground at approximately El. 738.0 up to design grade at El. 750.0 — a nominal 12 ft of fill
+in 14 controlled lifts. Fill was placed directly on the stripped clay surface after removal of the surface topsoil
+mantle, in accordance with the recommendations of Section 9.5 of the reference report. Compaction and
+moisture control were performed under the independent Laboratory’s field density testing program (Vantree
+Materials Testing, LLC); the writer’s observations here are limited to the geotechnical monitoring associated
+with the underlying strata.
+5.2 Deep Piezometer Readings Through Fill Placement, Pile Driving and Subsequent Months
+The two deep piezometers B-04 and B-08 are located within the Block B footprint (B-04 within the plant-room
+excavation footprint, B-08 adjacent to the basement mat perimeter beneath Blocks A and B, both screened in
+the deep aquifer below El. 720.0). Both remained instrumented and readable through fill placement, through
+pile installation from 11/06/2025 through 11/21/2025, and through the subsequent months of the observation
+period.
+Across the entire sequence — before, during and after fill placement; before, during and after pile driving; and
+through the months following pile driving — deep piezometer readings continued to fall within the range El.
+737.7 to El. 738.3. Individual monthly means remained clustered at or within a few tenths of El. 738.0. No
+pumping, no departure from the ambient range, and no sustained response either to fill loading or to pile

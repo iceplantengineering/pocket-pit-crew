@@ -1,0 +1,159 @@
+{
+  "units": "U.S. survey feet (NAVD 88); dry density in pcf; moisture in percent by mass; moisture deviation in percentage points; area in sf; lift thickness in inches; dates MM/DD/YYYY.",
+  "authority": {
+    "Birchwood/PackageA/03_Specifications/Spec_312000_Earth_Moving_Rev3.pdf": "Governing. Rev.3 issued 03/06/2026, supersedes Rev.2 (11/14/2025). Article 3.4.B sets the dual density/moisture acceptance criteria; Article 1.2.A.1 makes ASTM D698 historical only and Article 1.2.A.2 makes ASTM D1557 Method C the governing laboratory reference.",
+    "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf": "Governing D1557 Method C values (128.4 pcf maximum dry density, 9.2% optimum moisture, 95% = 122.0 pcf) for the Larchwood Pit source. Applied provisionally because the record does not establish that the stockpile north of Block C is the same material.",
+    "Birchwood/PackageA/04_Materials/Field_Density_Report_SF-26-0708.pdf": "Document under review, not authority. Its ASTM D698 Method A reference, density-only PASS, omitted moisture criterion, missing D1557 denominators and missing moisture deviation are findings, not acceptance authority.",
+    "Birchwood/PackageA/04_Materials/Proctor_D698_Phase1_Borrow.pdf": "Ignored for acceptance. ASTM D698 Method A on Wexford Ridge Borrow - Phase 1 (CL-ML, 68% passing No. 200, PI 11); wrong method and wrong material, and superseded for Package A structural fill by VMT-25-0918-P04.",
+    "Fill_Placement_Records_BlockA_SlabOnGrade.xlsx": "Contractor's placement record. Evidence of the record, not acceptance authority. It identifies the source as the stockpile north of Block C and the governing Proctor as VMT-25-0918-P04.",
+    "Birchwood/PackageA/00_Program/Thelbridge_Verification_Register_PkgA.xlsx": "Governing verification status. Item 054 open and required by 07/20/2026; Item 012 closed 09/22/2025; Item 027 closed 03/13/2026.",
+    "Birchwood/PackageA/06_Submittals_RFI/RFI_Log_PackageA.xlsx": "RFI responses do not amend the Contract Documents unless incorporated by ASI or change order. RFI 065's 'one test per 500 sf' conflicts with Rev.3 and is ignored; RFI 118's 'Article 3.5' proof-roll reference is a misreference to Article 3.2.B. RFI 079 and open RFI 125 are record facts.",
+    "Birchwood/PackageA/02_Structural/Design_Basis_Memorandum_Rev2.pdf": "Design context only. Its reference to '31 20 00 (Rev.2, current at the date of this memorandum)' is outdated; Rev.3 governs acceptance.",
+    "Birchwood/PackageA/01_Geotech/Geotech_Index_Test_Data.xlsx": "Supporting material classification only. Reports the site upper sand as SP-SM, non-plastic, with fines on the order of 8-12%; not acceptance authority. Relevant if the stockpile north of Block C is derived from on-site upper sand, because Article 2.1.A permits SM or SW-SM."
+  },
+  "checks": [
+    {
+      "claim": "Minimum dry density at 95% of the ASTM D1557 Method C maximum dry density",
+      "value": "121.98 pcf, reported as 122.0 pcf",
+      "sources": [
+        "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf",
+        "calculation"
+      ],
+      "status": "ok",
+      "note": "0.95 x 128.4 = 121.98 pcf. VMT-25-0918-P04 p.3 reports the 95% value as 122.0 pcf; rounding is consistent."
+    },
+    {
+      "claim": "Allowable moisture range at -1% to +2% of the ASTM D1557 optimum",
+      "value": "8.2% to 11.2%",
+      "sources": [
+        "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf",
+        "calculation"
+      ],
+      "status": "ok",
+      "note": "9.2 - 1.0 = 8.2%; 9.2 + 2.0 = 11.2%."
+    },
+    {
+      "claim": "FD-14 percent compaction",
+      "value": "97.2% against 128.4 pcf (report states 105.2% against 118.6 pcf)",
+      "sources": [
+        "Birchwood/PackageA/04_Materials/Field_Density_Report_SF-26-0708.pdf",
+        "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf",
+        "calculation"
+      ],
+      "status": "mismatch",
+      "note": "SF-26-0708 computes 105.2% against the D698 MDD of 118.6 pcf. Against the governing D1557 MDD of 128.4 pcf the correct value is 97.2%. The D1557 governs (Spec 1.2.A.1/A.2; Article 3.4.B); the report value is unconservative."
+    },
+    {
+      "claim": "FD-14 moisture compliance",
+      "value": "6.1%, deviation -3.1 percentage points, FAIL",
+      "sources": [
+        "Birchwood/PackageA/04_Materials/Field_Density_Report_SF-26-0708.pdf",
+        "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf"
+      ],
+      "status": "mismatch",
+      "note": "SF-26-0708 marks the location PASS but evaluates density only. Article 3.4.B requires moisture within 8.2%-11.2%; 6.1% is below 8.2% and Article 3.4.D prohibits density-only acceptance. FAIL."
+    },
+    {
+      "claim": "FD-15 density and moisture",
+      "value": "123.5 pcf = 96.2% of 128.4 pcf; 9.8% moisture = +0.6 pp; PASS",
+      "sources": [
+        "Birchwood/PackageA/04_Materials/Field_Density_Report_SF-26-0708.pdf",
+        "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf",
+        "calculation"
+      ],
+      "status": "ok",
+      "note": "Both criteria satisfied against the provisional D1557 basis."
+    },
+    {
+      "claim": "FD-16 density and moisture",
+      "value": "122.9 pcf = 95.7% of 128.4 pcf; 10.4% moisture = +1.2 pp; PASS",
+      "sources": [
+        "Birchwood/PackageA/04_Materials/Field_Density_Report_SF-26-0708.pdf",
+        "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf",
+        "calculation"
+      ],
+      "status": "ok",
+      "note": "Both criteria satisfied against the provisional D1557 basis."
+    },
+    {
+      "claim": "FD-17 density and moisture",
+      "value": "126.1 pcf = 98.2% of 128.4 pcf; 5.8% moisture = -3.4 pp; FAIL",
+      "sources": [
+        "Birchwood/PackageA/04_Materials/Field_Density_Report_SF-26-0708.pdf",
+        "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf",
+        "calculation"
+      ],
+      "status": "mismatch",
+      "note": "SF-26-0708 marks the location PASS but evaluates density only. 5.8% is below the 8.2% lower limit; moisture FAIL under Article 3.4.B/3.4.D."
+    },
+    {
+      "claim": "Test frequency for the 11,400-sf Lift 6",
+      "value": "4 tests = 1 per 2,850 sf; specification requires 1 per 5,000 sf and not fewer than 3 per lift",
+      "sources": [
+        "Birchwood/PackageA/04_Materials/Field_Density_Report_SF-26-0708.pdf",
+        "Fill_Placement_Records_BlockA_SlabOnGrade.xlsx",
+        "Birchwood/PackageA/03_Specifications/Spec_312000_Earth_Moving_Rev3.pdf"
+      ],
+      "status": "ok",
+      "note": "11,400/5,000 = 2.28, so 3 tests minimum; 4 provided. RFI 065's 500-sf rate would require 23 tests but conflicts with Rev.3 and has no ASI/CO, so it is ignored."
+    },
+    {
+      "claim": "D698 basis comparison",
+      "value": "95% = 112.67 pcf; moisture window 11.1%-14.1%; all four densities pass but all four moistures fail",
+      "sources": [
+        "Birchwood/PackageA/04_Materials/Proctor_D698_Phase1_Borrow.pdf",
+        "Birchwood/PackageA/04_Materials/Field_Density_Report_SF-26-0708.pdf",
+        "calculation"
+      ],
+      "status": "mismatch",
+      "note": "Even on its own D698 basis the report's PASS cannot be supported: all four measured moistures (6.1, 9.8, 10.4, 5.8) are below 11.1%, with deviations -6.0, -2.3, -1.7 and -6.3 pp. D698 is nevertheless not the acceptance basis."
+    },
+    {
+      "claim": "Applicability of the only D1557 report to the placed material",
+      "value": "VMT-25-0918-P04 is for Larchwood Pit; RB-FPR-BA-2026 places the fill from the stockpile north of Block C",
+      "sources": [
+        "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf",
+        "Fill_Placement_Records_BlockA_SlabOnGrade.xlsx",
+        "Birchwood/PackageA/06_Submittals_RFI/RFI_Log_PackageA.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "RFI 079 approved stockpile reuse subject to a gradation retest and letter TPM-25-079, neither of which is in the record; no stockpile-specific D1557 is in the record. The 128.4/9.2 values are therefore applied only provisionally. A new D1557 Method C is required unless material identity is proven."
+    },
+    {
+      "claim": "Submittal 31-PR-A receipt date versus report date",
+      "value": "Received 09/12/2025 in the Submittal Register; report dated 09/18/2025",
+      "sources": [
+        "Birchwood/PackageA/06_Submittals_RFI/Submittal_Register_PackageA.xlsx",
+        "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The report date governs the report content. The receipt-before-report-date discrepancy should be corrected in the document-control record; it does not change the Proctor values."
+    },
+    {
+      "claim": "Total field density tests in the Block A placement record",
+      "value": "19 tests = 15 in Lifts 1-5 (FDR-BA-01 to FDR-BA-05, three each) + 4 in Lift 6 (FD-14 to FD-17)",
+      "sources": [
+        "Fill_Placement_Records_BlockA_SlabOnGrade.xlsx"
+      ],
+      "status": "ok",
+      "note": "This record reviews only the 4 Lift 6 tests. Lifts 1-5 reports are referenced but not in the record and are not accepted by this record."
+    },
+    {
+      "claim": "Plan area of the Block A slab-on-grade pad",
+      "value": "11,400 sf (grids B-G / 1-5)",
+      "sources": [
+        "Fill_Placement_Records_BlockA_SlabOnGrade.xlsx"
+      ],
+      "status": "ok",
+      "note": "Matches the area used in the frequency calculation and the Contractor's Daily Placement Log for every lift."
+    }
+  ],
+  "open_questions": [
+    "Whether the stockpile north of Block C is the same Larchwood Pit material covered by VMT-25-0918-P04. RFI 079 letter TPM-25-079 and the gradation retest are not in the record.",
+    "What ASTM D1557 Method C maximum dry density and optimum moisture content would be obtained on the stockpile material. A new D1557 is required unless material identity is proven.",
+    "RFI 125 (interpretation of the moisture criteria on SF-26-0708) remains open with response pending.",
+    "Whether the 6-in direct-transmission probe depth is representative of the full nominal 7.2-in compacted lift required by Article 3.3.C. The report does not address full-lift coverage.",
+    "Whether hand-operated compaction at edges and tie-ins was performed in lifts not exceeding 6 in loose as required by Article 3.4.A. The placement log records 8-in loose lifts and a walk-behind plate at edges but does not give separate edge-zone thicknesses.",
+    "Whether the Submittal Register's 09/12/2025 receipt date for 31-PR-A or the report date of 09/18/2025 is the correct document-control date."
+  ]
+}

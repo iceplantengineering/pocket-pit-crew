@@ -1,0 +1,152 @@
+CLARK COUNTY                                                                                 GUIDANCE MEMORANDUM
+Comprehensive Planning Department                                                                       CP-PW-GM-2025-04
+Department of Public Works — Development Review                                                               March 2025
+
+500 S. Grand Central Parkway
+Las Vegas, Nevada 89155
+
+
+          Shade and Canopy Guidance for New Residential Development
+Subject:            Shade and Canopy Guidance for New Residential Development
+Reference No.:      CP-PW-GM-2025-04
+Issued:             March 2025
+Applicability:      Tentative maps, improvement plans, and landscape plans for new single-family and multi-family
+                    residential subdivisions in unincorporated Clark County
+Supersedes:         None
+
+ 1. Purpose
+ The Southern Nevada valley continues to experience rising summer maximum temperatures and elongated
+ warm-season nights, with the highest surface temperatures concentrated on hard-scape elements — asphalt drive
+ lanes, concrete curb-and-gutter, sidewalks, driveways, and roof surfaces — of new residential subdivisions. The
+ peer-reviewed literature and the National Weather Service Las Vegas office data both indicate that mature tree
+ canopy is the single most effective site-scale mitigation measure available to reduce afternoon and evening pavement
+ surface temperatures within a residential streetscape.
+ The purpose of this guidance is to describe how Clark County Comprehensive Planning and Public Works evaluate
+ street tree, canopy, and shade coverage during the review of tentative maps, improvement plans, and landscape
+ submittals for new residential development. The guidance consolidates existing Title 30 landscape requirements with
+ the shade-coverage performance target used by staff during review, so that applicants and their design consultants
+ can plan streetscape landscape at the earliest possible stage.
+ This memorandum does not create new law or amend Title 30. It restates the applicable code standards and describes
+ how staff apply them.
+
+ 2. Applicable Standard
+ The binding street frontage tree standard for new residential development is set out in Clark County Code Title 30,
+ Chapter 30.64, sec. 30.64.030(k). It reads, in relevant part:
+         “Large canopy trees, one (1) per thirty (30) linear feet; medium canopy trees, one (1) per
+         twenty (20) linear feet; small canopy trees, one (1) per ten (10) linear feet.”
+ This streetscape palette is medium canopy class, so 1 tree per 20 linear feet of street frontage applies.
+ The measurement is taken along the property line abutting each public or private street. Corner lots, and
+ knuckles are measured along the actual property line, following the curvature of the frontage. Fractional
+ lengths are rounded up to the nearest whole tree, and where more than one frontage exists, each is summed.
+ The applicant is responsible for showing the linear-foot tabulation and the resulting required tree count on the
+ landscape plan cover sheet or a dedicated tabulation sheet. Staff will verify the linear-foot measurement against the
+ recorded or proposed final map geometry.
+ Species selection shall conform to the current Clark County / SNWA Regional Plant List. Understory and shrub
+ massing are covered separately under sec. 30.64.040 and are not the subject of this memorandum.
+
+
+
+
+Clark County Guidance Memorandum CP-PW-GM-2025-04 • Shade and Canopy Guidance for New Residential Development     Page 1
+ 3. Shade Coverage Target
+ In addition to the numerical tree standard in section 2 above, staff apply a shade coverage performance target of
+ 30% of the streetscape area at 15-year canopy during review of new residential subdivisions.
+ The target is applied as follows:
+
+ bullet Streetscape area is defined as the horizontal projected area between the back of curb on each side of the
+          street and a line parallel to and five (5) feet beyond the back of sidewalk (or, where no sidewalk is proposed,
+          beyond the back of the right-of-way).
+ bullet 15-year canopy is the projected horizontal canopy diameter of each proposed tree species at fifteen (15)
+          years after planting, taken from the SNWA Regional Plant List canopy tables or, if the species is not listed
+          there, from a source acceptable to the Comprehensive Planning Department.
+ bullet 30% is the ratio, expressed as a percentage, of aggregate 15-year canopy area to streetscape area.
+ The applicant demonstrates compliance through a Shade Coverage Exhibit — a single landscape sheet or overlay that
+ shows each proposed tree with its 15-year canopy circle drawn to scale and overlaid on the streetscape area, together
+ with a tabulation of canopy area, streetscape area, and the resulting ratio.
+ Where the 30% shade coverage target cannot be met using the minimum tree count set by section 2 above — for
+ example, on narrow frontages with small-stature species — the applicant is expected either to add trees beyond the
+ minimum required by Chapter 30.64, or to substitute higher-canopy species, or both. The 30% target is a
+ performance measure applied in addition to, not in lieu of, the numerical standard.
+
+ 4. Alternative Standards
+ Chapter 30.64 provides an Alternative Standards mechanism at sec. 30.64.050 (Alternative Standards). Under sec.
+ 30.64.050, the applicant may propose alternative tree and landscape standards where site conditions warrant, subject
+ to approval by the Comprehensive Planning Department. Typical bases for an Alternative Standards proposal
+ include:
+
+ bullet Overhead utility conflicts that preclude standard-form canopy trees along one or more frontages;
+ bullet Sight-distance triangles at intersections and driveways where canopy trees would impair traffic visibility;
+ bullet Subsurface conflicts (utility corridors, storm drain, dry utility joint trench) that preclude tree pit locations;
+ bullet Narrow or irregular frontage geometry that cannot mathematically accommodate the standard spacing;
+ bullet Substitution of higher-canopy species at wider spacing where the substitution provides equivalent or
+          superior shade coverage.
+ An Alternative Standards proposal shall be submitted in writing, shall identify the specific standard the applicant
+ proposes to modify, shall state the reason the standard cannot be met as written, and shall describe the alternative
+ treatment proposed and the equivalency basis on which the applicant asks the Department to accept it.
+ Comprehensive Planning approval of an Alternative Standards proposal is discretionary and is documented in
+ writing.
+ Scope of the Alternative Standards mechanism. The Alternative Standards provision of sec. 30.64.050 applies to
+ tree and landscape standards — spacing, species, canopy substitution, planter geometry, and comparable
+ requirements within Chapter 30.64. The Alternative Standards mechanism is expressly not available to modify or
+ waive the turf restrictions of sec. 30.64.030(j). Section 30.64.030(j) states, in terms, that its turf restrictions cannot
+ be waived or varied. Staff will not accept, and cannot approve, an Alternative Standards proposal that seeks to
+ introduce turf into a streetscape, median, or other location prohibited by sec. 30.64.030(j), or that seeks to relax the
+ setback of turf from streets or curbs established by that subsection. Applicants proposing turf features in HOA
+ common areas should confirm, before submittal, that the proposed turf meets a functional turf definition and is
+ placed in a location permitted by sec. 30.64.030(j); the Alternative Standards route does not provide a workaround.
+
+
+
+Clark County Guidance Memorandum CP-PW-GM-2025-04 • Shade and Canopy Guidance for New Residential Development          Page 2
+ 5. Coordination with SNWA Nonfunctional Turf Conversion
+ The requirements described above are complementary to, and shall be read together with, the Southern Nevada
+ Water Authority nonfunctional turf conversion program adopted pursuant to Nevada AB 356 (2021). Nonfunctional
+ turf on property served by SNWA member agencies must be removed by the statutory compliance deadline;
+ functional turf categories (playground turf within a designated play area with amenities, and athletic-field turf
+ meeting minimum area and dimension thresholds) are defined by SNWA and are the operative test for whether a turf
+ area is subject to conversion.
+ Adding tree canopy is generally consistent with, and often supports, nonfunctional turf conversion. Converted areas
+ within streetscapes and common areas can be replanted with drip-irrigated desert species and canopy trees selected
+ from the Regional Plant List, producing a net reduction in landscape irrigation demand and a net increase in shade
+ coverage.
+ Applicants preparing a landscape submittal for a new residential subdivision are encouraged to:
+
+ 1.        Coordinate the streetscape planting palette with the SNWA nonfunctional turf conversion program at the
+           earliest available stage, so that the palette submitted to Comprehensive Planning is consistent with the
+           palette that will be maintained by the HOA after buildout.
+ 2.        Confirm that any turf feature proposed within an HOA common-area park meets a functional turf definition
+           (playground or athletic) and is placed in a location permitted by sec. 30.64.030(j).
+ 3.        Prepare the Shade Coverage Exhibit described in section 3 concurrently with the plant schedule, so that
+           species selection and tree count can be adjusted before the plans are locked in for agency review.
+ 4.        Where irrigation demand calculations are required by staff comment, present the calculation using the
+           delivery-method rates from the SNWA irrigation demand methodology (spray-irrigated turf and
+           drip-irrigated desert planting are computed separately; per-tree allowances are added for canopy trees) so
+           that the effect of a palette change on total demand is transparent.
+
+
+ 6. Submittal Notes
+ Applicants should include the following on the landscape cover sheet or a dedicated tabulation sheet at first
+ submittal:
+
+ bullet Total linear feet of street frontage, by frontage.
+ bullet Required tree count per frontage under sec. 30.64.030(k) at the applicable canopy tier.
+ bullet Trees shown per frontage, keyed to the plant schedule.
+ bullet Streetscape area, aggregate 15-year canopy area, and the 30% shade coverage ratio.
+ bullet If an Alternative Standards approach is proposed under sec. 30.64.050, a narrative describing the alternative
+          and the basis for approval.
+ bullet Note on the cover sheet confirming that turf, if any, is located only in areas permitted by sec. 30.64.030(j)
+          and meets a functional turf definition.
+ Questions on the application of this guidance may be directed to the Comprehensive Planning Department landscape
+ reviewer of record, or to the Public Works Development Review civil plans examiner assigned to the project.
+
+
+ Issued jointly by:
+ Clark County Comprehensive Planning Department
+ Clark County Department of Public Works — Development Review
+
+ March 2025
+
+
+
+Clark County Guidance Memorandum CP-PW-GM-2025-04 • Shade and Canopy Guidance for New Residential Development      Page 3
+

@@ -1,0 +1,46 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 19
+•  If the schedule requires piles to be driven, and structural loads to be applied, before the underlying clay
+has substantially consolidated, then the still-developing consolidation of the clay must be treated as 
+additively in the axial demand
+Requirements for the fill material itself — gradation, compaction, moisture window, layer thickness and testing
+frequency — are to be specified in the project structural fill specification (Section 31 20 00) and controlled by
+the independent Laboratory. Compaction is to be to 95 percent of the ASTM D1557 (modified Proctor)
+maximum dry density with a moisture window from −1 percent to +2 percent of the modified Proctor optimum;
+density and moisture must both be satisfied for acceptance.
+9.6  Dewatering, Excavation and Construction Considerations
+•  The basement excavation for Blocks A and B, with a subgrade at approximately El. 731.5, is above the
+top of the clay (El. 738.0) and above the confined head (El. 738.0), but it is below the shallow water table
+(El. 742.0). Dewatering to control the shallow water table will be required in the upper sand around the
+basement excavation but will not reduce the confined head in the deep aquifer, and is not by itself a
+mitigation for the plant-room base-heave problem.
+•  The confined-aquifer condition and the aquitard behavior of the CL clay must be preserved. Any activity
+that penetrates the clay across the plant-room footprint — including piles, pressure-relief wells, or shoring
+elements — must be sealed at the aquitard elevation so as not to short-circuit the aquitard.
+•  Temporary sheeting design is a delegated design and is not scoped in this report; however, the shoring
+designer must be furnished with the confined head El. 738.0, the shallow water table El. 742.0, and the
+strength parameters and unit weights of each stratum for use in the shoring calculations.
+•  Dewatering discharge is subject to Ohio EPA NPDES permitting requirements.
+Discharge quality (turbidity, TSS) and discharge quantity (rate, volume) will need to be permitted by the
+Contractor as part of the dewatering plan.
+10.  LIMITATIONS
+This report has been prepared exclusively for Thornbury State University and its authorized representatives for
+the specific purpose of geotechnical design and construction of the Birchwood Village Package A project at
+1802 Larchwood Avenue, Columbus, Ohio. The interpretations, conclusions and recommendations presented
+herein are based on the field exploration and laboratory testing described, on the current design intent of the
+project as communicated by the Owner and by the Engineer of Record, and on the professional judgment of
+Kelbrook Geotechnical.
+Subsurface conditions between and beyond the borings may vary from those encountered, and conditions may
+change with time. The recommendations of this report are based on the assumption that conditions between the
+borings are similar to those observed in the borings; if conditions materially different from those described are
+encountered during construction, Kelbrook must be notified promptly so that the recommendations may be
+re-evaluated. Groundwater conditions are the readings observed during the monitoring period described;
+long-term or extreme conditions may vary.
+This report is not intended to serve as, and does not constitute, a construction specification. Recommendations
+should be interpreted in the context of the full report; individual paragraphs, tables or values taken out of
+context may be misleading.
+an added load.
+Downdrag load contributions from the still-consolidating clay must be included
+on the pile, in accordance with Section 8.3.

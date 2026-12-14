@@ -1,0 +1,53 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 5
+SECTION 2 — REFERENCE DOCUMENTS
+The design incorporates the following reference documents. Where a value is drawn from a reference, the
+reference is cited at first use.
+Ref.
+Document
+Author / Source
+Date / Rev.
+R-1
+Geotechnical Investigation Report, Birchwood Village
+Package A, Report No. KGI-2024-0417
+Kelbrook Geotechnical, Inc.
+02/14/2025,
+Rev.2
+R-2
+Mat Elevations
+Calloway Braddock Structural
+Engineers, LLC
+Rev.2,
+12/12/2025
+R-3
+Dewatering and Groundwater Control Plan, Package A,
+Submittal No. 31-DW-A, Rev.1
+Rowan Bay Constructors, Inc.
+(sub to Rowan Bay)
+06/04/2025
+R-4
+Keil & Draycott / Calloway
+Braddock
+Rev.2,
+03/06/2026
+R-5
+Keil & Draycott / Calloway
+Braddock
+Rev.2,
+03/06/2026
+R-6
+R-6 — Design Basis Memorandum Package A
+Calloway Braddock Structural
+Engineers, LLC
+Rev.2,
+11/14/2025
+Groundwater condition assumption. Excavation groundwater within the Block B plant-room footprint is to be
+drawn down per Contractor's dewatering plan (Reference R-3, Submittal 31-DW-A). The design as computed
+herein assumes a dry excavation at and above subgrade El. 726.0 for the duration of the temporary works, per that
+plan. Water tightness of the sheet-pile section and any residual perimeter seepage from the upper sand is to be
+handled by the Contractor's dewatering subcontractor in coordination with the sheet-pile installer.
+Specification Section 31 50 00 — Excavation Support and
+Protection
+Dewatering — see Reference R-3

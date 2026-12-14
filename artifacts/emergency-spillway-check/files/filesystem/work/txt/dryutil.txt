@@ -1,0 +1,228 @@
+                                                                                                                                                                                                                                    N
+                                                                                                                        • JT-C — Interior lateral extending south from JT-A at Sta. 17+39, along west side of Chuckwalla Way
+         SHEET DU-1 — DRY UTILITY COMPOSITE PLAN                                                                        to serve east half of Phase 3 (Lots 31–60). Length ≈ 1,550 LF within a proposed 10-foot P.U.E.
+            Scale 1" = 40' · North arrow up · 24" × 36" landscape composite                                             • JT-D — Interior lateral E-W along the north side of Sage Bloom Drive from JT-B to JT-C, serving
+                                                                                                                        interior lots. Length ≈ 1,120 LF within a proposed 10-foot P.U.E.
+ PLAN VIEW                                                                                                              • JT-E — Cul-de-sac stubs to Yucca Court, Cholla Court, and Rattlesnake Loop for service to terminal
+ Composite plan view of the entire Phase 3 remainder parcel on a single sheet, with the Sundial horizontal              lots.
+ control base (Sheets C-2 and C-3) shown as background linework in half-tone screen. Sheet depicts the
+ proposed joint-trench alignment for electric, natural gas and telecommunications conduits, together with            TRANSFORMER PAD LOCATIONS (NV ENERGY)
+ above-grade appurtenances (transformer pads, gas regulator station, telecom pedestals) and the                      Pad-mounted transformers depicted as labeled squares along the alignment, approximately 6' × 8'
+ recorded easement corridor along the north boundary.                                                                nominal footprint each, on 6-inch concrete pads with 10-foot-radius NV Energy working clearance shown
+ North arrow up. Scale bar 0–200 feet along lower edge. Match lines are not used — the composite                     as a dashed circle around each pad.
+ occupies a single 24" × 36" sheet at 1" = 40' scale, with the parcel oriented to fit the sheet with 2" margins.             ID        Location                                                  kVA       Notes
+
+ RECORDED EASEMENT CORRIDOR — NORTH BOUNDARY                                                                                 TX-1      JT-A Sta. 2+59 · 4' S. of recorded N. boundary            500       Feeds Lots 1–10
+
+ A hatched corridor labeled "20-FOOT DRY UTILITY EASEMENT — PER RECORDED FINAL MAP,                                          TX-2      JT-A Sta. 8+39 · 4' S. of recorded N. boundary            500       Feeds Lots 11–20
+ PHASES 1 & 2, BOOK 175 PAGE 60" is shown along the full length of the north boundary of the Phase                           TX-3      JT-A Sta. 14+95 · 4' S. of recorded N. boundary           500       Feeds Lots 21–30
+ 3 remainder parcel, from the northwest corner (CP-101) east to the northeast corner (CP-118), extending
+                                                                                                                             TX-4      JT-A Sta. 20+90 · 4' S. of recorded N. boundary           500       Feeds Lots 31–42
+ south 20.00 feet from the recorded north boundary line onto the Phase 3 remainder parcel.
+ Corridor callouts along the alignment:                                                                                      TX-5      JT-A Sta. 25+78 · 4' S. of recorded N. boundary           500       Feeds Lots 43–52
+
+    • RECORDED EASEMENT — 20-foot dry utility easement granted on the Recorded Final Map for                                 TX-6      JT-C Sta. 6+25 · along Chuckwalla Way corridor            500       Feeds Lots 53–60
+    Desert Sage Ranch Phases 1 & 2, recorded 12/23/2024 in Book 175 of Plats at Page 60, Instrument                  Each transformer pad is served by a single-phase URD primary loop from the joint trench, with secondary
+    No. 20241223-0004421, Clark County Recorder. Delineation per Sheet 3 of said Final Map.                          radial feeds to lot service points at the lot line (secondary service points not shown on the composite).
+    • BENEFICIARIES — NV Energy · Southwest Gas Corporation · CenturyLink Communications, LLC ·
+    Cox Communications Las Vegas, Inc.                                                                               GAS REGULATOR STATION (SOUTHWEST GAS)
+    • PURPOSE — Underground dry utility purposes, including installation, construction, maintenance,                    • GRS-1 — District regulator station, ≈ 12' × 15' fenced enclosure, sited within a dedicated Southwest Gas
+    repair, replacement, relocation and operation of electric, natural gas and telecommunications facilities.           easement at the northwest corner of the remainder, adjacent to Rainbow Boulevard R/W. Reduces
+    • CORRIDOR LIMITS — North edge of corridor coincides with the recorded north boundary of the                        intermediate-pressure supply to the standard low-pressure distribution main serving Phase 3.
+    Phase 3 remainder parcel (courses L1–L10 and curves C1 and C2 per NFM-24-0118, Sheets 3 and 4                       Enclosure: 6-foot chain-link with privacy slats, gated for Southwest Gas access.
+    of 4). South edge lies 20.00 feet south of and parallel to the recorded north boundary.                             • Downstream low-pressure gas main runs east within the joint trench along JT-A, with laterals into
+    • CORRIDOR LENGTH — 2,649.67 linear feet, following the recorded boundary geometry across the                       JT-B, JT-C, JT-D and JT-E to reach individual lot meters.
+    full width of the Phase 3 remainder parcel.                                                                         • Gas meters at front-side yard of each lot at the standard Southwest Gas set location; meter symbols
+ Hatch pattern: diagonal cross-hatch at 45° with corridor label repeated at approximately 400-foot intervals            not shown on the composite (see individual lot service drawings under separate cover).
+ along the corridor centerline.                                                                                      TELECOM PEDESTAL LOCATIONS — CENTURYLINK / COX (JOINT)
+ PROPOSED JOINT-TRENCH ALIGNMENT                                                                                             ID          Location                                                 Serves
+ The proposed joint trench is depicted as a single composite corridor intended to be laid within the                         PED-1       JT-A Sta. 3+66 · within 20' corridor                     Lots 1–10
+ recorded easement corridor. The joint trench carries all four dry utilities in a common excavation,
+                                                                                                                             PED-2       JT-A Sta. 10+37 · within 20' corridor                    Lots 11–22
+ arranged vertically and horizontally per the typical joint-trench section on Sheet DU-2.
+                                                                                                                             PED-3       JT-A Sta. 17+09 · within 20' corridor                    Lots 23–34
+     • JT-A — Trunk joint trench, W-to-E within the recorded easement corridor, tie-in at the west end of
+     Phase 3 (Rainbow Blvd. R/W, adjacent to existing Phase 2 stubs) east to NE corner. Total length ≈                       PED-4       JT-A Sta. 23+80 · within 20' corridor                    Lots 35–46
+     2,645 LF. Alignment follows the recorded easement corridor and remains within the 20-foot corridor                      PED-5       JT-C Sta. 4+27                                           Lots 47–55
+     limits along its full length.
+                                                                                                                             PED-6       JT-C Sta. 9+23                                           Lots 56–60
+     • JT-B — Interior lateral extending south from JT-A at Sta. 4+04, along the east side of Desert Sage
+     Parkway to serve west half of Phase 3 (Lots 1–30 and Common-Area Parcel "D"). Length ≈ 1,600 LF                 Each pedestal serves ≈ 8–12 lots and houses splice enclosures and terminal blocks for both CenturyLink
+     within a proposed 10-foot P.U.E.                                                                                and Cox facilities under a joint arrangement.
+
+
+
+                                                                                                                                                                                         DATE                   DRAWN / CHECKED
+SAGEBRUSH UTILITY DESIGN LLC                                                                 DESERT SAGE RANCH — PHASE 3                                                                 08/12/2026             RMV / AJP
+Joint-Trench Design and Utility Coordination                                                                                                                                             SCALE                  SHEET
+                                                                                                     DRY UTILITY COMPOSITE PLAN                                                          1" = 40'               DU-1 of 2 (p.1/2)
+7420 W. Cheyenne Avenue, Suite 140
+                                                                                            Electric · Natural Gas · Telecommunications — Joint Trench                                   SUBMITTAL              REV
+Las Vegas, Nevada 89129                                                                                                                                                                  1st Submittal          —
+Tel: (702) 555-0680                                                                        Prepared for: Callaway Land Partners · APN 177-27-201-001 (portion)
+                                                                                                                                                                                         SEC / T / R            M.D.M.
+                                                                                                              Enterprise, Clark County, Nevada
+                                                                                                                                                                                         27 / 22S / 60E         Clark Cty., NV
+JOB No. SUD-26-1173           (x-ref Sundial Job No. 2201-03)                       Coordinating Utilities: NV Energy · Southwest Gas · CenturyLink · Cox Communications                 COORD. COPY TO
+                                                                                                                                                                                         Clark Cty. PW — Dev.
+                                                                                                                                                                                                                    N
+ TIES TO EXISTING PHASE 2 FACILITIES
+     • Existing NV Energy underground primary stub at west boundary, north of Sage Bloom Drive
+     intersection with Rainbow Boulevard — ties to JT-A at Sta. 0+31.
+     • Existing Southwest Gas intermediate-pressure supply stub at west boundary north of Rainbow
+     Boulevard / Desert Sage Parkway — supplies GRS-1.
+     • Existing CenturyLink and Cox conduit stubs at west boundary, south of the Phase 1–2 subdivision
+     common corner — ties to JT-A at Sta. 0+92.
+
+ COMPOSITE PLAN — LABELED ELEMENTS CROSS-REFERENCE
+ The following features on the Sundial improvement plans are shown as reference-only background
+ linework (half-tone screen) for coordination purposes:
+     • North, west, south and east boundaries of the Phase 3 remainder parcel (per Sheets C-2 and C-3).
+     • Interior street centerlines for Desert Sage Parkway, Sage Bloom Drive, Ocotillo Court, Chuckwalla
+     Way, Rattlesnake Loop, Yucca Court and Cholla Court.
+     • Lot pattern for Lots 1 through 60.
+     • Common-Area Parcels "D" (park) and "E" (detention basin).
+     • Storm drain Line A along the north portion of the parcel, shown in half-tone reference linework taken
+     from Sheet C-8 of the Sundial improvement plans, running west-to-east from STA 0+00 (west) to
+     STA 26+49.65 (east) at a nominal 10.00-foot southerly offset from the recorded north boundary.
+
+
+
+
+                                                                                                                                                                         DATE                   DRAWN / CHECKED
+SAGEBRUSH UTILITY DESIGN LLC                                                               DESERT SAGE RANCH — PHASE 3                                                   08/12/2026             RMV / AJP
+Joint-Trench Design and Utility Coordination                                                                                                                             SCALE                  SHEET
+                                                                                                   DRY UTILITY COMPOSITE PLAN                                            1" = 40'               DU-1 of 2 (p.2/2)
+7420 W. Cheyenne Avenue, Suite 140
+                                                                                          Electric · Natural Gas · Telecommunications — Joint Trench                     SUBMITTAL              REV
+Las Vegas, Nevada 89129                                                                                                                                                  1st Submittal          —
+Tel: (702) 555-0680                                                                     Prepared for: Callaway Land Partners · APN 177-27-201-001 (portion)
+                                                                                                                                                                         SEC / T / R            M.D.M.
+                                                                                                           Enterprise, Clark County, Nevada
+                                                                                                                                                                         27 / 22S / 60E         Clark Cty., NV
+JOB No. SUD-26-1173           (x-ref Sundial Job No. 2201-03)                     Coordinating Utilities: NV Energy · Southwest Gas · CenturyLink · Cox Communications   COORD. COPY TO
+                                                                                                                                                                         Clark Cty. PW — Dev.
+                                                                                                                                  • Backfill: native material, compacted to 90% of maximum dry density per ASTM D1557; final 6 inches
+      SHEET DU-2 — LEGEND, TYPICAL SECTIONS AND                                                                                   of trench in paved areas per Clark County Uniform Standard Specifications.
+                    GENERAL NOTES                                                                                              COMPOSITE LEGEND — COORDINATION CALLOUTS
+                                                        Scale: N.T.S.                                                          1. RECORDED EASEMENT CORRIDOR — NORTH BOUNDARY. The hatched corridor along the north
+                                                                                                                               boundary depicts the 20-foot dry utility easement granted on the Recorded Final Map for Desert Sage
+ SYMBOL LEGEND                                                                                                                 Ranch Phases 1 & 2, Book 175 of Plats at Page 60, Instrument No. 20241223-0004421, recorded
+ Symbol                                   Description                                                                          12/23/2024. Corridor is 20.00 feet wide, measured south from the recorded north boundary of the Phase 3
+ ■■■■■ (solid heavy)                      Proposed joint trench — electric / gas / telecom in common trench                    remainder parcel, and extends the full length of the boundary from CP-101 (NW corner) to CP-118 (NE
+                                                                                                                               corner). Corridor is designated on the recorded map as a dry utility easement in favor of NV Energy,
+ ■·■·■·■·■                                Existing dry utility (Phase 1–2 as-built)                                            Southwest Gas Corporation, CenturyLink Communications, LLC, and Cox Communications Las Vegas,
+ ■■■■■■■ (double solid)                   Recorded 20-foot dry utility easement corridor — north boundary                      Inc.
+ ////// (diagonal cross-hatch)            Recorded easement corridor limits (hatched)                                          2. PROPOSED JOINT TRENCH — INTENDED ALIGNMENT. The proposed joint trench (JT-A) along the
+                                                                                                                               north boundary is intended to be laid within the recorded easement corridor, occupying the corridor at a
+ - - - - (light dashed)                   Half-tone reference linework from Sundial (Sheets C-2, C-3, C-8)
+                                                                                                                               nominal 6.00-foot southerly offset from the recorded north boundary (approximate centerline of the joint
+ ■ (labeled square)                       NV Energy pad-mounted transformer (TX-#)                                             trench cross-section). Above-grade transformer pads and telecom pedestals along JT-A are sited within
+ ■ (labeled hatched square)               Southwest Gas regulator station (GRS-#)                                              the corridor at the offsets tabulated on Sheet DU-1.
+ ■ (labeled small rectangle)              CenturyLink / Cox joint telecom pedestal (PED-#)                                     3. STORM DRAIN CROSSING. The storm drain shown on Sheet C-8 of the Sundial improvement plans
+                                                                                                                               (Line A, storm drain plan and profile — north boundary alignment) runs west-to-east along a nominal
+ ● (filled circle w/ label)               Splice vault / handhole
+                                                                                                                               10.00-foot southerly offset from the recorded north boundary of the Phase 3 remainder parcel, from STA
+ ■ (open circle)                          Existing utility tie-in point                                                        0+00 (west) to STA 26+49.65 (east), and crosses the length of the recorded easement corridor depicted
+ →                                        Direction of feed (electric primary / gas supply)                                    on this composite. Coordination reference: Sundial Sheets C-2, C-3, C-5 and C-8.
+                                                                                                                               4. CROSSINGS WITH WET UTILITIES. Wet utility crossings (water main and sanitary sewer, by others)
+ LINE TYPE LEGEND — UTILITY CONDUITS WITHIN JOINT TRENCH                                                                       are not shown on this composite. Coordinate crossings per the Sundial wet utility plans under separate
+                                                                                                                               cover and the requirements of the Las Vegas Valley Water District and the Clark County Water
+ Line Type                                    Utility                                             Owner
+                                                                                                                               Reclamation District.
+ E (heavy solid, red in plot)                 Electric — primary & secondary conduit              NV Energy
+ G (medium solid, yellow in plot)             Natural gas — PE distribution main                  Southwest Gas                GENERAL NOTES
+                                                                                                                                   1. This composite is prepared in coordination with the Phase 3 civil improvement plans of Sundial
+ T (medium dashed, orange in plot)            Telecom — CenturyLink conduit (Cu/fiber)            CenturyLink
+                                                                                                                                   Engineering & Survey, Sheets C-1 through C-9, Job No. 2201-03, as issued for the Phase 3 first
+ C (medium dashed, blue in plot)              Telecom — Cox coax and fiber conduit                Cox Communications               submittal. Horizontal control, boundary geometry, street centerlines, lot pattern, common-area
+                                                                                                                                   parcels and storm drain
+ TYPICAL JOINT-TRENCH SECTION (BOXED DETAIL, N.T.S.)                                                                               Line A alignment are taken from the Sundial base and are shown herein as half-tone reference
+     • Trench width: 36 inches (nominal).                                                                                          linework for coordination
+                                                                                                                                   2. Boundary               purposes only. and
+                                                                                                                                                 geometry, monumentation    The control
+                                                                                                                                                                                Sundialshown
+                                                                                                                                                                                         sheetsas
+                                                                                                                                                                                                govern  for all civil
+                                                                                                                                                                                                  background    are improvement
+                                                                                                                                                                                                                      based on the work.
+                                                                                                                                                                                                                                   recorded
+     • Trench depth: 42 inches (top of pavement or finish grade to bottom of trench).                                              Phase 1–2 final map (Book 175 of Plats at Page 60, Instrument No. 20241223-0004421, Map File No.
+     • Electric primary conduit: 4-inch PVC Sch. 40, min. 36-inch cover, north side of trench.                                     NFM-24-0118), reproduced through the Sundial horizontal control plan on Sheets C-2 and C-3.
+     • Electric secondary conduit: 3-inch PVC Sch. 40, min. 30-inch cover, above and offset south of                               3. The recorded 20-foot dry utility easement along the north boundary is a matter of public record on
+     primary.                                                                                                                      the recorded final map identified above and is shown as an exception on the Silver Butte Title &
+     • Natural gas main: 2-inch or 4-inch medium-density polyethylene, min. 30-inch cover, center of trench                        Escrow Preliminary Title Report, Order No. SBT-2026-04188, Schedule B Part II, Item 4(b).
+     with 12-inch separation from electric conduits.                                                                               4. The proposed joint-trench alignment along the north boundary is intended to be laid within the
+     • CenturyLink telecom conduit: 2-inch HDPE, min. 24-inch cover, south side of trench above gas.                               recorded easement corridor. Above-grade appurtenances (transformer pads, telecom pedestals)
+     • Cox telecom conduit: 2-inch HDPE, min. 24-inch cover, south side of trench, adjacent to CenturyLink.                        along JT-A are sited within the corridor.
+     • Separations and cover per NV Energy Construction Standards, Southwest Gas Underground                                       5. All joint-trench excavation, bedding, backfill and surface restoration shall conform to the
+     Standards, and the Joint Trench Coordination Manual for Southern Nevada (current edition).                                    utility-specific construction standards published by NV Energy, Southwest Gas Corporation,
+     • Warning tape: colored plastic ribbon at 12 inches above each conduit, per owner requirements.                               CenturyLink Communications, LLC, and Cox Communications Las Vegas, Inc., and to the Joint
+                                                                                                                                   Trench Coordination Manual for Southern Nevada, current edition.
+
+
+                                                                                                                                                                                                  DATE                   DRAWN / CHECKED
+SAGEBRUSH UTILITY DESIGN LLC                                                                           DESERT SAGE RANCH — PHASE 3                                                                08/12/2026             RMV / AJP
+Joint-Trench Design and Utility Coordination                                                                                                                                                      SCALE                  SHEET
+                                                                                                                DRY UTILITY COMPOSITE PLAN                                                        N.T.S.                 DU-2 of 2 (p.1/2)
+7420 W. Cheyenne Avenue, Suite 140
+                                                                                                      Electric · Natural Gas · Telecommunications — Joint Trench                                  SUBMITTAL              REV
+Las Vegas, Nevada 89129                                                                                                                                                                           1st Submittal          —
+Tel: (702) 555-0680                                                                                 Prepared for: Callaway Land Partners · APN 177-27-201-001 (portion)
+                                                                                                                                                                                                  SEC / T / R            M.D.M.
+                                                                                                                       Enterprise, Clark County, Nevada
+                                                                                                                                                                                                  27 / 22S / 60E         Clark Cty., NV
+JOB No. SUD-26-1173              (x-ref Sundial Job No. 2201-03)                              Coordinating Utilities: NV Energy · Southwest Gas · CenturyLink · Cox Communications                COORD. COPY TO
+                                                                                                                                                                                                  Clark Cty. PW — Dev.
+      6. Contractor shall notify Underground Service Alert of Nevada (USA North 811) a minimum of two
+      (2) working days prior to any excavation.
+      7. All conduit ownership, meter set locations and service transitions from the joint trench to individual
+      lots shall be per the standard details of each participating utility. Individual lot service drawings by
+      each utility under separate cover.
+      8. Where the proposed joint trench crosses or parallels the storm drain shown on Sheet C-8,
+      coordination shall be per Sundial Sheet C-8, Storm Drain Design Note 5 (crossings of storm drain
+      with dry utility joint trench). Crossing details and minimum separations shall be provided under the
+      appropriate utility standard.
+      9. Contractor shall verify the location, invert and material of all existing Phase 1–2 dry utility stubs at
+      the west and south boundaries prior to trenching. Refer to Phase 1–2 as-built dry utility records
+      maintained by each utility.
+      10. The Sundial improvement plans, the Preliminary Title Report and the recorded final map (Book
+      175 of Plats at Page 60) are the governing references for the recorded easement corridor depicted on
+      this composite.
+      11. This composite does not release, modify or amend any easement of record. All dry utility work
+      along the north boundary is to be performed under the recorded easement identified above and in
+      accordance with the standards of the beneficiary utilities.
+      12. All dimensions shown are in U.S. Survey Feet and decimal parts thereof. Stationing on the joint
+      trench alignments (JT-A, JT-B, JT-C, JT-D, JT-E) is set independently of the Sundial storm drain
+      stationing on Sheet C-8; refer to individual station equations noted along each alignment.
+
+ COORDINATING-UTILITY SIGNATURE BLOCKS (UNSIGNED — THIS
+ SUBMITTAL)
+  Party                                        Signatory Role                 Signature                             Date
+  NV Energy                                    Project Coordinator            ______________________                __________
+  Southwest Gas Corporation                    Design Coordinator             ______________________                __________
+  CenturyLink Communications, LLC              OSP Engineer                   ______________________                __________
+  Cox Communications Las Vegas, Inc.           Construction Coordinator       ______________________                __________
+  Sagebrush Utility Design LLC                 Joint-Trench Coordinator       ______________________                __________
+
+     END OF COMPOSITE — 2 SHEETS · DU-1 AND DU-2 · Prepared by Sagebrush Utility Design LLC · Job No.
+     SUD-26-1173 · Cross-reference to Sundial Engineering & Survey Job No. 2201-03 · Coordination copy issued
+                                                   08/12/2026
+
+
+
+
+                                                                                                                                                                            DATE                   DRAWN / CHECKED
+SAGEBRUSH UTILITY DESIGN LLC                                                                   DESERT SAGE RANCH — PHASE 3                                                  08/12/2026             RMV / AJP
+Joint-Trench Design and Utility Coordination                                                                                                                                SCALE                  SHEET
+                                                                                                       DRY UTILITY COMPOSITE PLAN                                           N.T.S.                 DU-2 of 2 (p.2/2)
+7420 W. Cheyenne Avenue, Suite 140
+                                                                                              Electric · Natural Gas · Telecommunications — Joint Trench                    SUBMITTAL              REV
+Las Vegas, Nevada 89129                                                                                                                                                     1st Submittal          —
+Tel: (702) 555-0680                                                                         Prepared for: Callaway Land Partners · APN 177-27-201-001 (portion)
+                                                                                                                                                                            SEC / T / R            M.D.M.
+                                                                                                               Enterprise, Clark County, Nevada
+                                                                                                                                                                            27 / 22S / 60E         Clark Cty., NV
+JOB No. SUD-26-1173           (x-ref Sundial Job No. 2201-03)                        Coordinating Utilities: NV Energy · Southwest Gas · CenturyLink · Cox Communications   COORD. COPY TO
+                                                                                                                                                                            Clark Cty. PW — Dev.
+

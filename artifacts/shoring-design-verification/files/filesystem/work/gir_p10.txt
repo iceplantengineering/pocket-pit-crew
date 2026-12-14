@@ -1,0 +1,43 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 9
+3.  SITE DESCRIPTION AND GEOLOGIC SETTING
+3.1  Site Location and Topography
+The Package A site is located at 1802 Larchwood Avenue, on the western portion of the Thornbury State
+University main campus in Columbus, Ohio. The site is bounded to the north by Larchwood Avenue, to the east
+by an existing campus surface parking lot, to the south by an unimproved landscaped strip and to the west by an
+existing academic building. The overall Package A footprint is approximately 3.7 acres.
+Existing topography varies substantially across 
+ Ground surface stands at approximately El. 750.0 ft
+across the footprints of Blocks A and C in the northern and eastern portions of 
+ Toward the southwest,
+across the footprint of Block B, ground surface falls to about El. 738.0 ft (a difference of about 12 ft) in what
+appears from historical aerial photography to have been a surface drainage swale draining the pre-development
+ground westward toward a former off-site low area. The transition between the two elevations is gradual across
+a nominal 60 to 80 ft width. Existing ground within Block B is generally covered with a thin (~0.5 to 1 ft)
+mantle of soft organic-rich silty topsoil overlying the SP-SM upper sand; no fill of engineering significance is
+present beneath Block B in its current condition.
+3.2  Regional and Local Geology
+Columbus, Ohio lies within the Till Plains section of the Central Lowland physiographic province. Regional
+surficial geology is dominated by Wisconsinan-age glacial deposits — chiefly clay-rich till, glaciolacustrine silt
+and clay, and outwash sand and gravel — overlying Devonian-age carbonate and shale bedrock. Local
+hydrogeology is characterized by a shallow phreatic surface within the outwash and reworked outwash sands, a
+laterally continuous fine-grained aquitard, and a lower confined aquifer within basal outwash sand and gravel
+above bedrock.
+The subsurface conditions encountered in the Package A borings are consistent with this regional framework: a
+medium-dense reworked outwash sand at the surface, a low-permeability clay of glaciolacustrine origin at
+intermediate depth, and a dense outwash sand and gravel aquifer at depth. Bedrock was not encountered within
+the maximum boring depth of 90 ft (approximately El. 660.0). Blow counts in the SW-GW below El. 720.0
+were consistently in the range N ≥ 50 blows per 6 inches, indicating a very dense sand-and-gravel deposit
+suitable as a pile-bearing stratum.
+3.3  Site History and Prior Use
+Site historical review — including review of Franklin County parcel records, USGS topographic maps (1955
+and later editions), and Thornbury State University campus master planning archives — indicates that the
+Package A parcel was in agricultural use through approximately 1958, was acquired by the University in 1962,
+and has been used for surface parking and landscape maintenance since. No prior structures of consequence, no
+known below-grade utilities (other than a single abandoned 6-inch clay drain traced along the historic swale in
+Block B), and no known industrial fill are present within the footprint. Because there is essentially no prior fill
+of engineering significance, the Block B footprint requires new engineered fill — placed on the natural
+clay-upper-sand contact after removal of the topsoil mantle — to bring the site to design grade.
+4.  FIELD EXPLORATION

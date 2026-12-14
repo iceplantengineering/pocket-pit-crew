@@ -1,0 +1,36 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 4
+TABLE OF CONTENTS
+1.   EXECUTIVE SUMMARY
+2.   INTRODUCTION AND SCOPE
+    2.1   Authorization
+    2.2   Project Description
+    2.3   Purpose and Scope of Investigation
+    2.4   Governing Codes and Standards
+3.   SITE DESCRIPTION AND GEOLOGIC SETTING
+    3.1   Site Location and Topography
+    3.2   Regional and Local Geology
+    3.3   Site History and Prior Use
+4.   FIELD EXPLORATION
+    4.1   Borings B-01 through B-09
+    4.2   Sampling Methods
+    4.3   Groundwater Instrumentation
+5.   LABORATORY TESTING
+    5.1   Classification and Index Testing
+    5.2   One-Dimensional Consolidation Testing (ASTM D2435)
+6.   SUBSURFACE CONDITIONS
+    6.1   Generalized Soil Profile
+    6.2   Stratum 1 — Upper Sand (SP-SM)
+    6.3   Stratum 2 — Compressible Clay Aquitard (CL)
+    6.4   Stratum 3 — Dense Sand and Gravel Aquifer (SW-GW)
+7.   GROUNDWATER CONDITIONS
+    7.1   Design Water Table — Upper Sand
+    7.2   Confined Piezometric Head — Deep Aquifer
+    7.3   Monitoring Record and Interpretation
+8.   ENGINEERING ANALYSIS
+    8.1   Consolidation of the Clay Aquitard
+    8.2   Confined Aquifer Uplift and Base Stability
+    8.3   Downdrag on Deep Foundations
+9.   RECOMMENDATIONS

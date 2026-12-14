@@ -1,0 +1,49 @@
+Calloway Braddock Structural Engineers, LLC
+CB-DBM-001  Rev.2  |  11/14/2025
+Design Basis Memorandum — Birchwood Village Expansion, Package A
+Page 4
+4.3 Snow (ASCE 7-16 Chapter 7)
+• Ground snow load, Columbus OH: pg = 20 psf
+• Exposure factor Ce = 1.0 (partially exposed)
+• Thermal factor Ct = 1.0 (heated)
+• Importance factor Is = 1.10 (Risk Category III — student housing serving as post-event congregate care per
+Owner program brief)
+• Flat-roof snow load pf = 0.7 · Ce · Ct · Is · pg = 15.4 psf, take pf = 20 psf minimum per §7.3.4 where pg ≤ 20.
+• Drift and unbalanced loads per §7.6 through §7.8 applied at parapet, offset roofs, and mechanical screens.
+4.4 Superimposed and Special Loads
+• Elevator machine and pit reactions per elevator supplier data on record.
+equipment.
+• 
+5. LATERAL LOADS
+5.1 Wind (ASCE 7-16 Chapters 26 through 30)
+Directional Procedure (Chapter 27) is used for the Main Wind Force Resisting System (MWFRS); Envelope
+Procedure (Chapter 28) is used for verification at low-rise blocks. Components and Cladding (C&C) pressures are
+established per Chapter 30.
+Parameter
+Value
+Basic wind speed V (Risk Category III, MRI 1,700 yr)
+115 mph
+Risk Category
+III
+Exposure Category
+B (suburban campus setting)
+Topographic factor Kzt
+1.0
+Wind directionality factor Kd
+0.85
+Ground elevation factor Ke
+1.00
+Enclosure classification
+Enclosed
+Internal pressure coefficient GCpi
+±0.18
+Gust-effect factor G
+0.85 (rigid)
+Rooftop equipment is designed for uplift and lateral wind per §29.4.
+5.2 Seismic (ASCE 7-16 Chapters 11 and 12)
+Seismic ground motion parameters for the site were obtained from the USGS seismic design maps (2016 edition,
+coincident with ASCE 7-16 Chapter 11 reference) for the Package A coordinates. Values below are the
+design-basis MCE-scaled values used for Package A:
+Hydrostatic uplift on the basement mat below the water table is treated per applicable code combinations.
+•  Mechanical unit reactions per the mechanical equipment schedule, with a 20% dynamic factor at rotating
+C&C pressures for parapet, wall corner (Zone 5), and roof zones (Zones 1-3) are per ASCE 7-16 Chapter 30.

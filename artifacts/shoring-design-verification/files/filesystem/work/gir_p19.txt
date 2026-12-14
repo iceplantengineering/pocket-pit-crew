@@ -1,0 +1,46 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 18
+Working grade for driving: Piles are anticipated to be driven from the raised working grade at El. 750.0 (i.e.,
+after placement of the Block B engineered fill). The pile installation contractor is to be provided with the
+driving-length range consistent with the target tip elevation.
+9.4  Block B Plant-Room Excavation
+The plant-room excavation is planned to reach subgrade at approximately El. 726.0, which lies within the CL
+clay approximately 6 ft above the top of the confined SW-GW aquifer at El. 720.0. The confined piezometric
+head in the aquifer is at El. 738.0 (Section 7.2), i.e., approximately 12 ft above the planned subgrade.
+This excavation will develop confined-aquifer uplift on the clay plug that separates the subgrade from the
+aquifer (Section 8.2). The clay-plug residual thickness of only 6 ft is not, on its own, sufficient to resist the
+uplift pressure with an adequate factor of safety against
+. Design mitigation is required. Options that
+the design team should evaluate include, individually or in combination:
+•  Pressure-relief wells screened in the aquifer at or immediately outside the excavation footprint, pumped
+to reduce the piezometric head at the excavation subgrade elevation to a value that provides an adequate
+factor of safety against
+for the intended excavation duration;
+•  Deeper temporary sheeting with toe embedment penetrating into or through the clay and into the
+aquifer, so as to cut off inflow and confine the flow field around the sheeting toe;
+•  Staged excavation or temporary ballast to preserve resisting weight against uplift during periods of
+exposure;
+•  Alternative subgrade elevation, if any is available in the plant-room programming.
+The Contractor’s dewatering plan and the shoring design (both delegated designs) must together demonstrate an
+adequate factor of safety against 
+at the planned subgrade elevation, throughout the planned
+excavation duration, using the confined piezometric head El. 738.0 and the parameters in this report.
+9.5  Engineered Fill Placement over the Clay
+Bringing the Block B footprint to design grade requires placement of engineered fill of nominal 12 ft thickness
+(from natural ground at El. 738.0 up to design grade at El. 750.0). Because there is no substantial engineered fill
+or naturally overconsolidated material above the clay at Block B, the engineered fill is placed directly on the
+stripped clay surface after topsoil removal only.
+The engineered fill loads the underlying normally-consolidated CL clay as an areal surcharge, and consolidation
+of the clay under the fill surcharge will occur. Under the parameters of Table 5-1, the settlement caused by 12 ft
+of fill placed as a wide, essentially areal surcharge is substantial and will accrue over a period on the order of
+years. The engineering consequences must be reconciled by the design team:
+•  If the fill is placed and given time to allow the underlying clay to substantially complete primary
+consolidation before piles are driven and the podium is erected, then the residual downdrag on the piles
+(and the residual differential settlement of any structure bearing at grade) is minimized. This is the
+preferred sequence.
+substantial soil-pile interaction is expected during service, and must be addressed in the pile design.
+base heave
+base heave
+base heave

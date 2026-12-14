@@ -1,0 +1,49 @@
+Calloway Braddock Structural Engineers, LLC
+CB-DBM-001  Rev.2  |  11/14/2025
+Design Basis Memorandum — Birchwood Village Expansion, Package A
+Page 2
+1. PURPOSE AND SCOPE
+This memorandum establishes the governing codes, reference standards, site parameters, design loads, load
+combinations, and serviceability criteria adopted for the structural design of Package A of the Birchwood Village
+Expansion. Package A comprises three student-housing blocks (Blocks A, B and C) constructed over a shared
+podium, one basement level beneath Blocks A and B, and a separate deep plant-room excavation planned beneath
+Block B. The design basis stated herein governs all Package A calculations, drawings, and specifications issued
+by the Engineer of Record and controls the interpretation of subordinate design documents where a conflict
+arises.
+This Rev.2 issue supersedes Rev.1 dated 07/18/2025. Substantive changes since Rev.1 are recorded in the
+Revision Block on the final page.
+2. GOVERNING CODES AND REFERENCE STANDARDS
+The Project is designed in accordance with the following:
+• Ohio Building Code (2024 edition, adopting IBC 2021 with Ohio amendments) — governing building
+code as adopted by the State of Ohio; Chapter 16 (Structural Design) references ASCE 7-16 for loads.
+• ACI 318-19, Building Code Requirements for Structural Concrete and Commentary — reinforced concrete
+design, detailing, cover, and serviceability.
+• ASCE 7-16, Minimum Design Loads and Associated Criteria for Buildings and Other Structures — dead,
+live, snow, wind, seismic loads and load combinations.
+• AISC 360-16, Specification for Structural Steel Buildings — structural steel members and connections at
+podium framing and roof.
+• ACI 301-20 for cast-in-place concrete construction requirements referenced through Spec 03 30 00.
+• ASCE 32-01 for frost-protected shallow foundations where applicable at Block C perimeter.
+Materials and test methods are governed by the specifications listed in Section 03 20 00, 03 30 00, and 31 20 00
+(Rev.2, current at the date of this memorandum), and where cited by ASTM designation on the drawings.
+Where an inconsistency arises between the Ohio Building Code (adopting IBC 2021) and a referenced consensus
+standard, the more stringent provision governs unless the Ohio amendment expressly modifies the standard.
+3. SITE CONDITIONS SUMMARY
+The following elevations and stratigraphy are adopted for structural design and are taken from the Kelbrook
+Geotechnical Investigation Report — Package A (Rev.2, 02/14/2025) and from the Boring Logs and
+Groundwater Monitoring Records (B-01 through B-09):
+Parameter
+Value
+Design grade elevation
+El. 750.0 ft (Blocks A and C; Block B footprint restored to
+El. 750.0 by engineered fill)
+Design water table (unconfined)
+El. 742.0 ft
+Confined piezometric head (deep aquifer)
+El. 738.0 ft
+Top of confined sand and gravel aquifer
+El. 720.0 ft
+Clay aquitard
+El. 738.0 down to El. 720.0 (18 ft thick, CL, γ = 120 pcf)
+Upper sand (SP-SM)
+Grade to El. 738.0, γ = 118 pcf

@@ -1,0 +1,64 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 11
+critical).
+All piezometers are protected with steel flush-mount monument boxes at grade. The monitoring period covered
+in this report is 11/22/2024 through 02/03/2025 (11 rounds); the monitoring program will continue through
+construction and will be reported separately (see Section 11 — Appendix references).
+5.  LABORATORY TESTING
+5.1  Classification and Index Testing
+Laboratory classification and index testing was performed by Vantree Materials Testing, LLC (Vantree) on
+representative split-spoon and Shelby-tube samples. Testing included:
+•  Natural water content on split-spoon and undisturbed samples;
+•  Grain-size distribution (sieve and hydrometer, ASTM D6913 / D7928) on selected sand and clay
+samples;
+•  Atterberg limits (ASTM D4318) on the CL clay: liquid limit LL = 34 to 39, plastic limit PL = 17 to 20,
+plasticity index PI = 15 to 19 (medium plasticity);
+•  Unified Soil Classification (ASTM D2487) of each stratum sampled.
+The classifications reported in Section 6 are supported by this testing.
+5.2  One-Dimensional Consolidation Testing (ASTM D2435)
+One-dimensional (oedometer) consolidation tests were performed by Vantree on two undisturbed Shelby-tube
+samples of the CL clay aquitard:
+•  B-06 U3 — Boring B-06, undisturbed sample U3, recovered nominal El. 729.5, tested per ASTM D2435
+with an initial seating load of 125 psf and 24-hour load increments doubling stress to a maximum of
+approximately 16,000 psf.
+•  B-08 U2 — Boring B-08, undisturbed sample U2, recovered nominal El. 728.7, tested per ASTM D2435
+with the same loading schedule as B-06 U3.
+Preconsolidation pressure was interpreted from the e-log p' curve using the Casagrande construction.
+Compression and recompression indices were computed from the virgin-compression and unload-reload slopes
+on the semi-log e-log p' plot. Reported parameters are averaged across the two samples, which produced results
+within experimental scatter:
+Table 5-1 — Consolidation Parameters for the CL Clay Aquitard
+Parameter
+Symbol
+Value
+Notes
+Compression index
+Cc
+0.28
+Virgin-compression slope, e-log p'
+Recompression index
+Cr
+0.045
+Unload-reload slope, e-log p'
+Initial void ratio
+e0
+0.92
+At in-situ effective stress
+In-situ vertical effective stress
+σ'0
+1,850 psf
+At mid-depth of clay (El. 729)
+Preconsolidation pressure
+σ'p
+1,900 psf
+Casagrande construction
+Total unit weight
+γ
+120 pcf
+CL, saturated
+Overconsolidation ratio
+OCR
+1.03
+Essentially normally-consolidated

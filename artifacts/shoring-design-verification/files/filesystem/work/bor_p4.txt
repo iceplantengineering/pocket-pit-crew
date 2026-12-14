@@ -1,0 +1,119 @@
+KELBROOK GEOTECHNICAL, INC.
+Appendix A — Boring Logs & Groundwater Monitoring
+KGI-2024-0417 — Birchwood Village Package A Prepared by Thomas Kilbray, Geotechnical Field Technician
+Page 4
+2. INDIVIDUAL BORING LOGS
+Symbols used in the log column headings:
+  •  Elev (ft): ground-datum elevation at top of each interval.
+  •  Depth (ft): depth below existing ground surface at that boring.
+  •  Sample: S = split-spoon sample per ASTM D1586 (2 in OD, 18 in drive, 140-lb automatic hammer); U = thin-walled
+Shelby-tube undisturbed sample per ASTM D1587 (3 in OD, 30 in tube).
+  •  N (bpf): SPT blow count, sum of last two 6-in increments (blows per foot); "REF" = refusal (≥ 50 blows per 6 in).
+  •  W (%): natural moisture content on recovered sample.
+  •  USCS: classification per ASTM D2487.
+  •  WL: groundwater level observed during drilling (elevation, ft).
+BORING LOG — B-01
+Project
+Birchwood Village Package A — KGI-2024-0417
+Location
+Block A, northeast quadrant
+Ground Surface Elevation
+El. 750.1 ft
+Total Depth
+60 ft (Total Depth El. 690.1 ft)
+Date Drilled
+10/28/2024 – 10/29/2024
+Drilling Method
+4¼-in ID HSA to El. 720; mud-rotary below
+Hammer
+140-lb automatic, ASTM D1586
+Water Level on Drilling
+Encountered El. 741.9 (24-hr stab. El. 742.0)
+Logged By
+Thomas Kilbray, Geotechnical Field Technician
+Depth (ft)
+Elev (ft)
+Sample
+N (bpf)
+W (%)
+USCS
+Description
+0.0–4.0
+750.1–746.1
+S-1
+6
+14
+—
+Topsoil / fill — dark-brown silty topsoil grading to
+brown medium sand fill; roots to 2 ft
+4.0–7.5
+746.1–742.6
+S-2
+14
+11
+SP-SM
+Upper sand — brown poorly-graded fine to medium
+sand with silt; medium-dense; moist
+7.5–10.0
+742.6–740.1
+S-3
+18
+18
+SP-SM
+SP-SM; wet below El. 742 (water table)
+10.0–12.5
+740.1–737.6
+S-4
+22
+22
+SP-SM/
+CL
+Contact SP-SM over CL at ~El. 738.0
+12.5–17.5
+737.6–732.6
+S-5
+8
+26
+CL
+Compressible clay aquitard — gray lean clay of
+medium plasticity; stiff
+17.5–22.5
+732.6–727.6
+S-6
+9
+28
+CL
+CL; stiff
+22.5–27.5
+727.6–722.6
+S-7
+10
+27
+CL
+CL; stiff
+27.5–30.0
+722.6–720.1
+S-8
+12
+25
+CL
+CL to base of clay at El. 720.0
+30.0–35.0
+720.1–715.1
+S-9
+REF
+8
+SW-GW
+Dense sand and gravel aquifer — well-graded sand
+and gravel; very dense; wet
+35.0–60.0
+715.1–690.1
+S-10 to
+S-14
+REF
+6–9
+SW-GW
+SW-GW; N ≥ 50/6 in throughout; drilling terminated 60
+ft
+Instrumentation: Shallow standpipe piezometer, 2-in ID PVC, 10-ft slotted screen set El. 745 to El. 735 in upper SP-SM
+sand; sand-pack filter (El. 735 to El. 745), bentonite seal (El. 745 to grade); flush-mount monument box at grade.

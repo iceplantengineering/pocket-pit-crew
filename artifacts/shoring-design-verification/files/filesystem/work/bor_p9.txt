@@ -1,0 +1,100 @@
+KELBROOK GEOTECHNICAL, INC.
+Appendix A — Boring Logs & Groundwater Monitoring
+KGI-2024-0417 — Birchwood Village Package A Prepared by Thomas Kilbray, Geotechnical Field Technician
+Page 9
+BORING LOG — B-06
+Project
+Birchwood Village Package A — KGI-2024-0417
+Location
+Block B, plant-room area (inside plant-room excavation footprint)
+Ground Surface Elevation
+El. 738.1 ft
+Total Depth
+85 ft (Total Depth El. 653.1 ft)
+Date Drilled
+11/11/2024 – 11/13/2024
+Drilling Method
+4¼-in ID HSA to El. 720; mud-rotary below
+Hammer
+140-lb automatic, ASTM D1586
+Water Level on Drilling
+Seepage from thin SP-SM near surface at El. 742.0; artesian rise on aquifer
+penetration to El. 738.0
+Logged By
+Thomas Kilbray, Geotechnical Field Technician
+Depth (ft)
+Elev (ft)
+Sample
+N (bpf)
+W (%)
+USCS
+Description
+0.0–1.0
+738.1–737.1
+—
+—
+—
+—
+Topsoil, thin (~1 ft), organic-rich silty topsoil
+1.0–2.5
+737.1–735.6
+S-1
+7
+24
+CL
+Top of clay ~El. 738.0; stiff
+2.5–7.5
+735.6–730.6
+S-2, U-1
+8, —
+26
+CL
+CL; U-1 undisturbed sample El. 731.6
+7.5–10.0
+730.6–728.1
+U-2
+—
+27
+CL
+CL; U-2 undisturbed sample El. 729.6
+10.0–12.5
+728.1–725.6
+U-3
+—
+27
+CL
+CL; U-3 undisturbed Shelby-tube recovered
+nominal El. 729.5 (submitted to Vantree for ASTM
+D2435 consolidation testing)
+12.5–17.5
+725.6–720.6
+S-3
+12
+26
+CL
+CL; stiff
+17.5–18.1
+720.6–720.0
+S-4
+13
+25
+CL
+Base of clay El. 720.0
+18.1–25.0
+720.0–713.1
+S-5
+REF
+8
+SW-GW
+SW-GW dense sand and gravel
+25.0–85.0
+713.1–653.1
+S-6 to
+S-16
+REF
+4–9
+SW-GW
+SW-GW; N ≥ 50/6 in throughout; drilling terminated 85
+ft
+Instrumentation: None. Borehole grouted full column with cement-bentonite grout. B-06 was reserved for undisturbed
+sampling (U-1, U-2, U-3) with U-3 forwarded for consolidation testing per companion report.

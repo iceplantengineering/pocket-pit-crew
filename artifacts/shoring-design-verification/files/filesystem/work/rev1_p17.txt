@@ -1,0 +1,8 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 17
+• Wale span: 6 ft between anchors
+• Wale demand moment (simple-beam eqv.): w · L² / 8 = 15,700 · 36 / 8 = 70,650 ft-lb = 70.7 kip-ft
+• Provided by (2) MC 12×50: 2S = 2 · 44.7 = 89.4 in³
+• Wale allowable moment: 30 ksi · 89.4 / 12 = 223 kip-ft > 70.7 kip-ft — OK

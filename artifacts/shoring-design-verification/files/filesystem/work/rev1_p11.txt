@@ -1,0 +1,68 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 11
+SECTION 7 — SHEET-PILE WALL — GLOBAL STABILITY
+7.1 Wall Configuration
+A single-level tied-back sheet-pile wall is analyzed, per Section 1.2. Configuration:
+• Top of wall: El. 750.0 (working grade)
+• Tieback row: El. 745.5 (4.5 ft below top)
+• Subgrade: El. 726.0
+• Toe: El. 722.0
+• Sheet-pile section: PZ-35 (specified below in Section 11)
+7.2 Force Summary — Governing Case
+Per lineal foot of wall, forces on the analysis strip from El. 750.0 to El. 722.0:
+Active side (driving):
+Component
+Distribution
+Resultant (lb/ft)
+Elev. of resultant Arm above toe (ft)
+Earth pressure triangle above
+subgrade
+0 at 750.0 → 950 at 726.0
+0.5 · 950 · 24 = 11,400
+El. 734.0
+12.0
+Surcharge rectangle above
+subgrade
+83 psf, 24 ft tall
+83 · 24 = 1,992
+El. 738.0
+16.0
+Earth pressure below
+subgrade to toe
+950 at 726.0 → 1,110 at 722.0
+(extrapolated per §5.3)
+0.5 · (950 + 1,110) · 4 = 4,120
+El. 724.0
+2.0
+Surcharge rectangle below
+subgrade to toe
+83 psf, 4 ft tall
+83 · 4 = 332
+El. 724.0
+2.0
+Total driving force P_A
+17,844 lb/ft
+Passive side (resisting):
+Component
+Resultant (lb/ft)
+Elev. of resultant
+Arm above toe (ft)
+Passive resistance below subgrade (design)
+2,490
+El. 724.0 (approx.)
+2.0
+Tieback anchor (resisting):
+The tieback anchor at El. 745.5, above the top of the excavation, provides the balancing horizontal reaction. The
+anchor force per lineal foot of wall (T) is determined by horizontal equilibrium of the wall strip in Section 7.3.
+7.3 Horizontal Equilibrium
+Sum of horizontal forces = 0:
+P_A − T − P_p,design = 0
+T = P_A − P_p,design
+  = 17,844 − 2,490
+  = 15,354 lb/ft ≈ 15.4 kips/ft
+7.4 Moment Equilibrium (Free-Earth Support Method)
+Taking moments about the tieback (El. 745.5), positive moment overturning about the toe (checked in Section 8):
+Sum ΣM_tieback:
+Driving side (moments taken about El. 745.5):

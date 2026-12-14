@@ -1,0 +1,112 @@
+KESTERLINE ENGINEERING, PC
+Consulting Structural and Geotechnical Engineers
+215 South Third Street, Suite 402, Columbus, Ohio 43215 | (614) 555-0231 | kesterlineeng.com
+ENGINEERING SUBMITTAL SUPPLEMENT
+Date:
+07/13/2026 (July 13, 2026)
+Letter Reference:
+KE-L-2026-0713
+To:
+Mr. Adrian Vance, Project Engineer
+(Structural/Geotechnical)
+Thelbridge Project Management Services, Owner's
+Representative
+Project:
+Birchwood Village Expansion Program,
+Package A
+cc:
+Mr. Steven Kendrow, Project Executive, Rowan Bay
+Constructors, Inc.
+Mr. Gregory Nash, PE, Calloway Braddock Structural
+Engineers, LLC
+Package / Facility:
+Package A / Block B Substructure
+Subject:
+Submittal 31-SH-B Rev.1 — Revision 2 Engineering Supplement, Block B Plant-Room Support of Excavation
+1. PURPOSE, RECORD REFERENCES & SUPERSESSION SCOPE
+Kesterline Engineering, PC submits this Revision 2 Engineering Supplement (Letter Reference KE-L-2026-0713, dated 07/13/2026) to supplement
+Submittal 31-SH-B Rev.1 for the Block B plant-room support of excavation (SOE). This supplement has been prepared in accordance with the
+project record documents, specifically:
+• Geotechnical Investigation Report KGI-2024-0417 Rev.2 (the GIR);
+• Design Basis Memorandum CB-DBM-001 Rev.2 (the DBM);
+• Specification Section 31 20 00 Rev.3 (Earthwork and Support of Excavation);
+• Submittal 31-SH-B Rev.1 (Block B Plant-Room Support of Excavation Design Package); and
+• The Package A register.
+The Contractor has confirmed that its Dewatering and Groundwater Control Plan, Submittal 31-DW-A Rev.1, is limited to the Block A basement
+and does not extend to the Block B plant-room excavation. Rev.1 of these calculations assumed a dry excavation on the basis of that plan. This
+Revision 2 supplement withdraws that assumption and establishes updated design calculations for active aquifer depressurization, excavation base
+heave, layered effective-stress plus hydrostatic lateral loading, sheet-pile toe embedment, tieback ground anchors, sheet-pile flexural adequacy,
+and wall deflection instrumentation triggers.
+Supersession Statement: This Revision 2 supplement supersedes Submittal 31-SH-B Rev.1 Sections 3.4, 4.3, 5, 6, 7, 9, 10. Submittal 31-SH-B
+Rev.1 Sections 1, 2, 3.1 to 3.3, 4.1, 4.2, 8, 11.3, 11.4, 12, 13 remain in force without modification.
+Table 1 — Submittal 31-SH-B Rev.1 Section Supersession Matrix
+Rev.1 Section
+Rev.1 Section Title
+Rev.2 Status
+Governing Provision
+Sections 1, 2
+Project Scope, Codes & Site Reference Documents
+Remains in Force
+Submittal 31-SH-B Rev.1
+Sections 3.1 to 3.3
+Subsurface Stratigraphy & Soil Design Parameters
+Remains in Force
+Submittal 31-SH-B Rev.1
+Section 3.4
+Groundwater & Dry-Excavation Assumption
+Superseded
+Supplement Section R2.1
+Sections 4.1, 4.2
+Surface Surcharge & Construction Equipment Loads
+Remains in Force
+Submittal 31-SH-B Rev.1
+Section 4.3
+Lateral Earth Pressure Diagram Above Subgrade
+Superseded
+Supplement Section R2.3
+Section 5
+Excavation Base Stability Verification
+Superseded
+Supplement Section R2.2
+Section 6
+Sheet-Pile Toe Embedment Analysis
+Superseded
+Supplement Section R2.4
+Section 7
+Tieback Ground Anchor Design
+Superseded
+Supplement Section R2.5
+Section 8
+Global Overturning & Sliding Stability Checks
+Remains in Force
+Submittal 31-SH-B Rev.1
+Section 9
+Sheet-Pile Structural Bending & Shear Design
+Superseded
+Supplement Section R2.6
+Section 10
+Wall Deflection & Instrumentation Triggers
+Superseded
+Supplement Sections R2.1 & R2.7
+Sections 11.3, 11.4
+Waler, Bearing Plate & Anchor Head Details
+Remains in Force
+Submittal 31-SH-B Rev.1
+Sections 12, 13
+Construction Sequence Notes & Submittal Drawings
+Remains in Force
+Submittal 31-SH-B Rev.1
+2. REVISION 2 ENGINEERING CALCULATIONS & SPECIFICATIONS (SECTIONS R2.1 – R2.8)
+R2.1 — Groundwater Conditions, Relief Wells & Excavation Staging (Supersedes Rev.1 Section 3.4 & Part of Section 10)
+The Rev.1 dry-excavation assumption is hereby formally withdrawn. For the Block B plant-room excavation (ground surface at El. 750.0, final
+excavation subgrade at El. 726.0, exposed wall height H = 24.0 ft), the revised design groundwater and stratigraphy profile is established from
+KGI-2024-0417 Rev.2 and CB-DBM-001 Rev.2 as follows:
+• Design Phreatic Water Table Behind Wall: El. 742.0 (shallow phreatic surface behind the sheet-pile wall, Geotechnical Report KGI-2024-0417
+Rev.2, Section 7). The excavation side is drained to subgrade El. 726.0 by sumps within the sheeted pit.
+• Confining Clay Aquitard: Stiff cohesive clay stratum extending from El. 738.0 to El. 720.0 (18.0 ft total thickness, leaving a 6.0 ft clay plug
+below final excavation subgrade El. 726.0).
+• Confined Aquifer Top & Initial Piezometric Head: The top of the underlying confined dense sand and gravel (SW-GW) aquifer is located at El.
+720.0, with an initial unpumped confined piezometric head at El. 738.0 (18.0 ft of artesian head above the aquifer top).
+To depressurize the confined SW-GW aquifer prior to deep excavation, four 8-in diameter pressure-relief wells (designated RW-B1, RW-B2,
+RW-B3, and RW-B4) shall be installed outside the sheet line at the four corners of the Block B pit. Each relief well shall be screened from El. 718.0
+KE-L-2026-0713 | Submittal 31-SH-B Rev.2 | Birchwood Village Expansion Program, Package A | Page 1 of 5

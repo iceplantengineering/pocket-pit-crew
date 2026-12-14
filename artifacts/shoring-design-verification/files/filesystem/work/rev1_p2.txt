@@ -1,0 +1,84 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 2
+REVISION HISTORY
+Rev.
+Date
+Description
+Preparer
+Checker
+Seal
+0
+07/29/2025
+Original issue for review.
+R. T. Karcher, EIT
+S. M. Ovrud, PE
+Byron A. Halvard,
+PE
+1
+06/11/2026
+Resubmittal — updated sheet-pile section
+(PZ-27 to PZ-35 upgrade), refined active
+pressure per updated site work surcharge,
+incorporated review comments from Owner's
+Rep (Thelbridge, ltr. 08/22/2025) and EOR
+(Calloway Braddock, ltr. 09/04/2025). Design
+geometry unchanged.
+R. T. Karcher, EIT
+S. M. Ovrud, PE
+Byron A. Halvard,
+PE
+TRANSMITTAL
+TABLE OF CONTENTS
+Section
+Title
+Page
+1
+Design Basis
+4
+2
+Reference Documents
+5
+3
+Subsurface Conditions and Soil Parameters
+6
+4
+Design Loads and Surcharge
+8
+5
+Lateral Earth Pressure — Active Side
+9
+6
+Lateral Earth Pressure — Passive Side
+11
+7
+Sheet-Pile Wall — Global Stability
+12
+8
+Sliding and Overturning Check
+14
+9
+Toe Embedment Check
+15
+10
+Tieback Anchor Design
+16
+11
+Sheet-Pile Structural Section Check
+17
+12
+Wall Deflection Estimate
+18
+13
+Construction Sequence and Monitoring
+19
+14
+Conclusion and Seal
+20
+Submitted for review under Specification Section 31 50 00 — Excavation Support and Protection, on behalf of
+Rowan Bay Constructors, Inc. (General Contractor). This document constitutes the delegated design of the
+temporary support of excavation for the Block B plant-room excavation on Package A. It has been prepared
+under the direct supervision of the undersigned professional engineer, licensed in the State of Ohio.
+Reference: Contract Section 01 33 00 — Submittal Procedures; Section 31 50 00 — Excavation Support and
+Protection.

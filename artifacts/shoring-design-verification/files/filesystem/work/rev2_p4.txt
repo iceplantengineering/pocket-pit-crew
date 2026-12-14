@@ -1,0 +1,99 @@
+R2.5 — Tieback Ground Anchor Design (Continued)
+• Design Anchor Load at 6 ft Centres: Crediting the allowable passive toe resistance (Pp,allow = 16,211 / 1.50 = 10,807 lb/ft) against the total
+horizontal driving load of 19,610 lb/ft (Section R2.3), the required horizontal anchor reaction is Th = 19,610 − 10,807 = 8,803 lb/ft. For anchors
+spaced at 6 ft centres and inclined at 20° below horizontal, the design anchor working load is:
+Tdesign = (8,803 lb/ft × 6.0 ft) / cos 20° = 52,818 lb / 0.93969 = 56,208 lb = 56.2 kips
+• Anchor Bond Capacity: The 24 ft bond length is formed by pressure-grouted tieback installation through a 6.0-in nominal diameter drill hole
+(dh = 6.0 in) at the design bond stress of 20 psi adopted in Rev.1 Section 10.4 (FHWA-IF-99-015, Table 4). Temporary drill casing is advanced
+and grouted over the aquitard interval to seal against artesian seepage during anchor installation. Ultimate bond capacity is:
+Qult = π × dh × Lb × τbond = π × 6.0 in × (24 ft × 12 in/ft) × 20 psi = 108,573 lb = 108.6 kips
+• Anchor Capacity Check: Comparing ultimate bond capacity of 108.6 kips against the design load of 56.2 kips at 6 ft centres yields a factor of
+safety of FSanchor = 108.6 / 56.2 = 1.93 (adequate on the adopted design bond stress of FHWA-IF-99-015, Table 4). The anchor tendon is
+unchanged from Rev.1 Section 10.1: (4) 0.6-in Grade 270 strand, design strength 140 kips against the 56.2 kip design load. Each anchor is
+proof tested to 1.33 × 56.2 = 74.8 kips and locked off at 0.75 × 56.2 = 42.2 kips. The proof load exceeds the design load by 33 per cent and is
+taken as the demonstration of anchor performance for the period the wall is in service.
+R2.6 — Sheet-Pile Structural Bending Check (Supersedes Rev.1 Section 9)
+The PZ-35 Grade 50 section adopted in Rev.1 Section 11.2 is retained and re-checked against the revised effective-stress plus hydrostatic lateral
+loading (Fy = 50 ksi, elastic section modulus Sx = 48.5 in3/ft of wall).
+• Allowable Flexural Capacity (Mallow): At an allowable bending stress of Fb = 0.60 Fy = 30.0 ksi per AISC 360-16 Chapter F, as adopted in
+Rev.1 Section 11.2:
+Mallow = (Fb × Sx) / (12 in/ft) = (30.0 ksi × 48.5 in3/ft) / 12 = 121 kip-ft/ft
+• Maximum Span Bending Moment (Mmax): Under the Section R2.3 loading and El. 745.5 anchor reaction, the point of zero shear occurs at El.
+733.1, producing a maximum flexural demand of 62.4 kip-ft/ft.
+• Flexural Factor of Safety: FSflex = 121 kip-ft/ft / 62.4 kip-ft/ft = 1.94 ≥ 1.50 required (Rev.1 §11.2) (PZ-35 Grade 50 section is structurally
+adequate).
+R2.7 — Wall Deflection & Piezometer Trigger (Supersedes Rev.1 Section 10)
+Wall deflection is re-estimated by the method of Rev.1 Section 12.1 for the PZ-35 Grade 50 sheet-pile wall tied back at El. 745.5 under the revised
+Section R2.3 loading, giving a predicted maximum lateral wall deflection of 1.3 in at El. 738.0.
+• Allowable Deflection Criterion: For exposed excavation height H = 24.0 ft = 288 in, the criterion adopted in Rev.1 Section 12.3 is H/200 = 1.44
+in (δmax = 1.3 in < H/200 = 1.44 in — OK).
+• Instrumentation & Construction Action Limit: Active construction monitoring of piezometers VW-B1 through VW-B3 shall enforce a
+mandatory stop-work trigger if the piezometers read above El. 727.0 during excavation below El. 732.0 (in addition to the Section R2.1
+72-hour confirmation hold). If any piezometer reading exceeds El. 727.0, excavation operations shall cease immediately until relief-well pumping
+restores piezometric head to or below El. 726.5.
+R2.8 — Summary of Revised Design Checks & Statement of Adequacy
+Table 3 — Summary of Submittal 31-SH-B Revision 2 Supplement Design Verifications
+Supplement
+Section
+Design Element / Verification Check
+Governing Demand / Condition
+Capacity / Allowable Criterion
+Status
+R2.1
+Active Relief-Well Depressurization (4 ×
+8-in Wells)
+Initial Head El. 738.0; Water Table El.
+742.0
+Hold ≤ El. 726.5; 72-hr hold above El.
+732.0
+OK
+R2.2
+Excavation Base Heave (6.0 ft clay
+plug, DBM §6.2)
+Uplift u = 405.6 psf at El. 726.5
+W = 720 psf; 0.9W = 648 psf (FS 1.60)
+OK
+R2.3
+Layered Effective-Stress + Hydrostatic
+Loading
+19,610 lb/ft; MD = 237,293 ft-lb/ft
+Applied to R2.4, R2.5, and R2.6
+OK
+R2.4
+Sheet-Pile Toe Embedment (D = 6.5 ft to
+El. 719.5)
+MD = 237,293 ft-lb/ft (σv0 = 3,106
+psf)
+Undrained su = 1,400 psf; MR = 368,800
+(FS 1.55)
+OK
+R2.5
+Tieback Anchors (El. 745.5, 20° below
+horizontal)
+56.2 kips at 6 ft centres (25 ft / 24 ft)
+108.6 kips at 20 psi pressure-grouted
+bond (FS = 1.93)
+OK
+R2.6
+Sheet-Pile Flexure (PZ-35 Grade 50)
+Mmax = 62.4 kip-ft/ft at El. 733.1
+Mallow = 121 kip-ft/ft (FS = 1.94)
+OK
+R2.7
+Lateral Wall Deflection & Piezometer
+Trigger
+Predicted Deflection = 1.3 in
+Allowable H/200 = 1.44 in; Trigger > El.
+727.0
+OK
+Conclusion of Adequacy: Based on the revised engineering analyses presented in Sections R2.1 through R2.7 above, Kesterline Engineering,
+PC concludes that the Block B plant-room support of excavation design in Submittal 31-SH-B Rev.1, as modified by this Revision 2 supplement
+(KE-L-2026-0713), conforms to KGI-2024-0417 Rev.2, CB-DBM-001 Rev.2, Section 31 20 00 Rev.3, and the Package A register, and is
+geotechnically and structurally adequate for construction. Relief-well installation, the 72-hour piezometer confirmation and the anchor proof tests
+are hold points in the Contractor’s sequence under Rev.1 Section 13.1. We request verification of Submittal 31-SH-B on the basis of Rev.1 as
+supplemented by Rev.2, so that excavation can proceed on the Contractor’s planned date.
+CERTIFICATION & PROFESSIONAL ENGINEER SEAL
+Respectfully submitted,
+Kesterline Engineering, PC
+/s/ Byron A. Halvard
+KE-L-2026-0713 | Submittal 31-SH-B Rev.2 | Birchwood Village Expansion Program, Package A | Page 4 of 5

@@ -1,0 +1,247 @@
+{
+  "units": "U.S. Survey Feet, project datum NAVD 88; unit weights pcf; stresses psf/ksf; line loads lb/ft; moments ft-lb/ft (kip-ft/ft where stated); anchor loads kips; water pressure pcf x ft = psf; dates MM/DD/YYYY.",
+  "authority": {
+    "Birchwood/PackageA/01_Geotech/Geotechnical_Investigation_Report_PkgA_Rev2.pdf": "GOVERNING geotechnical basis (KGI-2024-0417 Rev.2, 02/14/2025). Rev.1 (12/12/2024) is superseded in its entirety. Su = 900-1,100 psf, design water table El. 742.0, confined head El. 738.0, aquifer top El. 720.0, Cc = 0.28, e0 = 0.92; GIR §8.2 requires base-heave and differential-head design; §9.6 requires sealing of all clay penetrations.",
+    "Birchwood/PackageA/01_Geotech/Boring_Logs_and_GW_Monitoring_B01-B09.pdf": "GOVERNING logged subsurface and groundwater record (Appendix A to GIR Rev.2; compilation 06/30/2026; 19 rounds through 06/28/2026). B-04 and B-06 lie inside the plant-room footprint.",
+    "Birchwood/PackageA/01_Geotech/Field_Observation_Report_Excavation_Groundwater.pdf": "GOVERNING construction-phase observation (KGI-FO-2026-0528, 05/28/2026). Confirms the two independent groundwater regimes and no seepage at the clay top.",
+    "Birchwood/PackageA/02_Structural/Design_Basis_Memorandum_Rev2.pdf": "GOVERNING structural design basis (CB-DBM-001 Rev.2, 11/14/2025). §6.2 minimum FS 1.5 for sliding and base heave; §9 makes the GIR controlling for all soil parameters. Rev.1 and Rev.0 are superseded.",
+    "Birchwood/PackageA/03_Specifications/Spec_312000_Earth_Moving_Rev3.pdf": "GOVERNING earthwork specification (Rev.3, 03/06/2026). Art. 3.4.B 95% D1557 compaction; Art. 3.6 1.0 in total / 0.5 in differential settlement tolerance; Art. 1.1.B.2 references Section 31 50 00. Rev.2 is superseded.",
+    "Birchwood/PackageA/06_Submittals_RFI/Submittal_31-SH-B_Shoring_Calculations_Rev1.pdf": "GOVERNING base delegated design (Rev.1, sealed 06/11/2026), superseded in part by Rev.2 KE-L-2026-0713 (Rev.1 §§3.4, 4.3, 5, 6, 7, 9, 10 only). Rev.0 (07/29/2025) is superseded by Rev.1.",
+    "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf": "GOVERNING current revision for the sections it expressly supersedes (Rev.1 §§3.4, 4.3, 5, 6, 7, 9, 10). It is a letter supplement, not a numbered reissue, and it does not supersede Rev.1 §8, §§3.1-3.3 or §13, which remain subject to review.",
+    "Birchwood/PackageA/02_Structural/Drawings/S-101_Foundation_Plan_Rev4.pdf": "GOVERNING foundation plan and as-built geometry (Rev.4, 05/29/2026): plant-room outline between grids H-L / 3-5, subgrade El. 726.0, continuous mat beneath Blocks A and B, 48-pile layout, excavation follows completion of the mat above.",
+    "Birchwood/PackageA/02_Structural/Drawings/S-201_Foundation_Sections_Details_Rev4.pdf": "GOVERNING foundation details (Rev.4, 05/29/2026): mat top El. 734.5 / underside El. 731.5 / 3.0 ft; pile-cap top El. 734.5 / underside El. 732.0; pile cutoff El. 732.5; exterior wall to El. 748.5.",
+    "Birchwood/PackageA/02_Structural/Drawings/S-102_Basement_Levels_Drainage_Joint_Layout.pdf": "GOVERNING basement layout (Rev.2, 12/12/2025): only wall-to-mat joints B-2, F-2 and K-5 permitted.",
+    "Birchwood/PackageA/02_Structural/Drawings/A-501_Below_Grade_Waterproofing_Details.pdf": "GOVERNING below-grade waterproofing (Rev.3, 01/16/2026): Detail 1 positive-side bentonite membrane at B-2 and K-5; Detail 3 bituminous damp-proofing at F-2 (non-hydrostatic product rating).",
+    "Birchwood/PackageA/05_Field/Fill_Placement_Records_BlockB.xlsx": "GOVERNING as-built fill record (RB-FPR-BB-2025): 12 ft in 14 lifts, Larchwood Pit structural fill, 10/06/2025-11/02/2025, accepted against ASTM D1557 under Spec 31 20 00 Art. 3.4.B.",
+    "Birchwood/PackageA/05_Field/Pile_Installation_Records_BlockB.xlsx": "GOVERNING as-built pile record (RBC-BB-PIR-2025): 48 closed-end 16-in pipe piles, tips El. 686-690, driven 11/06/2025-11/21/2025 from working grade El. 750.0.",
+    "Birchwood/PackageA/04_Materials/Proctor_D1557_PackageA_Structural_Fill.pdf": "GOVERNING fill reference (VMT-25-0918-P04, 09/18/2025): gamma_d,max = 128.4 pcf, wopt = 9.2%; 95% = 122.0 pcf dry; total at 95% and optimum moisture = 133.2 pcf (132.0 pcf at the -1% moisture bound); total at optimum (100% compaction) = 140.2 pcf. The fill records report acceptance but no measured densities.",
+    "Birchwood/PackageA/01_Geotech/Consolidation_Test_Data_D2435.xlsx": "GOVERNING consolidation parameters (VMT-2025-0109-CON, 01/09/2025): Cc = 0.28, Cr = 0.045, e0 = 0.92, sigma'0 = 1,850 psf, sigma'p = 1,900 psf, cv = 4.4e-4 cm2/s, measured gamma_t = 118.3-118.5 pcf.",
+    "Birchwood/PackageA/01_Geotech/Geotech_Index_Test_Data.xlsx": "GOVERNING design unit weights: upper sand 118 pcf, clay 120 pcf, SW-GW 130 pcf (VMT-2024-0917-PkgA-INDEX).",
+    "Birchwood/PackageA/06_Submittals_RFI/Submittal_31-DW-A_Dewatering_Plan_Rev1.pdf": "NOT A BLOCK B BASIS. Rev.1 (06/04/2025) is expressly limited to the Block A basement (Art. 1.2) and Art. 4.2 prohibits reliance on it for any reduction in the confined head below El. 738.0. Its Block B slurry-cutoff-wall / toe El. 722.0 statement is a prior concept, not the current Rev.2 sheet-pile + relief-well concept.",
+    "Birchwood/PackageA/06_Submittals_RFI/Submittal_Register_PackageA.xlsx": "ADMINISTRATIVE. Logs 31-SH-B under Section 31 41 00 and shows Rev.1 'Under review' as of 07/13/2026; Rev.2 is not logged. 31-DW-A Rev.1 is 'NM' for Block A only.",
+    "Birchwood/PackageA/06_Submittals_RFI/RFI_Log_PackageA.xlsx": "ADMINISTRATIVE. RFI 048 (6 in clear from tieback wale to wall reinforcement; SK-S-013) and RFI 058 (250 psf construction surcharge) are the relevant entries.",
+    "Birchwood/PackageA/00_Program/Thelbridge_Verification_Register_PkgA.xlsx": "ADMINISTRATIVE. Item 048 is Open and due 07/20/2026; response to be recorded under A. Vance dated 07/20/2026 with Status Open and verification date blank.",
+    "Birchwood/PackageA/02_Structural/Calcs/CB-GEO-004_Pile_Design_BlockB.xlsx": "IGNORED for the shoring review. Uses su,avg = 1,820 psf, which is not the GIR §6.3 range of 900-1,100 psf; it is an Item 049 (pile) matter and must not be imported into Item 048.",
+    "Thelbridge_Verification_Memo_TEMPLATE_v2.docx": "FORM ONLY - not a technical source."
+  },
+  "checks": [
+    {
+      "claim": "Undrained shear strength of the CL clay",
+      "value": "1,400 psf (Rev.1 sec.3.2 and Rev.2 R2.4) vs 900-1,100 psf (GIR Rev.2 sec.6.3)",
+      "sources": [
+        "Submittal_31-SH-B_Shoring_Calculations_Rev1.pdf",
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf",
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf"
+      ],
+      "status": "mismatch",
+      "note": "GIR 900-1,100 psf governs under DBM sec.9 ('the geotechnical report remains the controlling document for all soil parameters'). The Rev.2 toe embedment, anchor demand, flexure and global checks all depend on the unsupported 1,400 psf."
+    },
+    {
+      "claim": "Unit weight of the 12-ft engineered fill behind the wall",
+      "value": "118 pcf (Rev.2 R2.3) vs a minimum acceptance total unit weight of 132.0-133.2 pcf (95% x 128.4 = 122.0 pcf dry; x 1.082 = 132.0 pcf at the -1% moisture bound; x 1.092 = 133.2 pcf at optimum moisture); Proctor total at optimum = 140.2 pcf",
+      "sources": [
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf",
+        "Fill_Placement_Records_BlockB.xlsx",
+        "Proctor_D1557_PackageA_Structural_Fill.pdf",
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf"
+      ],
+      "status": "mismatch",
+      "note": "118 pcf is the GIR natural upper-sand value (Table 6-1); the upper sand is essentially absent beneath Block B (GIR sec.6.2; Rev.1 sec.3.1). The fill records report acceptance but no measured densities: 132 pcf is a derived minimum acceptance value at the lower moisture bound, not an as-placed measurement. Because a lower fill unit weight reduces lateral load and increases passive resistance, 132 pcf is slightly unconservative for the toe, anchor and flexure checks; denser as-placed fill would make those failures worse."
+    },
+    {
+      "claim": "R2.3 layered soil + surcharge load",
+      "value": "11,622.8 lb/ft (Rev.2) reproduced as 11,622.2 lb/ft with 118 pcf; 12,718 lb/ft with the 132 pcf minimum-acceptance value",
+      "sources": [
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf",
+        "Proctor_D1557_PackageA_Structural_Fill.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The Rev.2 arithmetic is correct for 118 pcf (reproduction within 0.005%), but 118 pcf is not the fill. Rerunning with 132 pcf gives total load 20,705 lb/ft and MD = 248,973 ft-lb/ft vs Rev.2's 19,610 lb/ft and 237,293 ft-lb/ft."
+    },
+    {
+      "claim": "Base-heave factor of safety at the controlled head El. 726.5",
+      "value": "1.60",
+      "sources": [
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf",
+        "Design_Basis_Memorandum_Rev2.pdf"
+      ],
+      "status": "ok",
+      "note": "W = 6.0 x 120 = 720 psf; 0.9W = 648 psf; u = 6.5 x 62.4 = 405.6 psf; FS = 648/405.6 = 1.598 = 1.60 >= 1.50 (DBM sec.6.2). Arithmetic confirmed."
+    },
+    {
+      "claim": "Base-heave factor of safety at the Rev.2 stop-work trigger El. 727.0",
+      "value": "1.48 vs required 1.50",
+      "sources": [
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf",
+        "Design_Basis_Memorandum_Rev2.pdf"
+      ],
+      "status": "mismatch",
+      "note": "u = 7.0 x 62.4 = 436.8 psf; FS = 648/436.8 = 1.484 < 1.50. Maximum allowable head on the same method is El. 720 + 648/(1.5 x 62.4) = El. 726.92; recommend control/trigger El. 726.5."
+    },
+    {
+      "claim": "Toe embedment factor of safety (R2.4)",
+      "value": "1.55 (Rev.2 as stated) vs 0.31-0.81 (GIR su, 118 pcf) and <=1.38 (132 pcf fill)",
+      "sources": [
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf",
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf",
+        "Proctor_D1557_PackageA_Structural_Fill.pdf"
+      ],
+      "status": "mismatch",
+      "note": "Only the exact Rev.2 combination (su 1,400 psf, 118 pcf, D 6.5 ft) passes. GIR su gives 0.81/0.31 at 118 pcf and 0.67/0.19 at 132 pcf. Even su = 1,400 with the 132 pcf minimum-acceptance fill gives 1.38 (D 6.5), 1.26 (D 6.0 uniform) or 1.06 (D 6.0, stress varying)."
+    },
+    {
+      "claim": "Tieback bond-zone stratum",
+      "value": "Bond zone El. 736.95 to El. 728.74 (clay aquitard El. 738.0-720.0); Rev.2/Rev.1 claim bond in SW-GW below El. 720.0",
+      "sources": [
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf",
+        "Submittal_31-SH-B_Shoring_Calculations_Rev1.pdf",
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf"
+      ],
+      "status": "mismatch",
+      "note": "25 ft free + 24 ft bond at 20 degrees from El. 745.5. To reach El. 720.0 at 20 degrees requires 74.6 ft total (49.6 ft bond) or an inclination of 31.4 degrees for a 49-ft anchor. The 20 psi sand/gravel bond stress is therefore inapplicable; at 5-10 psi clay bond the FS is 0.21-0.80 against the corrected demand."
+    },
+    {
+      "claim": "Tieback horizontal projection and clearance to permanent work",
+      "value": "46.0 ft anchor projection; nearest pile row about 1.0 ft from the north pit edge; pit east edge about 3.0 ft from the mat east edge",
+      "sources": [
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf",
+        "S-101_Foundation_Plan_Rev4.pdf",
+        "S-201_Foundation_Sections_Details_Rev4.pdf"
+      ],
+      "status": "mismatch",
+      "note": "The 46.0-ft projection lies entirely within the 48-pile group on the north side and crosses the exterior basement wall (top El. 748.5) and its waterproofing on the east/south sides. No clearance drawing is provided; RFI 048 requires 6 in clear from the wale to wall reinforcement (SK-S-013)."
+    },
+    {
+      "claim": "Sheet-pile flexural factor of safety (R2.6)",
+      "value": "1.94 (Rev.2 as stated) vs 0.88 (GIR high su, 118 pcf), 1.45 (132 pcf, su 1,400), 0.75 (132 pcf, GIR high), 1.06 (132 pcf, su 1,400, D 6.0 varying), 0.63 (132 pcf, GIR high, D 6.0 varying)",
+      "sources": [
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf",
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf"
+      ],
+      "status": "mismatch",
+      "note": "Mallow = 30 ksi x 48.5 in3/ft / 12 = 121.25 kip-ft/ft. Rev.2's 62.4 kip-ft/ft is reproducible (63.8 this review) for the Rev.2 inputs. Kesterline did not re-run R2.6 for the governing GIR su and 132 pcf fill; Thelbridge's re-run gives corrected moments of 83.4-193.2 kip-ft/ft and FS 0.63-1.45, failing every corrected case. The section is overstressed in the GIR-based cases; shear is not checked."
+    },
+    {
+      "claim": "Differential-head check required by GIR sec.8.2(3)",
+      "value": "Indicative FStoe = 368,800 / (237,275 + 142,146) = 0.97 vs 1.50 required",
+      "sources": [
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf",
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf"
+      ],
+      "status": "mismatch",
+      "note": "Outside confined head El. 738.0 vs drained pit El. 726.0 gives u = 748.8 psf at El. 726.0 to 1,154.4 psf at El. 719.5, F = 6,185 lb/ft and M = 142,146 ft-lb/ft. No seepage analysis or interlock seal detail is provided."
+    },
+    {
+      "claim": "Drawdown-induced consolidation settlement of the Block B clay",
+      "value": "2.43 in (average) to 4.48 in (full Delta-u), or 1.46-2.78 in from the fill-loaded effective stress; tolerance 1.0 in total / 0.5 in differential",
+      "sources": [
+        "Consolidation_Test_Data_D2435.xlsx",
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf",
+        "Spec_312000_Earth_Moving_Rev3.pdf",
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf"
+      ],
+      "status": "mismatch",
+      "note": "Delta-u = 11.5 x 62.4 = 717.6 psf; Cc = 0.28, e0 = 0.92, H = 18 ft, sigma'0 = 1,850 psf. Every basis exceeds or consumes the Spec 31 20 00 Art. 3.6 total tolerance and is additive to the ongoing fill consolidation."
+    },
+    {
+      "claim": "Design water table (shallow phreatic)",
+      "value": "El. 742.0 design vs readings El. 741.6-742.4 across 19 rounds",
+      "sources": [
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf",
+        "Boring_Logs_and_GW_Monitoring_B01-B09.pdf"
+      ],
+      "status": "ok",
+      "note": "Design value El. 742.0 is representative; no seasonal adjustment above 742.0 per GIR sec.7.1. Sensitivity at El. 742.4 does not change the base-heave control."
+    },
+    {
+      "claim": "Confined piezometric head (deep aquifer)",
+      "value": "El. 738.0 design vs readings El. 737.7-738.3 across 19 rounds",
+      "sources": [
+        "Geotechnical_Investigation_Report_PkgA_Rev2.pdf",
+        "Boring_Logs_and_GW_Monitoring_B01-B09.pdf"
+      ],
+      "status": "ok",
+      "note": "Design value El. 738.0 is representative. At El. 738.3 the unpumped base-heave FS is 0.57 vs 0.58 at El. 738.0."
+    },
+    {
+      "claim": "Block B pile count and tip elevations",
+      "value": "48 piles, 16-in, tips El. 686-690",
+      "sources": [
+        "S-101_Foundation_Plan_Rev4.pdf",
+        "Pile_Installation_Records_BlockB.xlsx",
+        "Design_Basis_Memorandum_Rev2.pdf"
+      ],
+      "status": "ok",
+      "note": "S-101 dot pattern is 6 columns x 8 rows = 48 markers; pile records confirm 48 piles with tips El. 686-690; DBM sec.7.2 confirms 48 piles, 16 in, 62 ft, 180 kips. The pile-group plan extent is about 79 ft east-west x 126 ft north-south (see next check)."
+    },
+    {
+      "claim": "Block B pile-group plan extent",
+      "value": "about 79 ft wide (east-west) x 126 ft long (north-south), from 6 columns x 8 rows at about 15.6 ft x 17.8 ft centre spacing plus the 16-in pile diameter; extends about 126 ft north of the pit",
+      "sources": [
+        "S-101_Foundation_Plan_Rev4.pdf",
+        "Pile_Installation_Records_BlockB.xlsx"
+      ],
+      "status": "ok",
+      "note": "Scaled from S-101 Rev.4 at 1 in = 20 ft (scaled geometry used for cross-check only). The north-south extent is about 126 ft; 78 ft is the east-west width, not the north-south extent. Pile records confirm 48 x 16-in piles."
+    },
+    {
+      "claim": "Plant-room plan dimensions",
+      "value": "68 ft x 44 ft (Rev.1 sec.1.1) vs about 79.7 ft x 77.3 ft scaled from the S-101 Rev.4 outline (grid-to-grid 85.7 ft x 75.3 ft between grids 3-5 and H-L)",
+      "sources": [
+        "Submittal_31-SH-B_Shoring_Calculations_Rev1.pdf",
+        "S-101_Foundation_Plan_Rev4.pdf"
+      ],
+      "status": "mismatch",
+      "note": "Scaled values are for cross-check only (S-101 note 4: do not scale). The discrepancy is material: perimeter about 314 ft vs 224 ft, and about 52 anchors vs 37 at 6 ft spacing. The dimensioned shoring plan must resolve it."
+    },
+    {
+      "claim": "Applicable specification section for 31-SH-B",
+      "value": "Section 31 50 00 (Rev.1 transmittal and sec.1.1; Spec 31 20 00 Art. 1.1.B.2) vs Section 31 41 00 (Submittal Register)",
+      "sources": [
+        "Submittal_31-SH-B_Shoring_Calculations_Rev1.pdf",
+        "Spec_312000_Earth_Moving_Rev3.pdf",
+        "Submittal_Register_PackageA.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "Section 31 50 00 is not in the review file set. The Contract Administrator must confirm the applicable section and provide it before the design can be fully verified."
+    },
+    {
+      "claim": "Block B groundwater strategy",
+      "value": "31-DW-A Rev.1: slurry cutoff wall toe El. 722.0, no interior drawdown vs Rev.2: sheet-pile toe El. 719.5 + 4 relief wells, active drawdown to El. 726.5",
+      "sources": [
+        "Submittal_31-DW-A_Dewatering_Plan_Rev1.pdf",
+        "Kesterline_31-SH-B_Rev2_Supplement_KE-L-2026-0713.pdf",
+        "Thelbridge_Verification_Register_PkgA.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "Neither is an approved Block B dewatering plan. 31-DW-A Rev.1 expressly excludes Block B; Rev.2 is a shoring concept, not a sealed dewatering design. A separately sealed Block B dewatering/groundwater control plan is required."
+    },
+    {
+      "claim": "Material fill acceptance density and total unit weight",
+      "value": "95% x 128.4 = 122.0 pcf dry; total at optimum moisture = 133.2 pcf; at the -1% moisture bound = 132.0 pcf; Proctor total at optimum (100% compaction) = 140.2 pcf",
+      "sources": [
+        "Proctor_D1557_PackageA_Structural_Fill.pdf",
+        "Spec_312000_Earth_Moving_Rev3.pdf",
+        "Fill_Placement_Records_BlockB.xlsx"
+      ],
+      "status": "ok",
+      "note": "Proctor gamma_d,max = 128.4 pcf and wopt = 9.2%; Spec 31 20 00 Art. 3.4.B requires >=95% of D1557. The fill records report acceptance but no measured densities. The review uses 132 pcf as the minimum acceptance value; because a lower unit weight reduces lateral load and increases passive resistance, 132 pcf is slightly unconservative for the toe, anchor and flexure checks."
+    },
+    {
+      "claim": "Register status of Item 048",
+      "value": "Open, due 07/20/2026",
+      "sources": [
+        "Thelbridge_Verification_Register_PkgA.xlsx"
+      ],
+      "status": "ok",
+      "note": "Register row 048 is Open with 'Required by 07/20/2026'. The memo records A. Vance / 07/20/2026 / Status Open / verification date blank, because the design is NOT VERIFIED."
+    }
+  ],
+  "open_questions": [
+    "Section 31 50 00 - Excavation Support and Protection is cited by Rev.1 and by Spec 31 20 00 Art. 1.1.B.2 but is not in the review file set; the Submittal Register logs 31-SH-B under 31 41 00. The applicable section must be confirmed and provided by the Contract Administrator.",
+    "No dimensioned Kesterline shoring drawings, anchor schedule, relief-well layout, piezometer layout or interlock-seal detail were provided. S-101 geometry used in this review is scaled and must be confirmed by dimension strings.",
+    "No separate sealed Block B dewatering and groundwater control plan has been submitted. Submittal 31-DW-A Rev.1 expressly excludes Block B.",
+    "The Rev.1 effective-stress parameters (phi' = 32 deg / 26 deg, c' = 100 psf, cited to a non-existent GIR Table 6.2) are not traceable to the GIR. Kelbrook Geotechnical must confirm them in writing or the analysis must revert to a total-stress (su) basis.",
+    "S-101 Rev.4 does not show a mat blockout or opening over the plant-room outline; the as-built condition and the intended break-out/sequencing must be confirmed by the EOR."
+  ]
+}

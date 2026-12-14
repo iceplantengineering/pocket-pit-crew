@@ -1,0 +1,93 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 10
+4.1  Borings B-01 through B-09
+Nine borings, designated B-01 through B-09, were advanced across the Package A footprint under the direct
+field supervision of Kelbrook Geotechnical. Drilling was performed 10/28/2024 through 11/22/2024 by a
+licensed drilling subcontractor using a truck-mounted rotary drill rig, 4¼-inch-ID hollow-stem augers to the top
+of the aquifer, and mud-rotary methods below. Boring locations were selected to provide coverage of each
+block footprint, of the basement mat and of the Block B plant-room excavation area. The nine boring locations
+are summarized in Table 4-1 below.
+Table 4-1 — Boring Location Summary
+Boring
+Block / Zone
+Ground
+Surface El. (ft)
+Depth
+(ft)
+Total Depth
+El. (ft)
+Instrumentation
+B-01
+Block A (northeast)
+750.1
+60
+690.1
+Shallow standpipe piezometer
+B-02
+Block A (southwest)
+749.8
+55
+694.8
+—
+B-03
+Block A / Block B transition (podium bay 3)745.4
+60
+685.4
+Shallow standpipe piezometer
+B-04
+Block B (plant-room area)
+738.2
+90
+648.2
+Deep piezometer (aquifer)
+B-05
+Block B (west edge)
+738.5
+75
+663.5
+—
+B-06
+Block B (plant-room area)
+738.1
+85
+653.1
+— (Shelby-tube sampling)
+B-07
+Block A / Block B basement mat perimeter750.0
+65
+685.0
+—
+B-08
+Block B basement mat perimeter
+738.6
+80
+658.6
+Deep piezometer (aquifer)
+B-09
+Block C (center)
+749.9
+55
+694.9
+Shallow standpipe piezometer
+Borings B-04 and B-06 fall inside the Block B plant-room excavation footprint, as required to characterize
+subgrade conditions and the confined aquifer beneath the plant-room. Borings B-07 and B-08 are adjacent to
+the basement mat perimeter beneath the shared Blocks A/B foundation. Boring B-09 was placed at the
+approximate center of the Block C footprint to characterize spread-footing bearing conditions there.
+4.2  Sampling Methods
+Split-spoon (SPT) samples were taken continuously on 2.5 ft centers from the ground surface to a depth of 15 ft,
+and thereafter on 5 ft centers, using an automatic 140-lb hammer per ASTM D1586. Blow counts (N-values)
+were recorded and are shown in the boring logs (see cross-reference in Section 11).
+Thin-walled (Shelby-tube) undisturbed samples of the CL clay aquitard (per ASTM D1587) were recovered at
+selected depths from Borings B-04, B-06 and B-08 for laboratory consolidation and index testing. Samples
+B-06 U3 and B-08 U2 — the two samples selected for one-dimensional consolidation testing — were recovered
+at nominal El. 729.5 and El. 728.7, respectively (mid-depth of the clay).
+4.3  Groundwater Instrumentation
+Five (5) groundwater monitoring installations were made in five of the nine borings:
+•  Shallow standpipe piezometers, 2-inch ID PVC, 10 ft slotted screen set in the upper SP-SM sand,
+sand-pack filter, bentonite seal — installed in Borings B-01, B-03 and B-09 (three shallow installations,
+distributed one per block footprint).
+•  Deep piezometers, 2-inch ID PVC, 10 ft slotted screen set in the dense SW-GW sand-and-gravel aquifer
+below El. 720.0, bentonite seal isolating the screen from the overlying clay — installed in Borings B-04
+and B-08 (two deep installations, both within the Block B footprint where the deep-aquifer condition is

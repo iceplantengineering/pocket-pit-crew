@@ -1,0 +1,72 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 20
+SECTION 14 — CONCLUSION AND SEAL
+14.1 Conclusion
+The shoring system as designed is adequate for the loading conditions stated. The single-row tied-back sheet-pile
+wall (PZ-35, tip El. 722.0, tieback at El. 745.5 on 6-ft centers) supports the Block B plant-room excavation from
+working grade El. 750.0 to plant-room subgrade El. 726.0 (24 ft), under the design lateral pressure of 950 psf at
+subgrade, with the factors of safety and structural capacity margins summarized below.
+14.2 Summary of Governing Checks
+Check
+Ref.
+Demand
+Capacity / Limit
+Result
+Lateral earth pressure at subgrade
+§5
+—
+950 psf (design)
+Adopted
+Overturning about toe
+§8.2
+M_o = 177.6 kip-ft/ft
+1.5 · M_o allowed
+FS 2.06 OK
+Toe embedment (free-earth)
+§9
+d_req = 4.5 ft (with anchor
+adj.)
+d_prov = 4.0 ft (adj.)
+OK w/ anchor T =
+15.7 k/ft
+Tieback anchor tendon
+§10.5
+100 kips (design)
+140 kips (0.6 GUTS)
+FS 1.40 OK
+Tieback anchor bond (24 ft)
+§10.5
+100 kips (design)
+109 kips
+FS 1.09 OK
+Sheet-pile bending (PZ-35, Gr. 50)
+§11.2
+71.2 kip-ft/ft
+121 kip-ft/ft
+FS 1.70 OK
+Wall deflection
+§12.3
+1.2 in max estimate
+1.44 in (H/200)
+OK
+14.3 Design Assumptions Carried in the Result
+The result is contingent on:
+• (a) Excavation groundwater within the Block B plant-room footprint being drawn down per Contractor's
+dewatering plan (Submittal 31-DW-A) for the duration of the temporary works, such that the design case of
+a dry excavation from El. 750.0 to El. 726.0 is achieved;
+• (b) Surface surcharge behind the wall not exceeding the 250 psf construction surcharge assumed, with
+heavy equipment restricted from the 10-ft perimeter zone;
+• (c) Sheet-pile driving to the design tip elevation of El. 722.0 continuously along the excavation perimeter,
+without gaps, and without splice within the retained height;
+• (d) Anchors proof-tested per Section 10 and locked off at the specified load;
+• (e) Monitoring per Section 13, with the action levels observed by the Contractor.
+Any change to (a)–(e) invalidates the result and requires re-analysis by the Delegated Designer of record.
+14.4 Certification
+I certify that these design calculations have been prepared under my direct supervision and that I am a
+duly-licensed Professional Engineer in the State of Ohio. This seal applies to the temporary support of excavation
+described herein for the Block B plant-room excavation on Package A of the Birchwood Village Expansion
+Program, and to no other work.
+Original signed and sealed: 07/29/2025 (Rev.0)
+Resubmitted, signed and sealed: 06/11/2026 (Rev.1)

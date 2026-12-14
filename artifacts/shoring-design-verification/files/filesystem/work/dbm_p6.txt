@@ -1,0 +1,41 @@
+Calloway Braddock Structural Engineers, LLC
+CB-DBM-001  Rev.2  |  11/14/2025
+Design Basis Memorandum — Birchwood Village Expansion, Package A
+Page 6
+6. LOAD COMBINATIONS
+Strength design (LRFD) load combinations for gravity, wind, and seismic follow ASCE 7-16 §2.3.1. Allowable
+stress combinations (ASD) per §2.4 are used only for soil-structure interaction checks at the geotechnical
+interface (bearing pressure, settlement) and are stated in the geotechnical calculation package. Load combinations
+relevant to Package A are set out in full below.
+6.1 Basic Strength Load Combinations — ASCE 7-16 §2.3.1
+(1)  1.4D
+(2)  1.2D + 1.6L + 0.5(Lr or S or R)
+(3)  1.2D + 1.6(Lr or S or R) + (L or 0.5W)
+(4)  1.2D + 1.0W + L + 0.5(Lr or S or R)
+(5)  1.2D + Ev + Eh + L + 0.2S
+(6)  0.9D + 1.0W
+(7)  0.9D − Ev + Eh
+Where:
+D = dead load; L = live load; Lr = roof live; S = snow; R = rain; W = wind; E = earthquake with vertical Ev =
+0.2·SDS·D and horizontal Eh = ρ·QE component.
+6.2 Counteracting Combinations — ASCE 7-16 §2.3.1(6)–(7)
+Combinations (6) and (7) — 0.9D + W and 0.9D − E + E — apply where the dead load counteracts (rather than
+compounds) the effect of the variable load. 
+This governs:
+• Flotation and uplift. A permanent load that resists overturning, sliding, uplift or flotation
+is taken at 0.9D, with an explicit factor of safety stated; minimum 1.5 for sliding and base heave.
+• Overturning of shear walls. Wind and seismic overturning at Blocks A, B and C shear walls, and at
+podium transfer walls, are checked with 0.9D on the resisting side.
+• Uplift on Block B piles under wind and seismic. Piles are checked for reversal per §12.13 with 0.9D on
+the gravity leg.
+Deflections, drift and vibration are checked under service (unfactored) load combinations:
+• D + L (immediate deflection, brittle 
+)
+• D + 0.5L + 0.7W (drift check under wind)
+• D + 0.7E (drift check under seismic)
+• Sustained (D + long-term L) with the ACI 318-19 §24.2.4 long-term multiplier applied
+These combinations apply
+to the applicable stability check.
+The design basis for each element applies the appropriate combination
+on the corresponding sheet of the calculation package.
+6.3 Serviceability Combinations — ASCE 7-16 Appendix C and ACI 318-19 §24.2

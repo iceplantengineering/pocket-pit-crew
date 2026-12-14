@@ -1,0 +1,34 @@
+Calloway Braddock Structural Engineers, LLC
+CB-DBM-001  Rev.2  |  11/14/2025
+Design Basis Memorandum — Birchwood Village Expansion, Package A
+Page 9
+Condition
+Governing limit
+Roof or floor construction supporting or attached to nonstructural elements likely to
+be damaged by large deflections (brittle
+L/480
+Roof or floor construction supporting or attached to nonstructural elements not
+likely to be damaged
+L/240
+8.3 Story Drift
+Wind drift limit at cladding interface: h/400 under service wind (10-yr MRI equivalent).
+Seismic drift limit per ASCE 7-16 Table 12.12-1, Risk Category III: 0.015·hsx.
+8.4 Vibration
+Floors of assembly occupancies at the podium and Level 2 lounges are checked against AISC Design Guide 11
+acceleration criteria for walking excitation, with a target peak acceleration ap/g ≤ 0.5% for corridors and lounges.
+8.5 Crack Control and Durability
+Distribution of flexural reinforcement per ACI 318-19 §24.3, with maximum bar spacing s per §24.3.2. Cover
+requirements per §20.5.1 and Table 20.5.1.3 govern durability and are stated on Spec 03 20 00.
+9. GEOTECHNICAL DESIGN PARAMETERS SUMMARY
+The following geotechnical values, extracted from the Kelbrook Geotechnical Investigation Report — Package A
+(Rev.2), govern the structural design and appear here for coordination only. The geotechnical report remains the
+controlling document for all soil parameters and any conflict shall be resolved in favor of the report.
+• Allowable bearing pressure at Block C spread footings on upper sand: 4,000 psf (net, at El. 748 ± 2 ft)
+• Modulus of subgrade reaction for basement mat (SP-SM, 3 ft plate-width correlation): k = 150 pci
+• Compressible clay layer (CL): H = 18 ft; γtotal = 120 pcf; Cc = 0.28; e0 = 0.92; σ′0 = 1,850 psf; σ′p = 1,900
+psf
+• Design water table: El. 742.0 (unconfined)
+• Confined piezometric head: El. 738.0 (deep aquifer, top El. 720.0)
+• Pile capacity and downdrag: refer to CB-GEO-004 for design based on the geotechnical parameters,
+applying the downdrag load transfer at the neutral plane established by the fill-plus-clay consolidation
+)

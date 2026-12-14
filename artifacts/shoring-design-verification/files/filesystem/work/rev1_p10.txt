@@ -1,0 +1,35 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 10
+SECTION 6 — LATERAL EARTH PRESSURE — PASSIVE SIDE
+6.1 Passive Resistance Below Subgrade
+Below the subgrade at El. 726.0 and down to the sheet-pile toe at El. 722.0, passive earth pressure is mobilized on
+the inside face of the wall. The stratum is CL clay throughout this 4-ft interval. The design passive pressure is
+computed using the long-term drained parameters (φ' = 26°, Kp = 2.56, c' = 100 psf), which is conservative
+relative to the short-term undrained case for the anticipated 4- to 5-month duration of the temporary works.
+At depth d below subgrade (d in ft):
+p_p(d) = Kp · γ · d + 2 · c' · √Kp
+       = 2.56 · 120 · d + 2 · 100 · √2.56
+       = 307 · d + 320   [psf, d in ft]
+At the toe (d = 4 ft, El. 722.0):
+p_p(toe) = 307 · 4 + 320 = 1,228 + 320 = 1,548 psf
+Design passive pressure diagram (in front of wall, El. 726.0 down to El. 722.0):
+     El. 726.0     _______
+                   |        320 psf (cohesion rectangle)
+                   |___________
+                             \
+                              \ frictional triangle
+                               \  (320 -> 1,548 psf)
+                                \
+     El. 722.0     ______________\
+                                 1,548 psf
+6.2 Design Passive Force per Foot of Wall
+Passive force per lineal foot of wall over the 4 ft embedment:
+• Rectangular (cohesion) contribution: 320 · 4 = 1,280 lb/ft
+• Triangular (frictional) contribution: 0.5 · (1,548 − 320) · 4 = 2,456 lb/ft
+• Total mobilizable passive resistance: P_p = 3,736 lb/ft ≈ 3,740 lb/ft
+6.3 Reduction Factor
+A factor of safety of 1.5 is applied to the mobilizable passive resistance for the design case (temporary works,
+P_p,design = P_p / 1.5 = 3,740 / 1.5 = 2,493 lb/ft ≈ 2,490 lb/ft
+the delegated designer’s adopted criteria):

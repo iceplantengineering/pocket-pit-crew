@@ -1,0 +1,46 @@
+Calloway Braddock Structural Engineers, LLC
+CB-DBM-001  Rev.2  |  11/14/2025
+Design Basis Memorandum — Birchwood Village Expansion, Package A
+Page 8
+7.3 Shallow Foundations — Block C
+Block C is founded on isolated spread footings bearing on the upper sand (SP-SM) above the compressible CL
+clay layer. Settlement of the clay layer is a serviceability consideration and is checked in CB-GEO-007. Bearing
+capacity is checked under strength-level combinations; settlement is checked under service-level combinations
+with tolerances established in Spec 31 20 00 Article 3.6 (total 1.0 in, differential 0.5 in).
+7.4 Podium Slab
+The podium is a one-way post-tensioned / conventionally-reinforced concrete slab band system transferring
+dwelling-block loads to podium columns and shear walls.
+• Governing clear span: 26 ft 0 in (312 in)
+• Concrete: f′c = 5,000 psi
+• Reinforcement arrangement: single layer of bottom flexural reinforcement (no compression reinforcement;
+ρ′ = 0)
+• Supported
+7.5 Superstructure — Blocks A, B, C
+Blocks A, B and C above the podium consist of ordinary reinforced concrete shear walls (ACI 318-19 §18.10.1
+not invoked in SDC B) with cast-in-place flat plates and beam-supported slabs at typical residential floors. Steel
+roof framing (AISC 360-16) supports the mechanical penthouse at Block A.
+7.6 Lateral System
+The lateral system consists of ordinary reinforced concrete shear walls in each of the three blocks, coupled to the
+podium as a rigid transfer diaphragm. Overturning is resolved to the mat (Blocks A and B) or to spread footings
+(Block C).
+8. SERVICEABILITY
+8.1 Concrete Member Deflection — ACI 318-19 §24.2
+Deflections of one-way and two-way slabs, beams, and other flexural concrete members are computed and
+limited per ACI 318-19 §24.2. Immediate deflection is computed using Ie per §24.2.3.5 (or per §24.2.3.6 for
+two-way members). Long-term (sustained-load) deflection is computed by multiplying the immediate
+sustained-load deflection by λ∆ per §24.2.4.1.1:
+λ∆ = ξ / (1 + 50·ρ′),  with ρ′ = 0 for members without compression reinforcement.
+8.2 Applicable Deflection Limits — ACI 318-19 Table 24.2.2
+Deflection limits are taken from Table 24.2.2 of ACI 318-19. The limit that governs a given member depends on
+whether the element supports or is attached to nonstructural elements likely to be damaged by large deflections:
+Condition
+Governing limit
+Flat roofs not supporting or attached to nonstructural elements
+L/180
+Floors not supporting or attached to nonstructural elements
+L/360
+The long-term multiplier ?? shall be computed per §24.2.4.1 for the reinforcement arrangement of each member.
+The long-term multiplier ?? shall be computed per §24.2.4.1 for the reinforcement arrangement
+of each member.
+? see Section 8 for applicable deflection limits.
+ include partition assemblies per Spec 09 21 16

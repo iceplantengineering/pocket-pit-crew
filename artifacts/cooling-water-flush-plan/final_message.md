@@ -1,0 +1,19 @@
+All eleven review items are fixed and the package revalidated. Final `submission.zip` is at `/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip`; `check.py`, `sourcedata.py` and `reconciliation.json` are beside it and in `/filesystem/output`.
+
+**What changed**
+
+1. **HYDRO back to V_f** — C3 6,203.2, C5 6,405.8, C6 4,227.1, C7 4,086.0 gal drawn and discharged per 23 25 16 cl.3.9; programme water 619,621 gal, effluent 535,112 gal, balance 619,621 = 535,112 + 84,509; sewer 491,245 gal, margin 0.0175.
+2. **MER-1 power** — simultaneous connected load is 75 kW (one FS-1200-A), not 150; `resources.json` and MOP §9 now show 75, matching the 0.5000 power margin in MOP §8.
+3. **Water rate** — R107 and R070 both carry 8.5985 $/1,000 gal (= 5,327.82 / 619.6212), matching `resources.json`.
+4. **Discharge narrative** — C4’s cleaning charge (5,957 gal) is now blended with the C4 rinse (blended Cu 0.48 mg/L < 1.0) and sewered; C5–C7 cleaning charges and the whole C8 rinse are hauled. MOP §7 no longer contradicts the routes.
+5. **C2 skid** — MOP §9 and new register R129 state the basis: C2 is inside the FS-600 flow range, but the FS-600’s 4.026-in hose/strainer loss at 623.7 gpm gives 130.7 ft required against 98.4 ft available; the FS-1200 hose gives 48.8 ft against 185.7 ft, so C2 stays on FS-1200-A.
+6. **C1/C8 standing water** — the final rinse displacement of C1 (32,983 gal) and C8 (5,791 gal) is drawn from SV-2 through the softened-water tank at 5,225 gal/day (C1 over 7 days, C8 over 2 days), so the water left standing is below 250 mg/L; recorded in MOP §5, §12 #15 and register R128.
+7. **Hold definition** — HOLD rows and schedule activities now run from passivation finish to final fill: C1 431.2 h, C2 403.8, C3 378.1, C4 466.2, C5 453.8, C6 426.3, C7 427.1, C8 375.6 h (15.7–19.4 d), matching MOP §9 and register R117.
+8. **Register additions** — R121 cl.3.5 system-volume dosing, R122 cl.3.8 reporting convention, R123 cl.3.9 hydrostatic V_f, R124 cl.3.9 calendar-day apportionment, R125 cl.3.5 paragraph-text-over-selection-table; 130 rows total.
+9. **MOP §10** — the softened-water arrangement is no longer listed as a cl.3.10 f exclusion; it is stated as temporary works within the lump-sum mobilisation.
+10. **Reduced passivation/final-fill velocities** — MOP §4 and register R126 record that the cl.3.3 minimum applies to flushing (initial flush, chemical cleaning and every rinse displacement) and that the passivation circulation and final fill are limited by the M-602 component maximum allowable dP; the limiting dP values are listed (C3 HX-201B 57.9/58; C4 CDU-301 25.8/48 and CP-311 35.3/65; C5 CDU-302 28.2/48 and CP-321 38.6/65; C6 CP-331 61.1/72; C7 CL-401 46.8/52 ft w.c.).
+11. **Cost** — the C4 cleaning-charge blend saves $945 (haul 49,824 → 43,867 gal); total is now **$58,807.25** (skid $11,480, crew $22,140, water $5,327.82, effluent $11,987.43, chemicals $7,872.00). Further trucking re-sequencing was evaluated; the day 2/3 61,000-gal caps, day 6 30,000-gal cap and the C5→C6 cascade order limit the movable volume to a few hundred dollars, which is not worth disturbing the validated schedule.
+
+**Governing constraints now** (recomputed from the final plan): C1–C3 and C6 discharge volume (0.0175), C4/C5/C7 rinse endpoint (0.0107), C8 discharge volume (0.0175); worst daily-water margin 0.0379 (day 3).
+
+`check.py` reloads all seven deliverables, recomputes hydraulics including the component-in-path passivation/final-fill cases, volumes, water/effluent balance, schedule durations and 12 h/24 h limits, chemistry quantities/packages, acceptance gates, register values, MOP margins and hold windows, and reports **ALL CHECKS PASSED**.

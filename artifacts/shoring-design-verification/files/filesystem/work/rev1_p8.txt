@@ -1,0 +1,66 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 8
+SECTION 5 — LATERAL EARTH PRESSURE — ACTIVE SIDE
+5.1 Method
+Rankine active earth pressure theory is applied, with the blended profile per Section 3.3. The wall is assumed
+vertical, the ground surface horizontal, no wall friction, and no water-bearing pressure (per Section 4.3).
+5.2 Active Earth Pressure Distribution
+Adopted parameters:
+• γ_blended = 119 pcf
+• φ' = 30°, Ka = 0.333
+• Retained height H = 24 ft (El. 750.0 to El. 726.0)
+• Surcharge q = 250 psf
+At any depth z below the ground surface (measured downward from El. 750.0):
+p_a(z) = Ka · γ · z + Ka · q
+        = 0.333 · 119 · z + 0.333 · 250
+        = 39.6 · z + 83   [psf, z in ft]
+At the subgrade (z = 24 ft, El. 726.0):
+• Component from soil weight: 0.333 · 119 · 24 = 951 psf ≈ 950 psf
+• Component from surcharge: 0.333 · 250 = 83 psf
+• Total active pressure at subgrade: 950 + 83 = 1,033 psf
+The 950 psf effective lateral pressure at subgrade is the earth-pressure component and is the value carried forward
+as the governing lateral pressure at the excavated bottom under the drawn-down condition established in Section
+2 and Section 4.3.
+Design active pressure diagram (behind wall, El. 750.0 down to El. 726.0):
+     El. 750.0  ____________
+                |     83 psf (surcharge rectangle)
+                |___________
+                |          \
+                |           \  earth pressure triangle
+                |            \  (0 psf at top -> 950 psf at bottom)
+                |             \
+                |              \
+                |               \
+     El. 726.0  |________________\_____
+                                 1,033 psf total
+5.3 Layered Check
+For verification of the blended-profile simplification, a layered calculation is carried out below (engineered fill
+El. 750–738 with Ka_fill = 0.307, γ_fill = 118 pcf; clay El. 738–726 with Ka_clay = 0.390, γ_clay = 120 pcf,
+cohesion neglected).
+Depth
+Elev.
+σ_v (psf)
+Ka
+p_a (psf, earth)
+0 ft
+750.0
+0
+—
+0
+4 ft
+746.0
+472
+0.307
+145
+12 ft
+738.0
+1,416
+0.307
+435
+12+ ft
+738.0 (top of clay)
+1,416
+0.390
+552

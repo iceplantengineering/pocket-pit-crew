@@ -1,0 +1,66 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 15
+SECTION 10 — TIEBACK ANCHOR DESIGN
+10.1 Anchor Layout
+• Row elevation: El. 745.5 (single row)
+• Horizontal spacing: 6 ft o.c.
+• Anchor inclination: 20° below horizontal
+• Bond zone: seated in the deep sand and gravel stratum below El. 720.0 (through-clay penetration)
+• Free (unbonded) length: 25 ft
+• Bond (grouted) length: 20 ft
+• Grout: neat cement grout, 4,000 psi min., pressure-grouted at 150 psi min.
+10.2 Design Load per Anchor
+Horizontal design load per lineal foot of wall (Section 9.3):  T = 15,700 lb/ft
+Load per anchor at 6 ft spacing:  15,700 · 6 = 94,200 lb ≈ 94.2 kips (horizontal)
+Anchor load along axis (at 20°):  94,200 / cos(20°) = 100,300 lb ≈ 100 kips (design)
+10.3 Anchor Strand
+Adopt (4) 0.6-in dia. Grade 270 seven-wire prestressing strand per anchor:
+• Ultimate strength per strand: 58.6 kips
+• Ultimate strength per anchor: 4 · 58.6 = 234 kips
+• Design strength (0.6 · GUTS per PTI DC35.1): 0.6 · 234 = 140 kips > 100 kips required — OK
+• Lock-off load: 0.75 · 100 = 75 kips per anchor (nominal)
+• Proof test load: 1.33 · 100 = 133 kips per anchor
+10.4 Bond Zone Capacity
+Grout-to-ground bond stress in dense sand and gravel (per FHWA-IF-99-015 Table 4, pressure-grouted, dense
+sand and gravel): τ_bond = 20 psi (design)
+For a 6-in nominal drilled bond diameter and 20 ft bond length:
+Q_bond = π · 0.5 ft · 20 ft · 20 psi · 144 = 90,478 lb ≈ 90 kips
+The as-drawn 20 ft bond length develops just under 100 kips. Bond length is increased to 24 ft on final anchor
+drawings to produce:
+Q_bond = π · 0.5 · 24 · 20 · 144 = 108,573 lb ≈ 109 kips > 100 kips — OK
+10.5 Overall Anchor Check
+Check
+Demand
+Capacity
+Ratio
+Status
+Strand tension
+100 kips
+140 kips
+0.71
+OK
+Grout-to-ground bond (24 ft)
+100 kips
+109 kips
+0.92
+OK
+Grout-to-strand bond
+100 kips
+140 kips (with 24 ft)
+0.71
+OK
+Lock-off load / GUTS
+75 kips
+234 kips
+0.32
+OK
+Proof test (1.33 × design)
+133 kips
+140 kips
+0.95
+OK
+All anchors shall be proof-tested per PTI DC35.1 to 133% of design load, with allowable creep of 0.04 in over the
+6- to 60-minute log-cycle. Any anchor failing proof shall be replaced or supplemented per FHWA-IF-99-015
+§7.3.

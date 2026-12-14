@@ -1,0 +1,485 @@
+         CLARK COUNTY PUBLIC WORKS — DEVELOPMENT REVIEW
+
+                                      GRADING PERMIT APPLICATION
+
+500 S. Grand Central Parkway, 3rd Floor Las Vegas, NV 89155 Phone: (702) 455-6000
+
+Application Date: 10/03/2026 Application No. (assigned by County): _____________________ Status: IN
+REVIEW — NOT YET ISSUED
+
+
+
+                                      PAGE 1 — APPLICATION FORM
+
+
+1. Project Identification
+
+ Field                        Entry
+
+ Project Name                 Desert Sage Ranch Phase 3
+
+ Phase                        Phase 3 (final phase of three-phase, 140-acre subdivision)
+
+ Tentative Map No.            TM-22-500041
+
+ Improvement Plan No.         IP-26-100288
+
+ Final Map No.                FM-26-100290
+
+ Assessor Parcel Number       APN 177-27-201-001
+
+ Project Address / Location   Rainbow Blvd. & Windmill Ln., Las Vegas, NV 89178
+
+ Legal Description            Portion of Section 27, T. 22 S., R. 60 E., M.D.M., Clark County, Nevada
+
+ Zoning                       R-2 (Enterprise, unincorporated Clark County)
+
+ Section / Township / Range   Sec. 27, T. 22 S., R. 60 E., M.D.M.
+
+
+
+
+2. Owner Information
+
+ Field                        Entry
+
+ Owner / Property Owner of Callaway Land Partners LLC
+ Record
+
+ Address                      8880 W. Sunset Road, Suite 400
+
+ City / State / Zip           Las Vegas, NV 89148
+
+ Phone                        (702) 555-0173
+
+ Owner Representative         Garrett Nokes, Vice President — Land Development
+
+ Email                        g.nokes@callawaylandpartners.com
+
+
+
+
+3. Applicant / Design Engineer (Preparer)
+ Field                             Entry
+
+ Firm                              Sundial Engineering & Survey
+
+ Address                           4720 South Rainbow Boulevard, Suite 210
+
+ City / State / Zip                Las Vegas, NV 89103
+
+ Phone                             (702) 555-0142
+
+ Nevada        Certificate     of NV COA #C-3874
+ Authority
+
+ Contact / Project Manager         Max Braddock
+
+ Direct Line                       (702) 555-0144
+
+ Email                             mbraddock@sundialensv.com
+
+ Sundial Job No.                   2201-03
+
+
+
+
+4. Contractor Information (if known at time of application)
+
+ Field                             Entry
+
+ Grading Contractor                To be identified prior to preconstruction meeting
+
+ Nevada               Contractor's To be provided upon selection
+ License No.
+
+
+
+
+5. Site / Disturbance Data
+
+ Field                             Entry
+
+ Total Site Area                   40 acres
+
+ Total Planned Area of Land 40 acres (matches grading limits shown on C-4 through C-7)
+ Disturbance
+
+ Existing Use                      Vacant, undeveloped desert
+
+ Proposed Use                      60 single-family residential lots (half-acre), streets, HOA common-area park, detention
+                                   basin
+
+ Proposed Number of Lots           60
+
+ Off-Site Improvement Work No — offsite completed under Phase 2 (accepted 03/2025)
+ Included       in    This
+ Application?
+
+
+
+
+6. Earthwork Quantities
+
+Quantities taken from the mass grading exhibit, Sheet C-4 of the improvement plan set (IP-26-100288).
+Volumes reported in-place (bank) cubic yards; balance excludes shrinkage and topsoil salvage stockpiled on
+site.
+ Item                             Volume
+
+ Total Cut                        78,400 cubic yards
+
+ Total Fill                       74,900 cubic yards
+
+ Net (Cut − Fill)                 3,500 cubic yards
+
+ Proposed Off-Haul                3,500 cubic yards
+
+ Proposed Import / Borrow         0 cubic yards
+
+ Topsoil     Salvage           & 6,200 cubic yards
+ Re-Spread (on site)
+
+ Maximum Cut Depth                6.5 ft (detention basin invert)
+
+ Maximum Fill Depth               4.0 ft (Lots 42–47, road prism)
+
+
+
+
+7. Schedule
+
+ Field                            Entry
+
+ Proposed Start Date              12/01/2026 (contingent on permit issuance and improvement plan approval)
+
+ Anticipated        Duration   of 90 calendar days
+ Grading
+
+ Substantial Completion of 03/15/2027
+ Rough Grading
+
+ Wet-Weather             Season Applicant will maintain stabilization BMPs consistent with the SWPPP through the entire
+ Coverage                       grading period
+
+
+
+
+8. Reference to Grading Plans
+
+Grading, drainage, and mass earthwork are shown on the following sheets of the Phase 3 improvement plan set
+(IP-26-100288), prepared by Sundial Engineering & Survey and currently under first-round County plan check:
+
+    • Sheet C-4 — Overall Mass Grading Plan (contours, cut/fill limits, spot elevations at lot corners)
+    • Sheet C-5 — Grading Plan, North Half (Lots 1–30)
+    • Sheet C-6 — Grading Plan, South Half (Lots 31–60)
+    • Sheet C-7 — Grading Details, cross-sections, and pad elevation tabulation
+
+Grading plans are stamped by the engineer of record on the improvement plan set. The set is submitted
+concurrently with this application; issuance of the Grading Permit is requested to follow, or run concurrently with,
+improvement plan approval.
+
+
+
+                     PAGE 2 — PREREQUISITE APPROVALS & PERMITS CHECKLIST
+
+The following checklist identifies the prerequisite approvals, coverages, and reports required in support of a
+Clark County Grading Permit for a subdivision phase disturbing one acre or more. Status is stated as of the date
+of this application.
+A. Land-Use Entitlements
+
+Item       Reference                                                                  Status
+
+Tentati    TM-22-500041 (approved 03/14/2022)                                         [X] ON        FILE    —
+veMap                                                                                 approved             and
+Approv                                                                                unexpired
+al
+
+Zoning Confirmed on tentative map                                                     [X] ON FILE
+Consis
+tency
+(R-2, E
+nterpri
+se)
+
+
+
+
+B. Engineering Plan Approvals
+
+Item       Reference                                                                  Status
+
+Improv IP-26-100288                                                                   [ ] APPROVED [X]
+ement                                                                                 PENDING — under
+Plan A                                                                                first-round     review
+pproval                                                                               (first        submittal
+                                                                                      08/21/2026; first-round
+                                                                                      review in progress)
+
+Master     Regional Flood Control District acceptance letter on file                  [X] ACCEPTED
+Draina
+ge
+Study
+—
+District
+Accept
+ance
+
+Traffic    Submitted with improvement plans                                           [X] SUBMITTED
+Impact
+Statem
+ent
+
+Geotec     Subsurface investigation & pavement recommendations, prepared by project [X] ATTACHED to this
+hnical     geotechnical consultant                                                  application (Appendix
+Report                                                                              A, this package)
+
+
+
+
+C. Environmental Permits & Coverages
+ Item     Reference / Number                                                            Status
+
+ Clark   DCP-2026-0745 — Clark County Department of Environment and Sustainability      [X] ACTIVE — issued
+ County                                                                                 07/15/2026, effective
+ Dust                                                                                   08/01/2026; 40-acre
+ Control                                                                                disturbance     area
+ Permit                                                                                 matches          this
+ (Chapt                                                                                 application
+ er 41
+ CCC /
+ DES)
+
+ NPDE Original 140-acre subdivision authorization NDEP-NVR-2022-1188 on file with the   [ ] TO BE VERIFIED
+ S Cons SWPPP                                                                           against current NDEP
+ truction                                                                               records      prior    to
+ Storm                                                                                  grading;     refer    to
+ water                                                                                  Coverage Statement
+ — cov                                                                                  (Page     3)     for   a
+ erage                                                                                  discussion     of    the
+ under                                                                                  subdivision-level
+ NDEP                                                                                   authorization history
+ Gener
+ al
+ Permit
+ NVR10
+ 0000
+
+ Site-Sp Desert Sage Ranch SWPPP, on site at contractor's field office                  [X] ON FILE
+ ecific S
+ tormwa
+ ter Poll
+ ution P
+ reventi
+ on
+ Plan (S
+ WPPP)
+
+ Perfor  Attached to SWPPP; SWPPP Sec. 5.1-5.9 addressed                                [X] ATTACHED
+ mance
+ Standa
+ rds Co
+ mplian
+ ce Che
+ cklist
+ (LVV C
+ onstruc
+ tion
+ Site
+ BMP G
+ uidanc
+ e Man
+ ual, Se
+ ction
+ 3.2)
+
+
+
+
+D. Utility Coordination
+ Item      Reference                                                                  Status
+
+ Water    Issued 07/22/2026                                                           [X] ON FILE
+ Will-Se
+ rve —
+ Las
+ Vegas
+ Valley
+ Water
+ District
+
+ Sewer On file (see improvement plan submittal)                                       [X]     SUBMITTED
+ Capaci                                                                               WITH IP-26-100288
+ ty Conf
+ irmatio
+ n     —
+ Clark
+ County
+ Water
+ Recla
+ mation
+ District
+
+ Dry       Joint-trench composite prepared and coordinated                            [X] ON FILE
+ Utility
+ Compo
+ site
+ Plan
+
+
+
+
+E. Fire
+
+ Item      Reference                                                                  Status
+
+ Fire    Reviewed with improvement plan set                                           [X] UNDER REVIEW
+ Access                                                                               WITH IP-26-100288
+ & Turn
+ around
+ Review
+ —
+ Clark
+ County
+ Fire De
+ partme
+ nt
+
+
+
+
+             PAGE 3 — STANDARD NOTES, ACKNOWLEDGMENTS & SIGNATURE
+
+
+Standard Notes to Appear on Grading Plans (Section 3.5, LVV Construction Site BMP
+Guidance Manual)
+
+The applicant confirms that the standard notes required by Section 3.5 of the Las Vegas Valley Construction
+Site BMP Guidance Manual — including SWPPP references, contractor's operator statement, NPDES coverage
+statement, and dust control statement — are shown on Sheet C-1 (Cover Sheet, General Notes) of
+improvement plan set IP-26-100288.
+
+
+
+Engineering Calculations Certification (NRS 625.565)
+
+Diversion channels, sediment retention, and the on-site detention basin required engineering calculations. Plans
+and supporting reports have been reviewed and stamped by a Nevada Registered Professional Engineer as
+engineer of record on the improvement plan set (IP-26-100288). Corresponding grading plans (Sheets C-4
+through C-7) bear the same seal block.
+
+
+
+Geotechnical Report — Attached
+
+A geotechnical investigation report, prepared for the Phase 3 site by the project geotechnical consultant, is
+submitted as Appendix A to this package. The report addresses subgrade conditions, pavement section
+recommendations, slope stability at cut/fill transitions, and compaction criteria to be enforced through
+construction observation and testing.
+
+
+
+Coverage Statement — Construction Stormwater
+
+The Desert Sage Ranch subdivision was authorized for construction stormwater discharge under NDEP General
+Permit NVR100000 in 2022 on the basis of a Notice of Intent covering the full 140-acre subdivision (assigned
+project number NDEP-NVR-2022-1188 by the NDEP Bureau of Water Pollution Control). Applicant will verify
+current site-specific coverage status with NDEP prior to commencement of Phase 3 mass grading; the
+Notice-of-Intent / Notice-of-Termination file for the subdivision is on record with the project SWPPP and
+available on request.
+
+
+
+Applicant Acknowledgments
+
+The undersigned, in submitting this application, acknowledges and represents that:
+
+    The information provided on this form and its attachments is true and correct to the best of the applicant's
+    knowledge.
+    Grading work will be performed in accordance with the approved improvement plans (upon issuance), the
+    geotechnical report, the site SWPPP, the Dust Control Permit, and all applicable provisions of the Clark
+    County Code, the Uniform Standard Drawings and Specifications for Public Works Construction (off-site
+    improvements standards where applicable), and NDEP General Permit NVR100000.
+    No clearing, grubbing, or grading will commence prior to issuance of the Grading Permit by Clark County
+    Public Works and holding of a preconstruction meeting with the assigned County construction inspector.
+    Best Management Practices identified in the SWPPP and the Performance Standards Compliance Checklist
+    will be installed prior to any land-disturbing activity and maintained through final stabilization.
+    Any material change to the grading plans, disturbance limits, or the identity of the operator/contractor will be
+    reported to Clark County Public Works and, where applicable, to NDEP.
+
+
+Signature — Applicant / Authorized Agent
+Signed on behalf of the property owner (Callaway Land Partners LLC) by the design engineer of record as
+authorized agent:
+
+ Field                        Entry
+
+ Signature                    /s/ Max Braddock
+
+ Printed Name                 Max Braddock
+
+ Title                        Project Manager
+
+ Firm                         Sundial Engineering & Survey
+
+ Capacity                     Authorized agent for Callaway Land Partners LLC
+
+ Date                         09/28/2026
+
+ Phone                        (702) 555-0144
+
+ Email                        mbraddock@sundialensv.com
+
+
+
+
+                              COUNTY USE ONLY — DO NOT COMPLETE
+
+ Field                        Entry
+
+ Received By                  _____________________
+
+ Date Received                10/03/2026
+
+ Grading Permit No.           _____________________
+
+ Fee Paid                     $ _____________________
+
+ Reviewer Assigned            _____________________
+
+ Preconstruction      Meeting _____________________
+ Date
+
+ Permit Status                IN REVIEW — pending Improvement Plan (IP-26-100288) approval
+
+
+
+
+                            APPENDIX INDEX (attached to this application)
+
+    • Appendix A — Geotechnical Investigation Report, Desert Sage Ranch Phase 3 (attached)
+    • Appendix B — Copy of Dust Control Permit DCP-2026-0745 (Clark County Department of Environment
+    and Sustainability)
+    • Appendix C — NDEP authorization confirmation for project NDEP-NVR-2022-1188 (coverage under
+    NVR100000)
+    • Appendix D — Performance Standards Compliance Checklist (SWPPP Sec. 5.1-5.9)
+    • Appendix E — Reference: Grading sheets C-4 through C-7 of improvement plan set IP-26-100288
+    (submitted concurrently)
+APPENDIX D — PERFORMANCE STANDARDS COMPLIANCE CHECKLIST
+Desert Sage Ranch Phase 3 — Grading Permit Application. Best management practices as set out in the project Stormwater
+Pollution Prevention Plan, Section 5. Item numbering follows the SWPPP sections so the two documents reconcile directly.
+
+ SWPPP Sec.         Best Management Practice                                          Provided         Sheet / Reference
+ 5.1                Perimeter sediment control — silt fence                           Yes              C-4 through C-7, ESC notes
+ 5.2                Stabilized construction entrance                                  Yes              C-4, Windmill Ln. access
+ 5.3                Inlet protection                                                  Yes              C-8, all Line A structures
+ 5.4                Sediment wattles and check structures                             Yes              C-5 through C-7
+ 5.5                Concrete washout                                                  Yes              C-4, staging area
+ 5.6                Good housekeeping, materials and waste management                 Yes              SWPPP Sec. 5.6
+ 5.7                Dust control                                                      Yes              DCP-2026-0745 (Appendix B)
+ 5.8                Interim and final stabilization                                   Yes              SWPPP Sec. 5.8
+ 5.9                BMPs by phase area — summary table                                Yes              SWPPP Sec. 5.9
+
+
+Prepared by Sundial Engineering & Survey on behalf of Callaway Land Partners. This checklist is submitted with the grading permit application
+and is also carried in the project SWPPP file.
+

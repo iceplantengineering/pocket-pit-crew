@@ -1,0 +1,40 @@
+Kelbrook Geotechnical, Inc.
+Report No. KGI-FO-2026-0528
+Field Observation Report — Excavation and Groundwater — Package A
+Page 5
+installation was recorded in the deep-aquifer piezometers.
+The aquifer head re-establishes at El. 738.0 through the engineered fill placed above the clay; the fill does not
+alter the confined head, and the confined head does not respond to the fill load. This is expected behaviour for a
+laterally continuous confined aquifer isolated from the surface loading regime by an intact clay aquitard, and is
+reported here so that the record is complete.
+5.3 Shallow Standpipe Readings
+Shallow standpipe piezometer B-01 (Block A, outside the Block B fill footprint) and B-09 (Block C, outside the
+Block B fill footprint) continued to read within the El. 741.6 to El. 742.4 range through the fill-placement and
+pile-driving windows. Shallow standpipe B-03 (Block A / Block B transition) likewise continued in that range.
+The upper-sand phreatic surface at El. 742.0 outside the Block A dewatered footprint was not measurably
+affected by activity within the Block B fill footprint.
+6. Field Observation Summary
+The following observations are recorded for the observation period 07/2025 through 05/2026:
+1. The Block A basement excavation was opened in summer 2025 and carried to a working subgrade at
+approximately El. 730.0 (one foot below the design underside of the basement mat at El. 731.5). Cut faces
+exposed the upper SP-SM sand from grade to El. 738.0 and the top of the CL clay aquitard below.
+Subgrade condition on the clay was firm and suitable to receive the lean-concrete working mat.
+2. Seepage into the Block A cut face was observed at El. 741.8 to El. 742.2, coincident with the design water
+table El. 742.0 in the upper sand. No seepage was observed emerging from the top of the CL clay at El.
+738.0.
+3. Well-point dewatering per Submittal 31-DW-A drew the upper-sand water level in the Block A perimeter down
+to approximately El. 728, and maintained that level throughout the mat construction window.
+4. Shallow standpipe piezometer readings outside the dewatered footprint remained in the range El. 741.6 to
+El. 742.4, confirming the design water table El. 742.0 per KGI-2024-0417 Rev.2.
+5. Deep piezometer readings within the Block A footprint were unaffected by upper-sand well-point
+dewatering and continued to read El. 737.7 to El. 738.3, confirming the confined character of the deep
+SW-GW aquifer below El. 720.0 and the aquitard behaviour of the intervening CL clay from El. 738.0 to
+El. 720.0.
+6. Engineered fill was placed across the Block B footprint from 10/06/2025 through 11/02/2025 (12 ft in 14
+lifts). Piles were driven from the raised working grade at El. 750.0 between 11/06/2025 and 11/21/2025.
+Deep piezometer readings within the Block B footprint continued to read El. 737.7 to El. 738.3 across the
+fill-placement, pile-driving and subsequent-month intervals, and the aquifer head re-establishes at El.
+738.0 through the engineered fill.
+The observed groundwater regime and the observed geologic profile are consistent with the design values
+reported in KGI-2024-0417 Rev.2, dated 02/14/2025, and remain valid for the balance
+of Package A construction. Monitoring continues.

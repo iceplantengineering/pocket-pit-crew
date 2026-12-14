@@ -1,0 +1,513 @@
+{
+  "units": "U.S. survey feet (LF for pipe, EA for structures, VF for additional manhole depth, CY for excavation, SF/SY for areas), acre-feet for detention storage; U.S. dollars (USD); unit prices to the cent as published, line extensions to the dollar, final bond rounded up to the next $1,000.",
+  "authority": {
+    "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf": "Governing. First Submittal 08/21/2026; Revision 0 with no revision triangles issued; unsigned review set. Sheets C-6, C-8 and C-9 govern Section 2 plan quantities.",
+    "Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx": "Governing. Issued 07/2026 in support of the 08/21/2026 first submittal; governs pipe reach lengths and structure stations for reaches R1-R14.",
+    "Cost Estimates/CC_Unit_Cost_Schedule.pdf": "Governing. Effective 01/01/2026; supersedes the 01/01/2025 schedule; Addendum No. 1 effective 03/01/2026. Governs unit prices, Section 11 allowances, rounding (Section 12.02) and alternate-price procedure (Section 12.04).",
+    "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx": "Baseline being corrected. Estimate Revision 0 - Initial Issue, dated 10/10/2026.",
+    "Reports-Studies/DSR_Master_Drainage_Study.pdf": "Governing for the Phase 3 detention allocation. Revision 1, February 2022, accepted by CCRFCD 02/28/2022; Table 4-1 assigns Phase 3 6.4 acre-feet.",
+    "Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf": "Governing. Approved 03/14/2022. Public Works Condition 8 requires a performance bond in the full amount of the engineer's estimate of probable cost.",
+    "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf": "Binding for the resubmittal but not incorporated in the 08/21/2026 plan quantities. First-round comments dated 10/09/2026; G-4 through G-7 are follow-up items that may affect future quantities.",
+    "Reports-Studies/DSR_Ph3_Detention_Calc_prelim.xlsx": "Ignored. Marked 'PRELIMINARY - internal working file', dated 09/25/2026; gives 8.1 ac-ft required storage, a 2-acre footprint, 5.05-ft total depth and a 66.5-acre composite tributary, which conflict with C-9 and the accepted MDS (6.4 ac-ft). Not a design authority.",
+    "Design-Drafting/Phase 3/DSR_Ph3_QAQC_Checklist.xlsx": "Ignored as design authority. Internal pre-submittal checklist dated 08/18/2026; its Type A/Type B catch-basin detail references conflict with C-8's Type G note.",
+    "Correspondence/Agency/TM-22-500041_DetailedTeamReview_draft_conditions.pdf": "Ignored. Marked 'DRAFT - NOT FINAL - DO NOT CITE.' The approved 03/14/2022 conditions were used instead.",
+    "Tenders-Contracts/DSR_Ph2_SIA_and_Bond.pdf": "Ignored. Prior-phase (Phase 2) agreement and bond; not Section 2 authority; Phase 2 bond amount not used.",
+    "Design-Drafting/Phase 2 As-Builts/DSR_Ph2_AsBuilts.pdf": "Context only. Prior-phase as-builts; the existing 30-inch outfall stub invert of 2,850.75 ft is cited on C-6.",
+    "Design-Drafting/Landscape/DSR_Ph1-2_Landscape_APPROVED_2022.pdf": "Ignored. Prior-phase landscape approval, not Phase 3.",
+    "Health and Safety/DSR_SWPPP_original.pdf": "Ignored. Original document; not Section 2 authority.",
+    "Health and Safety/NOI_and_Authorization_original.pdf": "Ignored. Original document; not Section 2 authority.",
+    "Health and Safety/NOT_NVR100000_Ph1-2.pdf": "Ignored. Phase 1-2 Notice of Termination; not Section 2 authority.",
+    "Health and Safety/NVR100000_General_Permit_current.pdf": "Not Section 2 authority. Current general permit; read for context only.",
+    "Health and Safety/DSR_Ph3_DustControl_Permit.pdf": "Not Section 2 authority. Read for context only.",
+    "Health and Safety/DSR_Ph3_Grading_Permit_Application.pdf": "Not Section 2 authority. Read for context only.",
+    "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf": "Context only. Landscape scope outside Section 2.",
+    "Design-Drafting/Phase 3/DSR_Ph3_DryUtility_Composite.pdf": "Context only. Dry utility scope outside Section 2.",
+    "Design-Drafting/Phase 3/DSR_Ph3_Street_FireAccess_Plan.pdf": "Context only. Street and fire access scope outside Section 2.",
+    "Reports-Studies/DSR_Ph3_Traffic_Impact_Statement.pdf": "Context only. Traffic scope outside Section 2.",
+    "Reports-Studies/DSR_Geotechnical_Report.pdf": "Context only. Geotechnical context; no Section 2 quantity.",
+    "Reports-Studies/DSR_Ph3_Hydrology_Worksheet.xlsx": "Context only. Hydrology supporting the storm drain; quantities are taken from C-8 and the HGL workbook.",
+    "Reports-Studies/DSR_Ph3_Water_Budget.xlsx": "Context only. Landscape/irrigation outside Section 2.",
+    "Reports-Studies/DSR_Irrigation_Demand_Worksheet.xlsx": "Context only. Landscape/irrigation outside Section 2.",
+    "Reference/Title/DSR_Ph3_Preliminary_Title_Report.pdf": "Context only. Title/entitlement; outside Section 2.",
+    "Design-Drafting/Survey/DSR_Ph1-2_FinalMap_recorded_12232024.pdf": "Context only. Recorded prior-phase final map; boundary reference.",
+    "Meeting Notes/DSR_Ph3_Weekly_Meeting_Notes.docx": "Context only. Project record; no Section 2 quantity authority.",
+    "Meeting Notes/DSR_Ph3_PreApp_Meeting_Notes.docx": "Context only. Project record; no Section 2 quantity authority.",
+    "Meeting Notes/DSR_Ph2_Precon_Meeting_Notes.docx": "Context only. Prior-phase record; no Section 2 quantity authority.",
+    "Correspondence/Client/Nokes_redline_and_resubmit.eml": "Context only. Project correspondence; no Section 2 quantity authority.",
+    "Correspondence/Client/Callaway_counsel_turf_exemption.eml": "Context only. Project correspondence; no Section 2 quantity authority.",
+    "Correspondence/Client/Title_officer_map_runway.eml": "Context only. Project correspondence; no Section 2 quantity authority.",
+    "Correspondence/Client/DSR_HOA_park_landscape_letter.pdf": "Context only. HOA landscape letter; outside Section 2."
+  },
+  "checks": [
+    {
+      "claim": "Section 2 subtotal - Estimate Revision 0",
+      "value": "1276934.00",
+      "sources": [
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "Sum of the 13 Section 2 line extensions in the workbook (items 2.04 through 2.99)."
+    },
+    {
+      "claim": "Section 2 line item count - Estimate Revision 0",
+      "value": "13",
+      "sources": [
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "Items 2.04, 2.06, 2.08, 2.30, 2.34, 2.35, 2.39, 2.40, 2.42, 2.44, 2.45, 2.46 and 2.99."
+    },
+    {
+      "claim": "36-inch RCP length - item 2.04",
+      "value": "870",
+      "sources": [
+        "Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx",
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "HGL reaches R1-R4 sum to 869.58 LF; rounded up to 870 LF; matches the carried 870 LF."
+    },
+    {
+      "claim": "48-inch RCP length - item 2.06",
+      "value": "687",
+      "sources": [
+        "Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx",
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "HGL reaches R5-R7 sum to 686.51 LF; rounded up to 687 LF; matches the carried 687 LF."
+    },
+    {
+      "claim": "60-inch RCP length - item 2.08",
+      "value": "1334",
+      "sources": [
+        "Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx",
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "HGL reaches R8-R14 sum to 1,333.56 LF; rounded up to 1,334 LF; matches the carried 1,334 LF."
+    },
+    {
+      "claim": "HGL reach R14 length",
+      "value": "240",
+      "sources": [
+        "Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx",
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf"
+      ],
+      "status": "ok",
+      "note": "R14 (60-inch RCP from S-14 south along Line B to S-15) is 240 LF; the HGL workbook identifies it as the scaled plan-view length from C-6."
+    },
+    {
+      "claim": "30-inch RCP length - new item 2.03",
+      "value": "100",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf",
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "C-9 gives invert 2,851.00 at the headwall and 0.25% slope; C-6 gives existing stub invert 2,850.75; fall 0.25 ft / 0.0025 = 100.0 LF, rounded to 100 LF. Not carried in Revision 0; added at $138.00/LF = $13,800.00."
+    },
+    {
+      "claim": "Storm drain structure count",
+      "value": "14",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf"
+      ],
+      "status": "ok",
+      "note": "C-8 Structure Schedule lists S-1 through S-14."
+    },
+    {
+      "claim": "Storm drain manhole component count - item 2.35 vs item 2.36",
+      "value": "10",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "C-8 Structure Schedule has 10 manhole components (S-1, S-2, S-4, S-6, S-7, S-8, S-10, S-11, S-12, S-14), all 5-ft (60-inch) inside diameter. Revision 0 carried 14 EA of 48-inch manholes. Replace 2.35 with 2.36 (10 EA x $8,750 = $87,500)."
+    },
+    {
+      "claim": "Curb-inlet component count",
+      "value": "9",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "C-8 Structure Schedule shows 9 curb-inlet components (S-2, S-3, S-4, S-5, S-6, S-8, S-9, S-12, S-13), all Type G per the C-8 design notes. Revision 0 carries 12 EA Type A. No Type G schedule item exists; flagged, 12 EA / $58,200.00 retained per the flag rule."
+    },
+    {
+      "claim": "Total manhole depth (rim to invert out)",
+      "value": "115.74",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf"
+      ],
+      "status": "ok",
+      "note": "Manhole-only total: sum of the 10 manhole-component depths from the C-8 Structure Schedule = 115.74 ft. The all-14-structure total is 161.98 ft (including the four curb-inlet-only components S-3, S-5, S-9 and S-13)."
+    },
+    {
+      "claim": "Additional manhole depth over 10 ft - new item 2.38",
+      "value": "22.02",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf"
+      ],
+      "status": "mismatch",
+      "note": "Manhole-only total: 0.71 (S-6) + 1.29 (S-7) + 2.08 (S-8) + 3.49 (S-10) + 4.03 (S-11) + 4.68 (S-12) + 5.74 (S-14) = 22.02 VF. The all-14-structure total is 30.10 VF, which includes the curb-inlet-only S-9 (2.77 VF) and S-13 (5.31 VF). Item 2.38 uses the manhole-only 22.02 VF. Not carried in Revision 0; added at $685/VF = $15,084.00 (unrounded $15,083.70)."
+    },
+    {
+      "claim": "Phase 3 detention storage allocation",
+      "value": "6.40",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Reports-Studies/DSR_Master_Drainage_Study.pdf"
+      ],
+      "status": "ok",
+      "note": "C-9 Storage Summary Table cumulative storage at 100-yr WSEL 2,857.91 is 6.40 ac-ft; average-end-area recomputation gives 6.4015 ac-ft, rounding to 6.40. MDS Rev. 1 Table 4-1 assigns Phase 3 6.4 ac-ft."
+    },
+    {
+      "claim": "Detention basin excavation - item 2.44",
+      "value": "10325.33",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "mismatch",
+      "note": "6.40 ac-ft x 43,560 SF/ac / 27 CF/CY = 10,325.33 CY. Revision 0 carried 10,000 CY; corrected quantity at $9.75/CY = $100,672.00, a change of +$3,172.00."
+    },
+    {
+      "claim": "Item 2.36 extension",
+      "value": "87500.00",
+      "sources": [
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf",
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "10 EA x $8,750.00 = $87,500.00."
+    },
+    {
+      "claim": "Item 2.38 extension",
+      "value": "15083.70",
+      "sources": [
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf",
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "22.02 VF x $685.00 = $15,083.70 unrounded; rounded line extension $15,084.00."
+    },
+    {
+      "claim": "Item 2.44 extension",
+      "value": "100672.00",
+      "sources": [
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf",
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "10,325.33 CY x $9.75 = $100,671.97, rounding to $100,672.00."
+    },
+    {
+      "claim": "Net manhole correction",
+      "value": "12984.00",
+      "sources": [
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "$87,500.00 (2.36) + $15,084.00 (2.38) - $89,600.00 (2.35) = +$12,984.00."
+    },
+    {
+      "claim": "Corrected Section 2 subtotal",
+      "value": "1306890.00",
+      "sources": [
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx",
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "Sum of the 15 corrected line extensions: $13,800 + $149,640 + $177,246 + $496,248 + $58,200 + $7,800 + $87,500 + $15,084 + $69,000 + $10,800 + $43,000 + $100,672 + $28,000 + $47,600 + $2,300 = $1,306,890.00. Unrounded total is $1,306,889.70."
+    },
+    {
+      "claim": "Net Section 2 change",
+      "value": "29956.00",
+      "sources": [
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "+$13,800.00 (2.03) - $2,100.00 (2.35 to 2.36) + $15,084.00 (2.38) + $3,172.00 (2.44) = +$29,956.00."
+    },
+    {
+      "claim": "Revised construction subtotal, Sections 1-8",
+      "value": "4886521.75",
+      "sources": [
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx",
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "$4,856,565.75 original construction subtotal - $1,276,934.00 original Section 2 + $1,306,890.00 corrected Section 2 = $4,886,521.75."
+    },
+    {
+      "claim": "Original construction subtotal, Sections 1-8",
+      "value": "4856565.75",
+      "sources": [
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "Sum of Section 1 through Section 8 subtotals in the Estimate workbook."
+    },
+    {
+      "claim": "Original estimate total before rounding",
+      "value": "5356565.75",
+      "sources": [
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "$4,856,565.75 construction subtotal + $500,000.00 Section 9 allowances = $5,356,565.75."
+    },
+    {
+      "claim": "Revised estimate total",
+      "value": "5386521.75",
+      "sources": [
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx",
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf"
+      ],
+      "status": "ok",
+      "note": "$4,886,521.75 construction subtotal + $500,000.00 Section 9 allowances (Addendum No. 1 Sections 11.05/11.06) = $5,386,521.75."
+    },
+    {
+      "claim": "Revised performance bond",
+      "value": "5387000",
+      "sources": [
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx",
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf",
+        "Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf"
+      ],
+      "status": "ok",
+      "note": "CEILING($5,386,521.75, $1,000) = $5,387,000.00 per Schedule Section 12.02; posted in the full amount of the engineer's estimate per TM-22-500041 Condition 8."
+    },
+    {
+      "claim": "Estimate Revision 0 bond statement",
+      "value": "5357000",
+      "sources": [
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "CEILING($5,356,565.75, $1,000) = $5,357,000.00, agreeing with the Estimate Summary. Superseded by $5,387,000 for surety-broker purposes."
+    },
+    {
+      "claim": "Item 2.45 detention basin outlet structure unit price",
+      "value": "28000.00",
+      "sources": [
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf",
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "Schedule 2.45 is 'Actual, >= $18,000'. The carried $28,000.00 stands under the Actual rule."
+    },
+    {
+      "claim": "Section 9 allowances",
+      "value": "500000.00",
+      "sources": [
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf",
+        "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx"
+      ],
+      "status": "ok",
+      "note": "Agreed lump sums: $350,000 mobilization/demobilization/bonds/insurance plus $150,000 contingency. Addendum No. 1 Sections 11.05 and 11.06; item 11.02 owner-carried and not applied."
+    },
+    {
+      "claim": "Type G curb inlet specification vs published schedule",
+      "value": "no schedule item",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf"
+      ],
+      "status": "mismatch",
+      "note": "C-8 specifies Type G with 8-ft opening per SD-305. Schedule 2.30 is Type A; 2.32 Type B; 2.33 combination inlet. No Type G item. Flagged; 12 EA / $58,200.00 retained."
+    },
+    {
+      "claim": "Grouted riprap D50 = 12 inches vs published schedule",
+      "value": "no schedule item",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf"
+      ],
+      "status": "mismatch",
+      "note": "C-9 specifies grouted riprap D50 = 12 inches at the emergency-spillway apron. Schedule 2.42 is ungrouted D50 = 12 inches at $86/SY; 2.43 is grouted D50 = 18 inches at $128/SY. No exact item. Flagged; 500 SY / $43,000.00 retained."
+    },
+    {
+      "claim": "Access ramp surface section vs schedule item 2.47",
+      "value": "no exact schedule item",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf"
+      ],
+      "status": "mismatch",
+      "note": "C-6/C-9 specify a 15-ft-wide, 6% ramp with 6-inch aggregate base. Schedule 2.47 is 4-inch AC over 6-inch aggregate base. Unpriced; if approved at 2.47, 227.78 SY x $32.00 = $7,288.89, not included."
+    },
+    {
+      "claim": "Vehicle gate type vs schedule item 10.06",
+      "value": "no exact schedule item",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf"
+      ],
+      "status": "mismatch",
+      "note": "C-9 specifies a 12-ft chain-link swing gate with privacy slats. Schedule 10.06 is a 12-ft tubular-steel vehicular gate. Different material/type, and Section 10 is outside Section 2. Unpriced."
+    },
+    {
+      "claim": "Emergency spillway freeboard above 100-yr WSEL",
+      "value": "0.59",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf"
+      ],
+      "status": "mismatch",
+      "note": "Crest 2,858.50 - WSEL 2,857.91 = 0.59 ft. C-9 detail text says 0.71 ft; Basin Notes say 0.60 ft. Arithmetic used; no Section 2 quantity effect."
+    },
+    {
+      "claim": "C-8 Line A total run",
+      "value": "2649.65",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf"
+      ],
+      "status": "mismatch",
+      "note": "Station table gives S-14 at 26+49.65 = 2,649.65 LF; C-8 narrative gives 2,649.67 LF. Station table used; 0.02-ft difference immaterial to pipe quantities."
+    },
+    {
+      "claim": "Pipe cover at Sta. 4+80",
+      "value": "2.6 vs 3.0 ft",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf"
+      ],
+      "status": "mismatch",
+      "note": "C-8 profile note states minimum 4.0-ft clearance; County comment G-5 states approximately 2.6 ft at Sta. 4+80 against a 3.0-ft minimum. Design-review item, not a Section 2 quantity change in this memo."
+    },
+    {
+      "claim": "Corrected Section 2 line item count",
+      "value": "15",
+      "sources": [
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "13 original items minus item 2.35 plus items 2.03, 2.36 and 2.38 = 15 items."
+    },
+    {
+      "claim": "Memo date and addressee",
+      "value": "10/31/2026; Garrett Nokes, Callaway Land Partners",
+      "sources": [
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "Memo dated October 31, 2026 (10/31/2026), addressed to Garrett Nokes, Vice President - Land Development, Callaway Land Partners."
+    },
+    {
+      "claim": "Appendix A component classification - curb inlet only (no manhole)",
+      "value": "4",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "C-8 types S-3, S-5, S-9 and S-13 as 'Curb inlet' only. Appendix A classifies all four as 'Curb inlet'; they are not counted as manhole components and do not contribute to the 10 EA under item 2.36."
+    },
+    {
+      "claim": "Appendix A component classification - curb inlet + manhole",
+      "value": "5",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "S-2, S-4, S-6, S-8 and S-12 are typed 'Curb inlet + junction manhole' in C-8 and are counted as both a curb-inlet component and a manhole component."
+    },
+    {
+      "claim": "Appendix A manhole components",
+      "value": "10",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "5 'Curb inlet + manhole' + 1 'Manhole + headwall' (S-1) + 4 'Manhole' (S-7, S-10, S-11, S-14) = 10 manhole components, consistent with the 10 EA x $8,750.00 basis for item 2.36."
+    },
+    {
+      "claim": "All-structure depth total (14 structures)",
+      "value": "161.98",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf"
+      ],
+      "status": "ok",
+      "note": "Sum of the rim-to-invert-out depths for all 14 structures = 161.98 ft. This is the arithmetic total of the depth column in Tables 6 and 19; the 115.74-ft figure is the manhole-only subtotal."
+    },
+    {
+      "claim": "All-structure additional depth (14 structures)",
+      "value": "30.10",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf"
+      ],
+      "status": "ok",
+      "note": "Sum of max(0, depth - 10.00) for all 14 structures = 30.10 VF. The 22.02-VF figure is the manhole-only subtotal; the difference is S-9 (2.77 VF) + S-13 (5.31 VF) = 8.08 VF."
+    },
+    {
+      "claim": "Curb-inlet-only depth total (4 structures)",
+      "value": "46.24",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf"
+      ],
+      "status": "ok",
+      "note": "S-3 (8.31) + S-5 (9.85) + S-9 (12.77) + S-13 (15.31) = 46.24 ft."
+    },
+    {
+      "claim": "Curb-inlet-only additional depth (4 structures)",
+      "value": "8.08",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf"
+      ],
+      "status": "ok",
+      "note": "S-3 (0.00) + S-5 (0.00) + S-9 (2.77) + S-13 (5.31) = 8.08 VF."
+    },
+    {
+      "claim": "S-1 dual classification (manhole component and headwall)",
+      "value": "1 manhole + 1 headwall",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx"
+      ],
+      "status": "ok",
+      "note": "C-8 types S-1 as '5′ dia. manhole (headwall / cleanout)'; the HGL Junction Losses tab treats S-1 as a 5-ft manhole with an entrance loss. The dual classification is intentional: item 2.36 prices the precast manhole, item 2.40 the cast-in-place headwall/cleanout. It is not a double count of the same work; sensitivities for either single classification are in the memo. The prior open question is resolved."
+    },
+    {
+      "claim": "Sensitivity - Type G exact change",
+      "value": "7504.25",
+      "sources": [
+        "Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf",
+        "Cost Estimates/CC_Unit_Cost_Schedule.pdf",
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "9 EA x $4,850 + 46.43 VF x $475 = $65,704.25 versus $58,200.00 carried = +$7,504.25; indicative Section 2 $1,314,394.25. The memo shows the exact amount."
+    },
+    {
+      "claim": "Sensitivity - Type G plus access ramp",
+      "value": "14793.14",
+      "sources": [
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "+$7,504.25 (Type G) + $7,288.89 (access ramp) = +$14,793.14; indicative Section 2 $1,321,683.14; indicative bond $5,402,000."
+    },
+    {
+      "claim": "Sensitivity - S-1 solely a manhole (remove 1 EA from item 2.40)",
+      "value": "5400.00",
+      "sources": [
+        "Correspondence/Client/Memo_to_Callaway_2026-10-31.docx"
+      ],
+      "status": "ok",
+      "note": "1 EA x $5,400.00 = $5,400.00 reduction; Section 2 $1,301,490.00; construction subtotal $4,881,121.75; total $5,381,121.75; bond $5,382,000."
+    }
+  ],
+  "open_questions": [
+    "Type G curb inlet pricing: the published schedule has no Type G item. Confirm the County's direction or obtain an approved alternate price under Schedule Section 12.04. The 12 EA / $58,200.00 carried amount remains in the subtotal pending resolution.",
+    "Grouted D50 = 12-inch riprap pricing: the published schedule has no exact item. Confirm whether the County will accept an alternate price derived from items 2.42/2.43, or a project-specific price. The 500 SY / $43,000.00 carried amount remains in the subtotal pending resolution.",
+    "Plan features shown but not priced in Section 2 - access ramp (6-inch aggregate base), emergency-spillway ACB (20 ft x 6 ft), 12-ft chain-link vehicle gate with privacy slats, 12-ft maintenance path and S-15 basin inflow structure. Confirm design intent and dimensions before pricing any of them.",
+    "County first-round comments G-4 (emergency spillway freeboard/apron), G-5 (pipe cover at Sta. 4+80), G-6 (inlet capacity) and G-7 (Phase 2 temporary stub tie-in) may change quantities on the resubmittal. Re-verify Section 2 and the bond against the revised plans.",
+    "The C-8 Structure Schedule shows 9 curb-inlet components while Estimate Revision 0 carries 12 EA. Confirm whether three additional inlets are intended or whether the carried quantity should be reduced in a future revision."
+  ]
+}

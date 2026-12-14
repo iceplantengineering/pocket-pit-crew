@@ -1,0 +1,22 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 9
+Depth
+Elev.
+σ_v (psf)
+Ka
+p_a (psf, earth)
+24 ft
+726.0
+2,856
+0.390
+1,114
+The layered check yields 1,114 psf earth-pressure component at subgrade. The blended-profile calculation at 950
+psf is within 15% and is retained as the design value; the layered result is carried into Section 7 as a sensitivity
+envelope. The blended envelope is confirmed to be a reasonable simplification for wall design, with the layered
+case treated in the toe-embedment sizing.
+5.4 Governing Design Value
+Design lateral earth pressure at subgrade El. 726.0: 950 psf
+This is the value at which the sheet-pile section, tieback design, and toe-embedment check are governed in the
+sections that follow.

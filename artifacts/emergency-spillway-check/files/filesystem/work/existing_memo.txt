@@ -1,0 +1,457 @@
+[P0|Normal] SUNDIAL ENGINEERING & SURVEY
+[P1|Normal] 4720 South Rainbow Boulevard, Suite 210  ·  Las Vegas, Nevada 89103  ·  (702) 555-0142  ·  NV COA #C-3874
+[P2|Normal] MEMORANDUM
+[P3|Normal] PROFESSIONAL ENGINEERING REVIEW — FOR SIGNATURE
+[P4|Normal] 
+[P5|Normal] 
+[P6|Heading 1] 1.  Purpose and Bottom Line
+[P7|Normal] This memorandum responds to your request for a professional engineering determination on Dale Yeoman's comment G-4 in the Clark County Public Works first-round plan check letter dated October 9, 2026. The comment concerns the emergency spillway shown on Sheet C-9 of the Phase 3 improvement plans. The memorandum answers three questions: (1) whether G-4 can be answered with the C-9 sheet as submitted on 08/21/2026; (2) whether the spillway as drawn is hydraulically adequate; and (3) whether the revisions needed to close G-4 trigger an amendment to the CCRFCD-accepted Master Drainage Study. It also records what the revised C-9 spillway detail and basin notes must say and where the emergency overflow goes after it leaves the berm.
+[P8|Normal] The bottom-line determinations are summarized in Table 1 and explained in Sections 5 through 9. In summary:
+[P9|List Bullet] G-4 cannot be answered with the 08/21/2026 C-9. The sheet lacks the freeboard dimensioning, the spillway sizing calculation, and the downstream apron details that G-4 expressly requires.
+[P10|List Bullet] The spillway as drawn does not hold up. At the maximum head available before the top of berm (0.70 ft, from the C-9 top-of-berm 2,859.20 ft and crest 2,858.50 ft), the 20.0-ft broad-crested weir (C-6; C-9) passes 35.14 cfs (computed). The Phase 3 design overflow is 88.4 cfs (Master Drainage Study Revision 1, Appendix C-2). The minimum weir length required to pass 88.4 cfs at 0.70 ft head is 50.31 ft (computed); a 60.0-ft weir is adopted for the revised C-9 (capacity 105.42 cfs at 0.70 ft, computed).
+[P11|List Bullet] The G-4 revisions do not trigger an amendment to the accepted Master Drainage Study. The revisions keep the 100-year water surface at 2,857.91 ft (Master Drainage Study Revision 1, Appendix D), the Phase 3 allocation at 6.4 acre-feet (Master Drainage Study Table 4-1; C-9), the tributary basis at 40.0 acres and 42 percent impervious (Master Drainage Study Section 3.3), and the shared outfall cap at 78 cfs (CCRFCD acceptance letter dated 02/28/2022). The emergency spillway crest is 0.59 ft above the 100-year water surface, so the accepted 100-year storage-indication result is unchanged.
+[P12|List Bullet] The overflow leaves the east berm over the spillway crest at 2,858.50 ft (C-9), drops across the apron to natural grade at 2,853.00 ft (C-9), and, per the current note, “spreads to downstream open swale in Common-Area Parcel ‘E’ and exits at Windmill Ln. gutter line.” The current C-9 does not define, size, or establish that swale or its outlet. It is not the shared 30-in RCP outfall at the southwest corner.
+[P13|List Bullet] The 09/25/2026 preliminary detention calculation in Reports-Studies must not be used for the G-4 response. It is marked “PRELIMINARY — internal working file” and changes the accepted basis to 65 percent impervious, 2.42 in of 100-year 6-hour rainfall, a 66.5-acre composite tributary, and 8.1 acre-feet of storage. If adopted, those changes would trigger a Master Drainage Study amendment; they are not part of the G-4 revision.
+[P14|Normal] Table 1 — Bottom-line determinations
+[P15|Normal] 
+[P16|Heading 1] 2.  Authority: Governing Revisions and Documents
+[P17|Normal] 2.1  Governing records
+[P18|Normal] Table 2 identifies each record, its governing revision and date, and its use in this memorandum. The governing revision is the one stated inside the document, not a guess from the filename.
+[P19|Normal] Table 2 — Governing records and revisions
+[P20|Normal] 
+[P21|Normal] 2.2  Documents read but not followed
+[P22|Normal] Table 3 lists documents that were read for context but that are superseded, preliminary, internal, or from another phase. They do not govern this determination.
+[P23|Normal] Table 3 — Documents read but not followed
+[P24|Normal] 
+[P25|Normal] 2.3  Order of precedence
+[P26|Normal] Where the records differ, the following order of precedence applies:
+[P27|Normal] 1.  Final Conditions of Approval for TM-22-500041 dated 03/14/2022 (entitlement conditions, including Conditions 2 and 3).
+[P28|Normal] 2.  CCRFCD acceptance letter dated 02/28/2022 and the accepted Master Drainage Study, Revision 1 dated February 2022 (drainage basis and amendment triggers).
+[P29|Normal] 3.  Clark County Public Works Phase 3 first-round comment letter dated 10/09/2026 (current binding review requirements, including G-4).
+[P30|Normal] 4.  Phase 3 Improvement Plans C-1 through C-9, first submittal dated 08/21/2026 (the design as drawn).
+[P31|Normal] 5.  Phase 3 supporting calculations: Hydrology Worksheet and Storm Drain HGL workbook, both dated 07/2026 (supporting only).
+[P32|Normal] 6.  Internal QA/QC checklist dated 08/18/2026, resubmittal tracker dated 10/31/2026, and transmittal clearance log opened 08/21/2026 (internal process records, not technical or agency authority).
+[P33|Normal] 7.  Phase 2 comments and response matrix dated 09/28/2022 and 11/07/2022 (precedent only; not current requirements).
+[P34|Normal] 8.  Draft Detailed Team Review conditions dated 02/17/2022, preliminary detention calculation dated 09/25/2026, and meeting notes (not to be followed for design or approval).
+[P35|Heading 1] 3.  Conventions, Units, and Definitions
+[P36|Normal] Table 4 records the units, datum, coordinate system, scales, legends, and definitions used in the record set. Key points are:
+[P37|List Bullet] All dimensions are U.S. Survey Feet and decimal parts (C-1 General Notes).
+[P38|List Bullet] Elevations are NAVD 88, established by GPS observation to Clark County vertical control station “SEC-27-1” at the South Quarter Corner of Section 27, elevation 2,852.14 ft (C-1).
+[P39|List Bullet] The horizontal coordinate system is Nevada State Plane, East Zone (NAD 83/94, HARN), ground-to-grid combined factor 1.00006428 (C-1).
+[P40|List Bullet] Flows are in cubic feet per second (cfs); storage in acre-feet (ac-ft); rainfall in inches (in); pipe diameters in inches (in); slopes in percent (%); velocities in feet per second (fps).
+[P41|List Bullet] Freeboard is defined as the vertical difference between the top of berm and the design water surface (C-9 Basin Notes; Phase 2 comment G-3 uses “above the design HGL”).
+[P42|List Bullet] The design HGL and the 100-year water surface are 2,857.91 ft NAVD 88 (Master Drainage Study Appendix D; C-9; Storm Drain HGL workbook).
+[P43|List Bullet] Weir “length” is measured along the berm; weir “width” is measured in the direction of flow (C-9 Detail — Emergency Spillway).
+[P44|List Bullet] The improvement plan PDF is text-searchable. All dimensional values used in this memorandum were read from the text layer and cross-checked against the tables and against the arithmetic relationships among the stated elevations. No OCR-derived value was relied on.
+[P45|Normal] Table 4 — Units, datum, scales, and definitions
+[P46|Normal] 
+[P47|Heading 1] 4.  Requirements That Constrain the Work
+[P48|Normal] Table 5 lists the requirements, their sources, and their application to G-4. The key constraints are:
+[P49|List Bullet] G-4 is binding and must be resolved before plan approval. It requires freeboard dimensioning, sizing calculations, a spillway section, and erosion protection consistent with the RFCD Hydrologic Criteria and Drainage Design Manual (CC-PW letter dated 10/09/2026).
+[P50|List Bullet] Conditions of Approval 2 and 3 require the Phase 3 drainage design to conform to the accepted district study and require drainage easements to be granted by the final map (Conditions of Approval dated 03/14/2022).
+[P51|List Bullet] The FCD acceptance letter requires a formal amendment for any change to the accepted detention allocations, outfall allowance, or tributary area assumptions, including any revision of phase tributary area, impervious cover, hydrologic methodology, storage-indication input, phase boundary, detention basin location, or shared outfall discharge cap (FCD letter dated 02/28/2022).
+[P52|List Bullet] Master Drainage Study Sections 4.4 and 7.3 fix the Phase 3 allocation at 6.4 acre-feet and require an amendment for any departure (Master Drainage Study Revision 1 dated February 2022).
+[P53|List Bullet] C-1 General Notes 2 and 3 require all storm drainage design to conform to the accepted Master Drainage Study and adopt the 100-year 6-hour storm (2.38 in) for storm drain sizing and the 100-year 24-hour storm (3.18 in) for detention storage.
+[P54|List Bullet] C-6 requires riprap protection at the emergency spillway discharge point per Clark County Standard Drawing SD-402.
+[P55|List Bullet] Phase 2 comment G-3 established the County’s expectation that freeboard be a minimum of 1.0 ft above the design HGL and be dimensioned (CC-PW Phase 2 comments dated 09/28/2022). That requirement is consistent with the Phase 3 C-9 Basin Notes and is applied here by analogy.
+[P56|List Bullet] The CC&Rs require the HOA to own and maintain the detention facility, outlet control, spillway, access ramp, and maintenance path (CC&Rs recorded 12/23/2024).
+[P57|Normal] Documents incorporated by reference: the RFCD Hydrologic Criteria and Drainage Design Manual (edition applicable at the time of Master Drainage Study preparation), Clark County Uniform Standard Drawings (including SD-402), the Clark County Area Uniform Standard Specifications for Public Works Construction (Off-Site Improvements), Clark County Code Title 30, NRS 278.360 (presentation-deadline context), and the recorded CC&Rs for Desert Sage Ranch (Instrument No. 20241223-0004422).
+[P58|Normal] Exclusions and limits: This memorandum addresses G-4 only, together with the directly related G-3 basin summary block and the cross-sheet C-6 spillway callout. It does not address G-1, G-2, G-5 through G-8, the landscape, fire access, utilities, or mapping comments except where they affect the spillway record. It is not a revised construction document, a hydraulic model certification, a geotechnical evaluation, or an agency approval. It does not authorize construction.
+[P59|Normal] Table 5 — Requirements and application to G-4
+[P60|Normal] 
+[P61|Heading 1] 5.  Findings: Adequacy of the Current C-9 for G-4
+[P62|Normal] 5.1  The governing G-4 is the Phase 3 comment, not the Phase 2 comment
+[P63|Normal] The comment that matches the description in your request is G-4 in the Phase 3 first-round letter dated 10/09/2026: “The emergency spillway shown on Sheet C-9 lacks freeboard dimensioning and downstream apron details. Provide sizing calculations, spillway section, and erosion protection consistent with the RFCD Hydrologic Criteria and Drainage Design Manual.”
+[P64|Normal] The Phase 2 letter dated 09/28/2022 also has a G-4, but it is a different comment: “Sheet C-3: Add cross-lot drainage arrows on Lots 22–31 where finish-floor differentials exceed 2.5 ft. Provide swale sections at typical locations and reference the swale detail on Sheet C-8.” That Phase 2 G-4 was resolved in the second-round dispositions dated 11/07/2022. It does not apply to Sheet C-9 or to the Phase 3 spillway. The Phase 2 comments are relevant only as precedent: G-2 required reconciliation of the basin outlet detail with the drainage study, and G-3 required freeboard of at least 1.0 ft above the design HGL, dimensioned.
+[P65|Normal] 5.2  Freeboard: the value is compliant, but it is not dimensioned
+[P66|List Bullet] The 100-year water surface is 2,857.91 ft NAVD 88 (Master Drainage Study Appendix D; C-9; Storm Drain HGL workbook).
+[P67|List Bullet] The top of berm is 2,859.20 ft NAVD 88 (C-6; C-9 Section A-A′ and Basin Notes).
+[P68|List Bullet] Freeboard is 2,859.20 − 2,857.91 = 1.29 ft. This exceeds the 1.0-ft minimum stated in the Phase 2 G-3 precedent and in the C-9 Basin Notes.
+[P69|List Bullet] The spillway crest is 2,858.50 ft NAVD 88 (C-9 Detail — Emergency Spillway). The crest is 2,858.50 − 2,857.91 = 0.59 ft above the 100-year water surface, and 2,859.20 − 2,858.50 = 0.70 ft below the top of berm.
+[P70|List Bullet] The C-9 Detail callout says the crest is “0.71′ above 100-year water surface.” That is wrong. The Basin Notes say “0.60′ above.” That is a rounded value; the exact arithmetic value is 0.59 ft. The revised C-9 must use 0.59 ft and show the dimension.
+[P71|List Bullet] The C-9 Section A-A′ shows the top of berm and the 100-year water surface as elevations, but it does not dimension the 1.29-ft vertical distance between them. G-4 expressly requires freeboard dimensioning. The note alone does not satisfy G-4.
+[P72|Normal] 5.3  Spillway sizing: the 20-ft weir is undersized
+[P73|Normal] The calculation is summarized in Table A-1 and shown in detail in Attachment A. Key results are:
+[P74|List Bullet] Design overflow: 88.4 cfs, the combined Phase 3 peak inflow at the shared basin under the 100-year storm (Master Drainage Study Revision 1, Appendix C-2; Phase 3 Hydrology Worksheet, Peak Flows tab). This is the only accepted numeric peak inflow on the record. The C-9 note’s “storm exceeding 100-year, 24-hour input” gives no flow value.
+[P75|List Bullet] Broad-crested weir equation: Q = Cb × L × H^(3/2), with Cb = 3.0 in U.S. customary units (standard broad-crested weir coefficient).
+[P76|List Bullet] Maximum head before overtopping: H = 2,859.20 − 2,858.50 = 0.70 ft.
+[P77|List Bullet] Existing weir length: L = 20.0 ft (C-6; C-9 Detail — Emergency Spillway).
+[P78|List Bullet] Existing capacity: Q = 3.0 × 20.0 ft × (0.70 ft)^1.5 = 3.0 × 20.0 × 0.5856620186 = 35.1397 cfs. This is 39.7508 percent of the 88.4 cfs design overflow.
+[P79|List Bullet] Minimum required length at H = 0.70 ft: L_req = 88.4 cfs ÷ (3.0 × 0.5856620186) = 50.3134 ft.
+[P80|List Bullet] Proposed length: 60.0 ft. Capacity at H = 0.70 ft: Q = 3.0 × 60.0 × 0.5856620186 = 105.4192 cfs, which exceeds 88.4 cfs by 17.0192 cfs (19.2524 percent).
+[P81|List Bullet] At Q = 88.4 cfs with L = 60.0 ft, the head is H = (88.4 ÷ (3.0 × 60.0))^(2/3) = 0.622472 ft, giving a water surface of 2,858.50 + 0.622472 = 2,859.1225 ft. That is 0.0775 ft below the top of berm at 2,859.20 ft.
+[P82|List Bullet] Even on the lowest flow shown at the crest in the record, 41.5 cfs (Master Drainage Study Appendix D-2, principal-outlet outflow at 2,858.50 ft), the required weir length is 41.5 ÷ (3.0 × 0.5856620186) = 23.6216 ft, and the 20.0-ft weir’s 35.1397 cfs is still short. The conclusion that the 20-ft weir is undersized does not depend on which of the two record flows is used.
+[P83|List Bullet] Sensitivity: Using Cb = 3.33 (upper bound, sharp-crested) gives Q₂₀ = 39.0122 cfs and L_req = 45.3053 ft; the 20-ft weir still fails, and a 60-ft weir still passes. The conclusion is not sensitive to the coefficient.
+[P84|Normal] Note: a 50.31-ft weir would pass 88.4 cfs exactly at the top of berm (zero residual depth); the 60.0-ft length provides 0.0775 ft of residual depth at the design overflow. The 60.0-ft length is therefore adopted, not merely the theoretical minimum.
+[P85|Normal] Conclusion: The 20.0-ft emergency spillway as drawn does not hold up. It cannot pass the Phase 3 design overflow at the maximum head available before the top of berm. The revised C-9 must use a weir length of not less than 50.31 ft; 60.0 ft is adopted and fits within the 195-ft east berm shown on C-6.
+[P86|Normal] 5.4  Apron: the current one-line callout is not a detail
+[P87|Normal] C-9 currently says: “Downstream apron: 15′ × 20′ grouted rip-rap, D50 = 12″, extending from weir toe to natural grade beyond the berm at elevation 2,853.00′.” That is a single callout, not a detail. It does not give:
+[P88|List Bullet] a plan or section;
+[P89|List Bullet] apron thickness;
+[P90|List Bullet] geotextile filter fabric requirements;
+[P91|List Bullet] toe embedment or cutoff;
+[P92|List Bullet] riprap gradation or grout mix;
+[P93|List Bullet] side slopes or flare;
+[P94|List Bullet] the hydraulic basis (unit discharge, toe velocity, Froude number, hydraulic jump, or riprap stability);
+[P95|List Bullet] the transition to the downstream swale.
+[P96|Normal] The preliminary calculation in Attachment A estimates the ideal toe velocity at 19.98 fps for a total energy head of 6.20 ft (0.70 ft head over the crest plus 5.50 ft drop from crest 2,858.50 ft to apron toe 2,853.00 ft). At a 60-ft weir, the unit discharge is 1.7570 cfs/ft at maximum head; the depth at the toe is about 0.0879 ft, the Froude number is about 11.88, the conjugate depth is about 1.433 ft, and the estimated hydraulic jump length is about 9.89 ft, which is less than the 15-ft apron length. That means a 15-ft-long apron can contain the jump, but the riprap must be stable at about 19.98 fps. A 12-in D50 grouted riprap may be adequate only if the grout and thickness are designed for that velocity; the current callout provides no such basis. The apron width must match the 60-ft weir length; the current 15′ × 20′ apron does not.
+[P97|Normal] Conclusion: The current apron is not a G-4-compliant detail. The revised C-9 must show a 60-ft-wide × 15-ft-long apron with a section, thickness, geotextile, toe embedment, riprap gradation, and a velocity/riprap stability calculation, and must transition to the overflow swale. It must reference Clark County Standard Drawing SD-402, as C-6 already requires.
+[P98|Normal] 5.5  The QA/QC checklist and transmittal log do not close G-4
+[P99|List Bullet] QA/QC Checklist item 27 says only “Weir crest details — emergency spillway: Detail present; crest elevation matches basin section.” It does not check freeboard dimensioning, sizing, or apron adequacy. It also did not catch the 0.71-ft vs 0.60-ft mismatch.
+[P100|List Bullet] QA/QC Checklist item 29 says “Basin outlet swale section — C-9 → Section B-B/C-9 — Section present.” But C-9’s Section B-B is titled “Transverse (North-South), Through Basin Midpoint,” not an outlet swale section. There is no outlet swale section on C-9.
+[P101|List Bullet] The QA/QC checklist’s statement “No open items in Tab 3” is an internal pre-submittal conclusion. It is not an agency determination and does not override the County’s G-4 comment.
+[P102|List Bullet] The Transmittal and Agency Clearance Log’s “CLEARED” status for the Storm Sewer row means the package was assembled, internally QC-checked, and released to the agency (log legend). It does not mean the County approved C-9. The only agency action on C-9 on the record is the 10/09/2026 comment letter, which keeps G-4 open.
+[P103|Normal] Conclusion: Neither the QA/QC checklist nor the transmittal log can be used to answer G-4. G-4 must be answered by a revised C-9 with the required engineering content.
+[P104|Normal] 5.6  Answer to the first question
+[P105|Normal] No. G-4 cannot be answered with what is on Sheet C-9 today. The 08/21/2026 C-9 does not contain freeboard dimensioning, spillway sizing calculations, or downstream apron details. The spillway as drawn is also hydraulically undersized. A revised C-9 is required.
+[P106|Heading 1] 6.  Conflict Register
+[P107|Normal] Table 6 records every material disagreement among the records. For each, both values and both sources are stated, and the governing value or record is identified. The most important conflicts are summarized below the table.
+[P108|Normal] Most important conflicts:
+[P109|List Bullet] The Phase 2 G-4 and the Phase 3 G-4 are different comments. The Phase 3 G-4 governs the C-9 spillway; the Phase 2 G-4 was a cross-lot drainage comment on Sheet C-3 and was resolved in 2022.
+[P110|List Bullet] C-9 states the spillway crest as 0.71 ft above the 100-year water surface in the detail and 0.60 ft in the Basin Notes. The exact value is 0.59 ft (2,858.50 − 2,857.91), which governs.
+[P111|List Bullet] C-9 does not state a design overflow. The accepted numeric value is 88.4 cfs (Master Drainage Study Appendix C-2), which governs over the nonspecific “storm exceeding 100-year, 24-hour input” note.
+[P112|List Bullet] The preliminary detention calculation uses 65 percent impervious, 2.42 in, 66.5 acres, and 8.1 acre-feet. The accepted Master Drainage Study uses 42 percent, 2.38 in, 40.0 acres, and 6.4 acre-feet. The Master Drainage Study governs; the preliminary calculation is not to be followed.
+[P113|List Bullet] The Storm Drain HGL workbook calls 2,858.50 ft “the highest water surface the basin can physically hold.” The actual physical limit is the top of berm at 2,859.20 ft. The C-9 geometry governs.
+[P114|List Bullet] The QA/QC checklist calls Section B-B an outlet swale section. C-9 calls it the transverse basin section. C-9 governs, and no outlet swale section exists.
+[P115|List Bullet] The transmittal log’s “CLEARED” status is not an approval. The County’s 10/09/2026 G-4 comment governs.
+[P116|Normal] Table 6 — Conflict register
+[P117|Normal] 
+[P118|Heading 1] 7.  Where the Overflow Ends Up
+[P119|Normal] The emergency spillway is on the east berm of the Phase 3 detention basin in Common-Area Parcel “E” (C-6). The current C-9 describes the path in a single note:
+[P120|Normal] “Design overflow discharge (routing check under storm exceeding 100-year, 24-hour input): flow spreads to downstream open swale in Common-Area Parcel ‘E’ and exits at Windmill Ln. gutter line.”
+[P121|Normal] Tracing that path against the record:
+[P122|Normal] 1.  The overflow crests the broad-crested weir at 2,858.50 ft NAVD 88 (C-9).
+[P123|Normal] 2.  It drops over the weir and the 6-ft-wide crest to the downstream apron. The apron toe is at natural grade, elevation 2,853.00 ft NAVD 88 (C-9).
+[P124|Normal] 3.  Beyond the apron, the C-9 note says the flow spreads to an “open swale” in Parcel E and exits at the Windmill Lane gutter line.
+[P125|Normal] 4.  The final map (FM-26-100290, sheet 4) shows Parcel E as 2.04 acres, HOA-maintained. It does not show a spillway overflow swale or a drainage easement for the overflow path. The only drainage easement on the final map is a 15-ft drainage easement on the west line of Parcel D (the park), which is unrelated.
+[P126|Normal] 5.  C-6 requires riprap protection at the emergency spillway discharge point per Clark County Standard Drawing SD-402, but it does not show a swale section, alignment, or outlet.
+[P127|Normal] 6.  The shared 30-in RCP outfall at the southwest corner is a separate system. It receives the basin’s 30-in outlet pipe (invert 2,851.00 ft at the basin, 2,850.75 ft at the existing stub) and discharges to the CCRFCD regional facility under the 78 cfs cap (C-9; Master Drainage Study Section 5). The emergency spillway does not connect to that outfall.
+[P128|Normal] Determination: Once the overflow leaves the east berm, the only defined endpoint on the record is the Windmill Lane gutter line. The path from the apron toe to that gutter line is not defined, sized, or legally established. The revised C-9 must show a continuous overflow swale from the apron toe to the Windmill Lane gutter line (or another approved outlet), with a plan, section, capacity calculation, lining/erosion protection, and the necessary drainage easement or outlet agreement. Until that is shown, the overflow disposition is incomplete and G-4 cannot be closed.
+[P129|Normal] Related record note: The Phase 2 offsite acceptance dated 03/17/2025 accepted an offsite storm drain trunk connection (Item OS-3). That existing system may be a possible receiver, but no connection from the Phase 3 spillway overflow to it is shown on the Phase 3 plans. The revised C-9 must identify the actual receiving system and show the connection or obtain written County acceptance of the overland discharge to the gutter.
+[P130|Heading 1] 8.  Master Drainage Study Amendment Determination
+[P131|Normal] 8.1  The rule
+[P132|Normal] The CCRFCD acceptance letter dated 02/28/2022 states that changes to the accepted detention allocations, outfall allowance, or tributary area assumptions require a formal amendment and district re-review prior to construction plan approval. It expressly includes “any proposed revision of phase tributary area, impervious cover assumption, hydrologic methodology, storage-indication input, phase boundary, detention basin location, or shared outfall discharge cap.” Master Drainage Study Sections 4.4 and 7.3 impose the same requirement for changes to the Table 4-1 allocations, the Section 5 outfall allowance, or the Sections 3 and 6 tributary breakdown and phase boundaries.
+[P133|Normal] 8.2  Application to the G-4 revisions
+[P134|Normal] The G-4 revisions described in this memorandum:
+[P135|List Bullet] keep the spillway crest at 2,858.50 ft NAVD 88 and the top of berm at 2,859.20 ft NAVD 88;
+[P136|List Bullet] keep the 100-year water surface at 2,857.91 ft NAVD 88;
+[P137|List Bullet] keep the basin contours and the C-9 Storage Summary unchanged at 6.40 acre-feet at 2,857.91 ft (7.12 acre-feet at the spillway crest; 8.02 acre-feet at the top of berm);
+[P138|List Bullet] keep the Phase 3 tributary area at 40.0 acres and the impervious cover at 42 percent;
+[P139|List Bullet] keep the shared outfall cap at 78 cfs and do not change the shared outfall location or the 30-in RCP outlet;
+[P140|List Bullet] change only the emergency spillway weir length above the 100-year water surface, from 20.0 ft to 60.0 ft, and add the apron and overflow swale details.
+[P141|Normal] The 100-year, 24-hour storage-indication routing terminates at 2,857.91 ft, which is 0.59 ft below the emergency spillway crest. The accepted 100-year stage-storage-discharge basis is therefore unchanged. The emergency spillway is an above-100-year safety feature, not part of the 100-year attenuation result. Lengthening it does not change the accepted 6.4 acre-feet allocation, the 78 cfs outfall cap, the tributary area, the impervious assumption, the hydrologic methodology, the phase boundary, or the basin location.
+[P142|Normal] The accepted Master Drainage Study does not tabulate an emergency spillway length or spillway capacity. It identifies the crest elevation (2,858.50 ft) and shows a principal-outlet discharge of 41.5 cfs at that stage (Appendix D-2). The weir length is a detail design parameter, not an accepted Master Drainage Study parameter. Changing it is therefore not a change to an accepted allocation or allowance.
+[P143|Normal] 8.3  Determination
+[P144|Normal] No amendment to the accepted Master Drainage Study is required for the G-4 spillway revisions described in this memorandum. The resubmittal should include a one-page “no-change” reconciliation table for RFCD showing:
+[P145|List Bullet] required Phase 3 allocation 6.4 acre-feet versus provided 6.40 acre-feet at 2,857.91 ft;
+[P146|List Bullet] 100-year water surface 2,857.91 ft;
+[P147|List Bullet] Phase 3 tributary area 40.0 acres and impervious cover 42 percent;
+[P148|List Bullet] shared outfall cap 78 cfs;
+[P149|List Bullet] emergency spillway crest 2,858.50 ft, 0.59 ft above the 100-year water surface;
+[P150|List Bullet] statement that the spillway revision is above the 100-year water surface and does not change the accepted stage-storage-discharge basis.
+[P151|Normal] This is consistent with Outstanding Item 8 in the 10/31/2026 Resubmittal Tracker (“RFCD confirmation of no changes to accepted Phase 3 detention allocation”). RFCD should confirm in writing before the resubmittal is transmitted.
+[P152|Normal] 8.4  What would trigger an amendment
+[P153|Normal] For completeness and to keep the record boundary clear: an amendment would be required if the final spillway design changed any accepted parameter, including:
+[P154|List Bullet] lowering the spillway crest below 2,857.91 ft or otherwise causing the emergency spillway to operate during the 100-year storm;
+[P155|List Bullet] changing the top of berm, the basin contours, or the 100-year water surface;
+[P156|List Bullet] changing the Phase 3 tributary area, impervious cover, or hydrologic methodology;
+[P157|List Bullet] changing the detention allocation from 6.4 acre-feet or the shared outfall cap from 78 cfs;
+[P158|List Bullet] moving the basin or changing the phase boundary.
+[P159|Normal] None of those changes is proposed. The 60.0-ft weir fits within the 195-ft east berm shown on C-6, so no basin geometry change is needed.
+[P160|Normal] 8.5  The preliminary detention calculation is not part of this determination
+[P161|Normal] The DSR_Ph3_Detention_Calc_prelim.xlsx workbook dated 09/25/2026 is marked “PRELIMINARY — internal working file.” It uses:
+[P162|List Bullet] 65 percent impervious cover (versus 42 percent in the accepted Master Drainage Study);
+[P163|List Bullet] 2.42 in of 100-year 6-hour rainfall (versus 2.38 in in the accepted Master Drainage Study);
+[P164|List Bullet] a 66.5-acre composite tributary (40.0 acres onsite plus 26.5 acres offsite) (versus 40.0 acres for Phase 3 in the accepted Master Drainage Study; the Master Drainage Study assigns the 38-acre offsite tributary to Phase 1, not Phase 3);
+[P165|List Bullet] 8.1 acre-feet of required storage (versus 6.4 acre-feet in the accepted Master Drainage Study).
+[P166|Normal] If those changes were adopted, they would change the impervious cover assumption and the storage-indication input and would require an amendment under the FCD letter. They are not adopted. The G-4 response must stay on the accepted Master Drainage Study Revision 1 basis. The preliminary workbook should be retained as an internal working file only and should not be transmitted to the County or RFCD as a basis for C-9.
+[P167|Heading 1] 9.  Required Content of the Revised C-9
+[P168|Normal] 9.1  Emergency Spillway Detail (Detail 4/C-9)
+[P169|Normal] The revised detail must contain the following, at minimum:
+[P170|List Bullet] Plan view: 60.0-ft weir length along the east berm; 6.0-ft weir width in the direction of flow; 60-ft-wide apron; side flares or wingwalls.
+[P171|List Bullet] Section through the weir: crest elevation 2,858.50 ft; top of berm 2,859.20 ft; 100-year water surface 2,857.91 ft; maximum head 0.70 ft; crest offset 0.59 ft; freeboard 1.29 ft; all dimensioned.
+[P172|List Bullet] Weir surface: 12-in × 18-in articulated concrete block over geotextile filter fabric; show thickness, anchorage, and cutoff.
+[P173|List Bullet] Sizing calculation block: Q = Cb × L × H^(3/2); Cb = 3.0; L = 60.0 ft; H = 0.70 ft; Q = 105.42 cfs; design overflow 88.4 cfs; check Q ≥ 88.4 cfs; at Q = 88.4 cfs, H = 0.622 ft and water surface = 2,859.12 ft, 0.08 ft below top of berm.
+[P174|List Bullet] Apron: 60 ft wide × 15 ft long; 18-in grouted riprap, D50 = 12 in, over geotextile filter fabric; toe embedded 2 ft below natural grade at 2,853.00 ft; side slopes 2H:1V; show plan, section, thickness, and edge treatment.
+[P175|List Bullet] Erosion protection: reference Clark County Standard Drawing SD-402; show riprap at the outlet and the transition to the overflow swale.
+[P176|List Bullet] Hydraulic note: toe velocity 19.98 fps; y₁ = 0.0879 ft; Fr₁ = 11.88; y₂ = 1.433 ft; estimated jump length 9.89 ft < 15 ft; riprap stability verified for 19.98 fps.
+[P177|List Bullet] Downstream: show the overflow swale plan and section from the apron toe to the Windmill Lane gutter line; minimum 12-ft bottom width, 3H:1V side slopes, 2.0-ft depth, capacity ≥ 88.4 cfs at the actual longitudinal slope; lining/riprap as required; show the outlet and any drainage easement.
+[P178|List Bullet] Record note: “Emergency spillway crest 2,858.50 ft and top of berm 2,859.20 ft are unchanged from the accepted Master Drainage Study, Revision 1 dated February 2022. The 100-year water surface remains 2,857.91 ft and the Phase 3 allocation remains 6.4 acre-feet. No Master Drainage Study amendment is required for this detail.”
+[P179|Normal] 9.2  Basin Notes (C-9)
+[P180|Normal] The revised Basin Notes must state:
+[P181|List Bullet] “Detention basin is sized to store the Phase 3 allocation of 6.4 acre-feet between basin bottom (elev. 2,851.00 ft) and 100-year water surface (elev. 2,857.91 ft), as tabulated in the Storage Summary Table. Required: 6.4 acre-feet. Provided: 6.40 acre-feet.”
+[P182|List Bullet] “Basin allocation is keyed to the accepted Master Drainage Study — Desert Sage Ranch (140 acres), Table 4-1, Revision 1 dated February 2022, accepted by the Clark County Regional Flood Control District on 02/28/2022.”
+[P183|List Bullet] “Freeboard between the 100-year water surface (2,857.91 ft) and the top of berm (2,859.20 ft) is 1.29 ft, exceeding the CCRFCD minimum freeboard requirement of 1.0 ft. The 1.29-ft dimension is shown on Section A-A′.”
+[P184|List Bullet] “Emergency spillway crest is at elev. 2,858.50 ft, 0.59 ft above the 100-year water surface and 0.70 ft below the top of berm. The 0.71-ft and 0.60-ft offsets on the current sheet are incorrect and are replaced by 0.59 ft.”
+[P185|List Bullet] “The emergency spillway is a 60.0-ft-long broad-crested weir. Its capacity at the maximum head of 0.70 ft is 105.42 cfs, which exceeds the Phase 3 design overflow of 88.4 cfs (Master Drainage Study Revision 1, Appendix C-2). At 88.4 cfs, the water surface is 2,859.12 ft, 0.08 ft below the top of berm.”
+[P186|List Bullet] “The downstream apron is 60 ft wide × 15 ft long, 18-in grouted riprap with D50 = 12 in over geotextile filter fabric, toe at elev. 2,853.00 ft, as shown on Detail 4/C-9 and Clark County Standard Drawing SD-402.”
+[P187|List Bullet] “Overflow from the emergency spillway discharges over the east berm, through the Parcel E overflow swale, to the Windmill Lane gutter line as shown on C-6/C-9. The emergency spillway is not connected to the shared 30-in RCP outfall.”
+[P188|List Bullet] “The basin, emergency spillway, outlet control structure, access ramp, gate, and maintenance path shall be owned and maintained by the Desert Sage Ranch Community Association.”
+[P189|List Bullet] “No standing water within 72 hours of a design event.”
+[P190|List Bullet] “The outlet control orifice is sized to attenuate the Phase 3 inflow such that the shared outfall discharge for the fully developed 140-acre site remains at or below Q100 = 78 cfs, per the Master Drainage Study.”
+[P191|List Bullet] “The emergency spillway crest and top of berm are unchanged from the accepted Master Drainage Study. The 100-year water surface remains 2,857.91 ft and the Phase 3 allocation remains 6.4 acre-feet. No Master Drainage Study amendment is required for this revision.”
+[P192|Normal] 9.3  Other C-9 and cross-sheet corrections in the same revision
+[P193|List Bullet] C-6 plan callout: change “20′ wide broad-crested weir” to “60-ft-long broad-crested weir; see Detail 4/C-9.”
+[P194|List Bullet] C-9 Storage Summary Table: change the 7.12 acre-feet label from “(freeboard reserve)” to “(emergency storage to spillway crest)”; the freeboard storage from the 100-year water surface to top of berm is 8.02 − 6.40 = 1.62 acre-feet.
+[P195|List Bullet] C-9 Outlet Control Structure detail: “4′ wide × 4′ tall” is inconsistent with a wall top at 2,859.20 ft and a footing at 2,850.00 ft (9.20 ft tall). Correct the dimension to 4 ft wide × 9.20 ft tall, or clarify the 4-ft dimension as the headwall opening/width. This is not a G-4 item, but it should be corrected in the same revision to avoid a new comment.
+[P196|List Bullet] Storm Drain HGL workbook, Inputs tab, Sensitivity note: replace “2,858.50 ft, the emergency spillway crest on Sheet C-9 and the highest water surface the basin can physically hold” with “2,859.20 ft, the top of berm on Sheet C-9, which is the highest water surface the basin can physically hold; the emergency spillway crest is 2,858.50 ft.” Rerun the sensitivity at 2,859.20 ft if the note is relied on for the HGL submittal.
+[P197|List Bullet] QA/QC checklist: update item 27 to require freeboard dimensioning and a capacity calculation, and item 29 to reference the actual overflow swale section rather than Section B-B. Add a check against the RFCD emergency spillway criteria. This is an internal correction; it does not need to be transmitted to the County.
+[P198|List Bullet] Basin summary block (G-3): add a dedicated summary block on C-9 stating “Required allocation: 6.4 acre-feet; provided: 6.40 acre-feet at 100-year WSEL 2,857.91 ft; governing study: Master Drainage Study — Desert Sage Ranch (140 acres), Revision 1 dated February 2022, accepted by CCRFCD 02/28/2022.” The current table and notes contain the data, but G-3 asks for a summary block.
+[P199|Normal] 9.4  What must not change
+[P200|Normal] The revised C-9 must not change the following, because doing so would depart from the accepted Master Drainage Study and trigger an amendment:
+[P201|List Bullet] spillway crest elevation 2,858.50 ft;
+[P202|List Bullet] top of berm 2,859.20 ft;
+[P203|List Bullet] 100-year water surface 2,857.91 ft;
+[P204|List Bullet] basin bottom 2,851.00 ft;
+[P205|List Bullet] storage table and 6.40 acre-feet at 2,857.91 ft;
+[P206|List Bullet] Phase 3 tributary area 40.0 acres and impervious cover 42 percent;
+[P207|List Bullet] shared outfall cap 78 cfs and the 30-in RCP outfall configuration.
+[P208|Normal] If the final design cannot fit the 60.0-ft weir within the existing east berm and requires any of these changes, the drainage lead must stop and return to the Engineer of Record and the District before proceeding, because a Master Drainage Study amendment would then be required.
+[P209|Heading 1] 10.  Recommended Actions
+[P210|Normal] 1.  Assign the drainage lead to revise Sheet C-9 (and the C-6 spillway callout) in accordance with Section 9 and Attachment C. Issue the revision as Revision 1 with a delta triangle and revision cloud, and update the revision block to reference the CC-PW letter dated 10/09/2026 and G-4.
+[P211|Normal] 2.  Prepare the spillway sizing calculation in Attachment A as a sealed calculation or as a calculation block on C-9. Do not rely on the 20-ft weir or the current 15′ × 20′ apron.
+[P212|Normal] 3.  Add the freeboard dimensions (1.29 ft, 0.59 ft, 0.70 ft) to Section A-A′ and the emergency spillway section. Correct the 0.71-ft and 0.60-ft offsets to 0.59 ft.
+[P213|Normal] 4.  Detail the 60-ft × 15-ft apron with section, thickness, geotextile, toe embedment, riprap gradation, and velocity/riprap stability calculation. Reference SD-402.
+[P214|Normal] 5.  Define and size the Parcel E overflow swale to the Windmill Lane gutter line; show it on C-6/C-9 and establish the necessary drainage easement or outlet agreement. Coordinate with Clark County Public Works on the discharge to the Windmill Lane right-of-way.
+[P215|Normal] 6.  Add the G-3 basin summary block to C-9 in the same revision.
+[P216|Normal] 7.  Update the Storm Drain HGL sensitivity note and the QA/QC checklist items as described in Section 9.3.
+[P217|Normal] 8.  Request RFCD’s written confirmation of no change to the accepted Phase 3 detention allocation (Resubmittal Tracker Outstanding Item 8) before the 11/30/2026 resubmittal. Include the no-change reconciliation table from Section 8.3.
+[P218|Normal] 9.  Do not use DSR_Ph3_Detention_Calc_prelim.xlsx in the G-4 response or transmit it to the County/RFCD as a design basis. If the team wants to pursue the 65 percent impervious / 8.1 acre-feet basis, that is a separate Master Drainage Study amendment process and is outside the G-4 response.
+[P219|Normal] 10.  Update the G-4 response in the comment response matrix using the proposed text in Attachment C.
+[P220|Heading 1] 11.  Limitations and Reliance
+[P221|Normal] This memorandum is based on the record set listed in Section 2 and available as of October 31, 2026. It is a professional engineering review of the G-4 spillway issue only. It does not constitute a revised construction document, a sealed design, a hydraulic model certification, a geotechnical evaluation, or an agency approval. The 60.0-ft weir and apron dimensions are a sizing recommendation for the revised C-9; the drainage lead and the Engineer of Record must complete the final design, calculations, and details. No field survey or subsurface investigation was performed for this memorandum. If any governing document is revised after the date of this memorandum, the conclusions must be revalidated.
+[P222|Heading 1] 12.  Signature
+[P223|Normal] Prepared by:
+[P224|Normal] _________________________________________
+[P225|Normal] Max Braddock
+Project Manager
+Sundial Engineering & Survey
+Date: October 31, 2026
+[P226|Normal] Reviewed and approved by:
+[P227|Normal] _________________________________________
+[P228|Normal] Jonathan R. Kessler, PE
+Principal-in-Charge
+Nevada Professional Engineer No. 14203
+Sundial Engineering & Survey
+Date: October 31, 2026
+[P229|Normal] Attachments:
+[P230|Normal] A.  Spillway sizing calculation (G-4)
+B.  Document register and authority summary (Tables 2 and 3)
+C.  Revised C-9 markup checklist and proposed G-4 response
+[P231|Normal] 
+[P232|Heading 1] Attachment A — Spillway Sizing Calculation (G-4)
+[P233|Normal] This attachment records the hydraulic check of the emergency spillway. All values are in U.S. customary units. Dimensions are in feet; flows are in cfs; velocities are in fps. The calculation uses the broad-crested weir equation Q = Cb × L × H^(3/2). The coefficient Cb = 3.0 is the standard U.S. customary broad-crested weir coefficient. No credit is taken for the principal outlet in the design check; a lower-bound check using the 41.5 cfs principal-outlet discharge at the crest is also shown. The RFCD Hydrologic Criteria and Drainage Design Manual is incorporated by reference in the Master Drainage Study (Section 1.4) and in Conditions of Approval Condition 2; the calculation follows the standard broad-crested weir method used for emergency spillway checks.
+[P234|Normal] Table A-1 — Broad-crested weir sizing
+[P235|Normal] 
+[P236|Normal] Apron hydraulic check:
+[P237|Normal] Table A-2 — Apron and energy dissipation check
+[P238|Normal] 
+[P239|Normal] Calculation conclusion: The 20.0-ft emergency spillway as drawn does not hold up. At the maximum head of 0.70 ft it passes 35.1397 cfs, which is 39.7508 percent of the 88.4 cfs design overflow. The minimum required length is 50.3134 ft. A 60.0-ft broad-crested weir passes 105.4192 cfs at 0.70 ft head. At the design overflow of 88.4 cfs, the water surface is 2,859.1225 ft, 0.0775 ft below the top of berm. The 15-ft apron length is adequate to contain the estimated hydraulic jump, but the riprap must be designed for a toe velocity of 19.98 fps.
+[P240|Normal] 
+[P241|Heading 1] Attachment B — Document Register and Authority Summary
+[P242|Normal] The governing records are Tables 2 and 3 in Section 2. This attachment records the one-line authority summary used for the review:
+[P243|Normal] Table B-1 — One-line authority summary
+[P244|Normal] 
+[P245|Normal] 
+[P246|Heading 1] Attachment C — Revised C-9 Markup Checklist and Proposed G-4 Response
+[P247|Normal] C.1  Markup checklist
+[P248|Normal] The following checklist is the line-by-line basis for the revised C-9. Each item states the current text/value, the required revised text/value, and the reason.
+[P249|Normal] Table C-1 — Revised C-9 markup checklist
+[P250|Normal] 
+[P251|Normal] C.2  Proposed G-4 response for the resubmittal matrix
+[P252|Normal] Table C-2 — Proposed G-4 response
+[P253|Normal] 
+[P254|Normal] C.3  Pre-transmittal checks
+[P255|List Bullet] Confirm the revised C-9 is checked by the Engineer of Record and issued with a revision triangle and revision cloud.
+[P256|List Bullet] Confirm the C-6 spillway callout matches the revised C-9 (60.0-ft length, crest 2,858.50 ft, top of berm 2,859.20 ft).
+[P257|List Bullet] Confirm the overflow swale plan and section are on C-6/C-9 and the outlet to Windmill Lane is accepted by Clark County.
+[P258|List Bullet] Confirm the final map or a separate instrument provides the necessary drainage easement or outlet agreement for the overflow path.
+[P259|List Bullet] Confirm the RFCD no-change confirmation is in hand before transmittal.
+[P260|List Bullet] Confirm the preliminary detention calculation is not included in the resubmittal package.
+
+===== TABLE 0 (7x2) =====
+DATE: | October 31, 2026
+TO: | Garrett Nokes, Vice President — Land Development / Callaway Land Partners, 8880 W. Sunset Road, Suite 400, Las Vegas, NV 89148
+FROM: | Max Braddock, Project Manager / Sundial Engineering & Survey
+REVIEWED BY: | Jonathan R. Kessler, PE, Principal-in-Charge (NV PE No. 14203)
+CC: | Priya Sarwal, Civil Design Lead; Project File 2201-03
+PROJECT: | Desert Sage Ranch Phase 3 — Job No. 2201-03 / Improvement Plans IP-26-100288 · Final Map FM-26-100290 · Tentative Map TM-22-500041
+SUBJECT: | CC-PW Comment G-4 — Emergency Spillway on Sheet C-9: Adequacy, Required Revisions, and Master Drainage Study Amendment Determination
+
+===== TABLE 1 (6x2) =====
+Question | Determination
+Can G-4 be answered with the 08/21/2026 C-9? | No. The sheet lacks freeboard dimensioning, a spillway sizing calculation, and a downstream apron detail. The 20.0-ft weir is also hydraulically undersized.
+Does the spillway as drawn hold up? | No. Capacity at the maximum head of 0.70 ft is 35.14 cfs, which is 39.75 percent of the 88.4 cfs Phase 3 design overflow. Minimum required weir length is 50.31 ft; 60.0 ft is adopted for the revised C-9.
+Do the G-4 revisions trigger a Master Drainage Study amendment? | No. The revisions keep the 100-year water surface 2,857.91 ft, the Phase 3 allocation 6.4 acre-feet, the 40.0-acre / 42 percent tributary basis, and the 78 cfs outfall cap unchanged. The emergency spillway is above the 100-year water surface. The 09/25/2026 preliminary detention calculation is not adopted; it would trigger an amendment if used.
+What must the revised C-9 say? | 60.0-ft broad-crested weir at crest 2,858.50 ft; capacity 105.42 cfs at 0.70 ft head; freeboard dimensions 1.29 ft, 0.59 ft, and 0.70 ft; 60-ft × 15-ft grouted riprap apron; and a defined overflow swale to the Windmill Lane gutter line. See Section 9.
+Where does the overflow end up? | Over the east berm weir, down the apron to natural grade at 2,853.00 ft, then via the Parcel E overflow swale to the Windmill Lane gutter line. It is not connected to the shared 30-in RCP outfall. The current record does not define, size, or establish the swale or outlet.
+
+===== TABLE 2 (12x3) =====
+Record | Governing revision / date | Use in this memorandum
+Phase 3 Improvement Plans, Sheets C-1 through C-9 (Job No. 2201-03) | Issued for First Submittal 08/21/2026; Revision ▲ blank (no revisions issued); Application IP-26-100288 | Current design under review. Governs the “as drawn” C-9 condition.
+Clark County Public Works — Phase 3 first-round plan check comments | Letter dated 10/09/2026; IP-26-100288 / FM-26-100290 | Binding current review requirements. G-4 is the governing comment.
+Master Drainage Study — Desert Sage Ranch (140 acres) | Revision 1 dated February 2022 (original issue December 2021); accepted by CCRFCD 02/28/2022 | Governing accepted drainage basis: hydrology, detention allocations, outfall allowance, amendment terms.
+CCRFCD Master Drainage Study acceptance letter | February 28, 2022 | Governing acceptance and amendment terms, including the 78 cfs cap and the list of changes requiring an amendment.
+TM-22-500041 Conditions of Approval | March 14, 2022 (final) | Governing entitlement conditions, including Conditions 2 (drainage conformance / district re-review) and 3 (drainage easements).
+Phase 3 Storm Drain HGL workbook (DSR_Ph3_StormDrain_HGL.xlsx) | 07/2026; issued in support of the 08/21/2026 first submittal | Supporting hydraulic calculation only; not an approved record. Used for HGL/freeboard checks and to identify the sensitivity-note error.
+Phase 3 Hydrology Worksheet (DSR_Ph3_Hydrology_Worksheet.xlsx) | 07/2026; issued in support of the 08/21/2026 first submittal | Supporting hydrology only; source of sub-basin flows and the 88.4 cfs combined Phase 3 peak inflow.
+Phase 3 Plan Set QA/QC Checklist (DSR_Ph3_QAQC_Checklist.xlsx) | Cover date 08/18/2026; Sundial QA/QC Procedure QC-05 Rev. 4 | Internal pre-submittal check only; not an agency approval. Used to identify what was and was not checked.
+Final Map FM-26-100290 checkprint | 08/21/2026; plan-check submittal, not recorded | Record of Parcel E area and easements of record. Governs parcel/easement geometry for the overflow path.
+Declaration of CC&Rs, Desert Sage Ranch, with Common Area Maintenance Exhibit | Recorded 12/23/2024; Instrument No. 20241223-0004422; Book 175, Page 61 | HOA ownership and maintenance obligations for the detention facility, spillway, outlet control, access ramp, and maintenance path.
+Clark County Public Works — Phase 2 plan check comments and second-round dispositions | First round September 28, 2022; second-round dispositions November 7, 2022 | Prior-phase precedent only. Its G-4 is not the spillway comment. Its G-2 (outlet-detail reconciliation) and G-3 (1.0-ft freeboard, dimensioned) inform the County’s expectations.
+
+===== TABLE 3 (8x3) =====
+Document | Revision / date | Why it is not governing
+TM-22-500041 Detailed Team Review draft conditions | 02/17/2022; marked “DRAFT — NOT FINAL — DO NOT CITE” | Superseded by the final Conditions of Approval dated 03/14/2022. The draft numbering and draft conditions are not binding and must not be cited.
+DSR_Ph3_Detention_Calc_prelim.xlsx | 09/25/2026; marked “PRELIMINARY — internal working file” | Not a design basis. Uses 65 percent impervious, 2.42 in of 100-year 6-hour rainfall, a 66.5-acre composite tributary, and 8.1 acre-feet of storage, all inconsistent with the accepted Master Drainage Study. If adopted, it would trigger an amendment. Do not use it for G-4.
+DSR_Ph3_Transmittal_Clearance_Log.xlsx | Opened 08/21/2026 | Internal transmittal log. “CLEARED” means the package was assembled, internally QC-checked, and released to the agency (per the log legend), not that the agency approved it.
+DSR_Ph3_Resubmittal_Tracker.xlsx | Working document dated 10/31/2026 | Internal schedule and status tracker. It is not a technical authority, although its Outstanding Item 8 (RFCD confirmation of no changes) is a useful action item.
+CC-PW_Ph2_Comments_1st_2nd.pdf and DSR_Ph2_Comment_Response_Matrix.xlsx | 09/28/2022 and 11/07/2022 | Phase 2 records from another phase. Use only as precedent for the County’s G-2/G-3 expectations; do not treat their G-4 as the spillway comment.
+CC-PW_Ph2_Acceptance_032025.pdf and DSR_Ph2_AsBuilts.pdf | Acceptance March 17, 2025; as-builts cover date 02/2025 | Phase 2 acceptance and record drawings. Reference only for the existing stub inverts and the Phase 2 offsite storm drain context; not a design basis for the Phase 3 spillway.
+Meeting notes: Ph2 Precon (03/28/2023), Ph3 PreApp (06/22/2026), Ph3 Weekly through 10/30/2026 | As dated | Records of discussions and context only. The PreApp note that no fresh hydrology submittal is required if the plans match the accepted MDS volumes and outfall configuration is consistent with this memo, but it does not substitute for the FCD acceptance letter.
+
+===== TABLE 4 (18x3) =====
+Item | Value / convention | Source
+Horizontal and vertical units | U.S. Survey Feet and decimal parts | C-1 General Notes
+Vertical datum | NAVD 88; control station SEC-27-1 elevation 2,852.14 ft | C-1 General Notes
+Horizontal coordinate system | Nevada State Plane, East Zone (NAD 83/94, HARN); ground-to-grid combined factor 1.00006428 | C-1 General Notes
+Scales | C-2/C-3: 1″ = 40′; C-6: 1″ = 40′; C-8: 1″ = 40′ horizontal / 1″ = 4′ vertical; C-9: as noted | Sheet titles
+Flows | cfs (cubic feet per second) | C-1; Master Drainage Study; C-9
+Storage | acre-feet (ac-ft) | C-9; Master Drainage Study
+Rainfall | inches (in) | C-1 General Note 3; Master Drainage Study Section 3.1
+Pipe diameters | inches (in) | C-8; C-9
+Slopes | percent (%) | C-8; C-9
+Velocities | feet per second (fps) | Storm Drain HGL workbook; this memo
+Freeboard | Top of berm minus design water surface | C-9 Basin Notes; Phase 2 comment G-3
+Design HGL / 100-year water surface | 2,857.91 ft NAVD 88 | Master Drainage Study Appendix D; C-9; Storm Drain HGL workbook
+Basin bottom | 2,851.00 ft NAVD 88 | C-6; C-9
+Top of berm | 2,859.20 ft NAVD 88 | C-6; C-9
+Emergency spillway crest | 2,858.50 ft NAVD 88 | C-6; C-9
+Weir length / width | Length along berm / width in direction of flow | C-9 Detail — Emergency Spillway
+Legend abbreviations | P.U.E. = Public Utility Easement; S.V.E. = Sight Visibility Easement; D.E. = Drainage Easement; SD = Storm Drain; SS = Sanitary Sewer; W = Water; TC = Top of Curb; FL = Flow Line; FG = Finish Grade; HP = High Point; LP = Low Point | C-1 General Notes
+
+===== TABLE 5 (13x3) =====
+Requirement | Source | Application to G-4
+G-4: “The emergency spillway shown on Sheet C-9 lacks freeboard dimensioning and downstream apron details. Provide sizing calculations, spillway section, and erosion protection consistent with the RFCD Hydrologic Criteria and Drainage Design Manual.” | CC-PW Phase 3 first-round comments dated 10/09/2026 | Governing comment. Defines the minimum content of the revised C-9.
+G-3: “The basin summary block on Sheet C-9 shall state the required allocation, the volume provided, and reference the governing accepted district study by title and date.” | CC-PW Phase 3 first-round comments dated 10/09/2026 | Same C-9 revision cycle. The current table and notes contain the data, but a dedicated summary block is required.
+Condition 2: Drainage study prepared in accordance with the RFCD Hydrologic Criteria and Drainage Design Manual; demonstrate conformance with all applicable accepted district studies; any proposed deviation from district-accepted parameters resubmitted for district re-review prior to improvement plan approval. | Conditions of Approval dated 03/14/2022 | No deviation from the accepted Master Drainage Study is permitted without district re-review. Supports the no-amendment determination for a detail-level spillway change.
+Condition 3: Right-of-way dedications and easements shown on the tentative map, including drainage easements, shall be granted by the recorded final map for the phase. | Conditions of Approval dated 03/14/2022 | The overflow path must be within Parcel E or within a drainage easement shown on the final map.
+Amendments: Changes to the accepted detention allocations, outfall allowance, or tributary area assumptions require a formal amendment and district re-review prior to construction plan approval; includes any revision of phase tributary area, impervious cover assumption, hydrologic methodology, storage-indication input, phase boundary, detention basin location, or shared outfall discharge cap. | CCRFCD acceptance letter dated 02/28/2022 | Defines the amendment trigger. The G-4 revisions keep all of these parameters unchanged.
+MDS Section 4.4 and 7.3: Phase allocations fixed at acceptance; changes to Table 4-1 allocations, Section 5 outfall allowance, or Sections 3/6 tributary breakdown and phase boundaries require formal amendment. | Master Drainage Study Revision 1 dated February 2022 | Same as above; the accepted 6.4 ac-ft allocation is not changed.
+General Note 2: All storm drainage design shall conform to the accepted Master Drainage Study — Desert Sage Ranch (140 acres), Revision 1 dated February 2022, accepted by CCRFCD 02/28/2022. | C-1 General Notes | Makes the accepted MDS a direct plan requirement.
+General Note 3: Storage-indication routing under the 100-year 24-hour storm governs detention volume; the 100-year 6-hour storm governs storm drain sizing; rainfall depths 2.38 in (100-yr, 6-hr) and 3.18 in (100-yr, 24-hr) per the CCRFCD manual applicable at master study preparation. | C-1 General Notes | Confirms the design storms and the 2.38 in / 3.18 in basis.
+Riprap protection at the emergency spillway discharge point per Clark County Standard Drawing SD-402. | C-6 Notes | The apron detail must reference and comply with SD-402.
+Phase 2 G-3: “Freeboard shall be a minimum of 1.0 ft above the design HGL and shall be dimensioned.” | CC-PW Phase 2 comments dated 09/28/2022 | Precedent confirming that a freeboard note is not enough; the dimension must be shown on the plan or section.
+Sundial QA/QC Procedure QC-05 Rev. 4 — Plan Set Pre-Submittal Check. | QA/QC Checklist cover dated 08/18/2026 | Internal procedure. It does not substitute for the County’s review or create an agency approval.
+HOA ownership and maintenance of the detention facility, spillway, outlet control, access ramp, and maintenance path. | CC&Rs recorded 12/23/2024 | The revised C-9 Basin Notes must retain the HOA maintenance obligation.
+
+===== TABLE 6 (18x6) =====
+# | Subject | Source A — value | Source B — value | Governing value / record | Basis for governing
+1 | Which G-4 governs? | Phase 2 comments dated 09/28/2022, G-4: cross-lot drainage arrows on Sheet C-3, Lots 22–31; resolved 11/07/2022. | Phase 3 first-round comments dated 10/09/2026, G-4: emergency spillway on Sheet C-9 lacks freeboard dimensioning and downstream apron details; provide sizing, section, and erosion protection. | Phase 3 G-4 dated 10/09/2026. | The Phase 2 letter is from another phase and its G-4 is a different subject. The Phase 3 letter is the current binding review.
+2 | Spillway crest offset above the 100-year water surface | C-9 Detail — Emergency Spillway: 0.71 ft. | C-9 Basin Notes: 0.60 ft. | 0.59 ft, computed from 2,858.50 − 2,857.91. | The stated elevations govern over the derived text. 0.71 ft is wrong; 0.60 ft is a rounded value. The exact value is 0.59 ft.
+3 | Freeboard to top of berm | C-9 Basin Notes: 1.29 ft (2,859.20 − 2,857.91). | C-9 Detail implies 0.71 + 0.70 = 1.41 ft if the erroneous 0.71-ft offset is used. | 1.29 ft, computed from 2,859.20 − 2,857.91. | The stated elevations govern. The 1.29-ft freeboard exceeds the 1.0-ft minimum.
+4 | Weir length | C-6 plan: 20 ft wide broad-crested weir. | C-9 Detail: 20 ft (along berm); 6 ft (in direction of flow). | 20.0 ft as drawn; revised to 60.0 ft for the G-4 response. | Plan and detail agree on the existing 20 ft. The hydraulic check shows 20 ft is inadequate; 60.0 ft is adopted.
+5 | Design overflow | C-9 note: “storm exceeding 100-year, 24-hour input” — no numeric flow. | Master Drainage Study Appendix C-2 and Phase 3 Hydrology Worksheet: 88.4 cfs combined Phase 3 peak inflow. | 88.4 cfs. | The only accepted numeric peak inflow on the record. The C-9 note is nonspecific and cannot be used for sizing.
+6 | Outflow at the spillway crest elevation | Master Drainage Study Appendix D-2: 41.5 cfs at 2,858.50 ft, condition “Emergency spillway crest.” | C-9: no value stated. | 41.5 cfs is the principal-outlet discharge at the crest stage; spillway flow at the crest is zero. | Master Drainage Study Appendix D-2 governs stage-discharge. The 41.5 cfs is not the spillway design flow.
+7 | 100-year 6-hour rainfall depth | Master Drainage Study Revision 1: 2.38 in. | Preliminary detention calculation dated 09/25/2026: 2.42 in. | 2.38 in. | The Master Drainage Study is the accepted basis. The preliminary calculation is an internal working file and is not adopted.
+8 | Impervious cover | Master Drainage Study Revision 1: 42 percent. | Preliminary detention calculation: 65 percent. | 42 percent. | The Master Drainage Study is the accepted basis. A change to 65 percent would require an amendment.
+9 | Phase 3 tributary area | Master Drainage Study, C-1, and C-9: 40.0 acres. | Preliminary detention calculation: 66.5-acre composite (40.0 acres onsite plus 26.5 acres offsite). | 40.0 acres for Phase 3. | The Master Drainage Study assigns the offsite tributary (approximately 38 acres) to Phase 1, not Phase 3 (Master Drainage Study Section 2.3). The preliminary calculation is not adopted.
+10 | Required detention volume | Master Drainage Study Table 4-1, FCD letter, and C-9: 6.4 acre-feet. | Preliminary detention calculation: 8.1 acre-feet. | 6.4 acre-feet. | The Master Drainage Study allocation was fixed at district acceptance. The preliminary calculation is not adopted.
+11 | Highest physical water surface in the basin | Storm Drain HGL workbook, Inputs tab, Sensitivity note: 2,858.50 ft, called “the highest water surface the basin can physically hold.” | C-9: top of berm 2,859.20 ft; spillway crest 2,858.50 ft, 0.70 ft below the top of berm. | 2,859.20 ft top of berm. | The top of berm is the physical limit. The spillway crest only limits the water surface if the spillway has adequate capacity; as drawn it does not.
+12 | QA/QC spillway check | QA/QC Checklist item 27: “Detail present; crest elevation matches basin section.” | C-9: 0.71-ft vs 0.60-ft mismatch; no freeboard dimension, no sizing, no apron detail. | C-9 as drawn does not satisfy G-4. | The QA/QC item is a presence check, not an adequacy check. It missed the offset mismatch.
+13 | QA/QC Section B-B label | QA/QC Checklist item 29: “Basin outlet swale section — C-9 → Section B-B/C-9 — Section present.” | C-9: Section B-B is “Transverse (North-South), Through Basin Midpoint.” | C-9 Section B-B is the transverse basin section; no outlet swale section exists. | The sheet title and section legend govern.
+14 | Transmittal log status | Transmittal and Agency Clearance Log: Storm Sewer row status “CLEARED” for C-8/C-9. | CC-PW letter dated 10/09/2026: G-4 open. | CC-PW letter dated 10/09/2026. | The log legend defines “CLEARED” as package assembly and release to the agency, not agency approval.
+15 | Detention parcel name | C-6, C-9, and Final Map FM-26-100290: Common-Area Parcel “E.” | CC&Rs Common Area Exhibit recorded 12/23/2024: shared detention facility designated Parcel “B.” | Parcel “E” for the Phase 3 civil sheets and final map; the CC&Rs will require a supplemental declaration at Phase 3 recordation. | The recorded CC&Rs predate the Phase 3 final map. C-1 already establishes the same convention for the park (Parcel D on civil sheets = Parcel A on landscape/CC&Rs).
+16 | Outlet headwall dimensions | C-9 Section A-A′: “4′ × 4′ reinforced concrete headwall.” | C-9 Detail: “4′ wide × 4′ tall, footing at elev. 2,850.00′, wall top at elev. 2,859.20′” (9.20 ft tall). | 4 ft wide × 9.20 ft tall (2,859.20 − 2,850.00 = 9.20 ft). | The stated elevations govern. The “4-ft tall” text is inconsistent and should be corrected in the same revision.
+17 | “Freeboard reserve” label | C-9 Storage Summary Table: 7.12 acre-feet at 2,858.50 ft labeled “(freeboard reserve).” | Actual freeboard storage from 100-year WSEL 2,857.91 ft to top of berm 2,859.20 ft is 8.02 − 6.40 = 1.62 acre-feet. | 7.12 acre-feet is emergency storage to the spillway crest, not freeboard reserve. | The table elevations and volumes govern. The label is technically inaccurate and should be corrected.
+
+===== TABLE 7 (25x4) =====
+Step | Item | Value / equation | Source
+A.1 | Basin bottom | 2,851.00 ft NAVD 88 | C-9
+A.2 | 100-year water surface | 2,857.91 ft NAVD 88 | Master Drainage Study Appendix D; C-9; Storm Drain HGL workbook
+A.3 | Emergency spillway crest | 2,858.50 ft NAVD 88 | C-9
+A.4 | Top of berm | 2,859.20 ft NAVD 88 | C-6; C-9
+A.5 | Freeboard = A.4 − A.2 | 2,859.20 − 2,857.91 = 1.29 ft | Computed
+A.6 | Crest offset = A.3 − A.2 | 2,858.50 − 2,857.91 = 0.59 ft | Computed
+A.7 | Maximum head H = A.4 − A.3 | 2,859.20 − 2,858.50 = 0.70 ft | Computed
+A.8 | Design overflow Q | 88.4 cfs (combined Phase 3 peak inflow) | Master Drainage Study Revision 1, Appendix C-2; Phase 3 Hydrology Worksheet, Peak Flows tab
+A.9 | Broad-crested weir coefficient Cb | 3.0 (dimensionless, U.S. customary) | Standard broad-crested weir equation
+A.10 | H^(3/2) | (0.70 ft)^1.5 = 0.5856620186 | Computed
+A.11 | Existing weir length L | 20.0 ft | C-6; C-9 Detail
+A.12 | Existing capacity Q₂₀ | 3.0 × 20.0 × 0.5856620186 = 35.1397 cfs | Computed
+A.13 | Capacity ratio | 35.1397 ÷ 88.4 = 0.397508 = 39.7508 percent | Computed
+A.14 | Minimum required length L_req | 88.4 ÷ (3.0 × 0.5856620186) = 50.3134 ft | Computed
+A.15 | Proposed weir length L | 60.0 ft | This memorandum
+A.16 | Proposed capacity Q₆₀ | 3.0 × 60.0 × 0.5856620186 = 105.4192 cfs | Computed
+A.17 | Margin above design overflow | 105.4192 − 88.4 = 17.0192 cfs; 17.0192 ÷ 88.4 = 19.2524 percent | Computed
+A.18 | Head at design overflow with L = 60.0 ft | H = (88.4 ÷ (3.0 × 60.0))^(2/3) = (0.491111)^(2/3) = 0.622472 ft | Computed
+A.19 | Water surface at design overflow | 2,858.50 + 0.622472 = 2,859.1225 ft | Computed
+A.20 | Residual depth below top of berm at design overflow | 2,859.20 − 2,859.1225 = 0.0775 ft (0.93 in) | Computed
+A.21 | Lower-bound check: principal-outlet discharge at crest | 41.5 cfs at 2,858.50 ft | Master Drainage Study Appendix D-2
+A.22 | Required length for 41.5 cfs at H = 0.70 ft | 41.5 ÷ (3.0 × 0.5856620186) = 23.6216 ft | Computed
+A.23 | Sensitivity: Cb = 3.33 | Q₂₀ = 3.33 × 20.0 × 0.5856620186 = 39.0122 cfs; L_req = 88.4 ÷ (3.33 × 0.5856620186) = 45.3053 ft | Computed
+A.24 | Conclusion | The 20.0-ft weir is undersized under either coefficient or flow basis. 60.0 ft is adopted and provides 105.4192 cfs at 0.70 ft head. | Computed
+
+===== TABLE 8 (13x4) =====
+Step | Item | Value / equation | Basis
+B.1 | Crest to apron toe drop | 2,858.50 − 2,853.00 = 5.50 ft | C-9
+B.2 | Head over crest at maximum | 0.70 ft | Computed
+B.3 | Total energy head at toe | 0.70 + 5.50 = 6.20 ft | Computed
+B.4 | Ideal toe velocity | V = √(2 × 32.2 × 6.20) = 19.98 fps | Computed
+B.5 | Unit discharge at 60-ft weir, maximum head | q = 105.4192 ÷ 60.0 = 1.7570 cfs/ft | Computed
+B.6 | Depth at toe | y₁ = q ÷ V = 1.7570 ÷ 19.98 = 0.0879 ft | Computed
+B.7 | Froude number | Fr₁ = V ÷ √(32.2 × 0.0879) = 19.98 ÷ 1.683 = 11.88 | Computed
+B.8 | Conjugate depth | y₂ = 0.5 × 0.0879 × (√(1 + 8 × 11.88²) − 1) = 1.433 ft | Computed
+B.9 | Estimated hydraulic jump length | 6.9 × y₂ = 6.9 × 1.433 = 9.89 ft | Computed
+B.10 | Apron length provided | 15 ft | C-9 (existing); retained in this memo
+B.11 | Check | 9.89 ft < 15 ft — the 15-ft apron length contains the jump | Computed
+B.12 | Riprap requirement | Riprap must be stable at V = 19.98 fps. Provide 18-in grouted riprap, D50 = 12 in, over geotextile filter fabric, with a riprap stability calculation. The current one-line 12-in D50 callout has no velocity basis. | This memorandum; C-6 (SD-402)
+
+===== TABLE 9 (18x3) =====
+Document | Governing revision / date | Authority / use
+Phase 3 Improvement Plans C-1 through C-9 | First submittal 08/21/2026; Revision ▲ blank; IP-26-100288 | Design as drawn; C-9 is the sheet under review.
+CC-PW Phase 3 first-round comments | 10/09/2026; IP-26-100288 / FM-26-100290 | Binding; G-4 governs.
+Master Drainage Study | Revision 1, February 2022; accepted 02/28/2022 | Governing drainage basis.
+CCRFCD acceptance letter | 02/28/2022 | Governing amendment terms.
+TM-22-500041 Conditions of Approval | 03/14/2022 final | Governing entitlement conditions 2 and 3.
+Storm Drain HGL workbook | 07/2026 | Supporting only; not an approved record.
+Phase 3 Hydrology Worksheet | 07/2026 | Supporting only; source of 88.4 cfs.
+QA/QC Checklist | 08/18/2026; QC-05 Rev. 4 | Internal only; not agency approval.
+Final Map FM-26-100290 checkprint | 08/21/2026; not recorded | Parcel E and easement record.
+CC&Rs Common Area Exhibit | Recorded 12/23/2024; Instrument 20241223-0004422 | HOA maintenance obligations.
+Phase 2 comments and response matrix | 09/28/2022 and 11/07/2022 | Precedent only; Phase 2 G-4 is not the spillway comment.
+Detailed Team Review draft conditions | 02/17/2022; DRAFT — NOT FINAL — DO NOT CITE | Not followed; superseded by 03/14/2022 Conditions of Approval.
+Preliminary detention calculation | 09/25/2026; PRELIMINARY internal working file | Not followed; inconsistent with accepted MDS; would trigger amendment if adopted.
+Transmittal clearance log | Opened 08/21/2026 | Internal log; “CLEARED” is not approval.
+Resubmittal tracker | 10/31/2026 working document | Internal schedule; Outstanding Item 8 is an action item.
+Phase 2 acceptance and as-builts | 03/17/2025 and 02/2025 | Reference only; not a Phase 3 design basis.
+Meeting notes | 03/28/2023; 06/22/2026; weekly through 10/30/2026 | Context only; not design authority.
+
+===== TABLE 10 (23x5) =====
+# | C-9 location | Current text / value | Required revised text / value | Reason / source
+1 | Detail — Emergency Spillway | “Weir crest elevation 2,858.50′ (0.71′ above 100-year water surface).” | “Weir crest 2,858.50 ft; 0.59 ft above 100-year WSEL 2,857.91 ft (dimension shown).” | 2,858.50 − 2,857.91 = 0.59 ft; 0.71 ft is wrong.
+2 | Detail — Emergency Spillway | “Weir length: 20′ (along berm).” | “Weir length: 60.0 ft (along berm); weir width 6.0 ft (in direction of flow).” | Sizing: 20 ft passes 35.1397 cfs; 60 ft passes 105.4192 cfs at 0.70 ft.
+3 | Detail — Emergency Spillway | No design overflow stated. | Add: “Design overflow: 88.4 cfs (Phase 3 100-year peak inflow, Master Drainage Study Revision 1, Appendix C-2).” | G-4 requires sizing; 88.4 cfs is the accepted value.
+4 | Detail — Emergency Spillway | No capacity stated. | Add: “Capacity at maximum head 0.70 ft: Q = 3.0 × 60.0 × (0.70)^1.5 = 105.42 cfs > 88.4 cfs.” | G-4 requires sizing calculation.
+5 | Detail — Emergency Spillway | No design water surface stated. | Add: “At Q = 88.4 cfs, H = 0.622 ft; WSE = 2,859.12 ft; 0.08 ft below top of berm 2,859.20 ft.” | Shows the design flow passes before overtopping.
+6 | Detail — Emergency Spillway | “Weir surface: 12″ × 18″ articulated concrete block over geotextile filter fabric.” | Retain and add thickness, anchorage, and upstream/downstream cutoff details. | Constructability and erosion resistance.
+7 | Detail — Emergency Spillway | “Downstream apron: 15′ × 20′ grouted rip-rap, D50 = 12″, extending from weir toe to natural grade ... elevation 2,853.00′.” | “Apron: 60 ft wide × 15 ft long; 18-in grouted riprap, D50 = 12 in, over geotextile filter fabric; toe embedded 2 ft below natural grade at elev. 2,853.00 ft; side slopes 2H:1V; see section and SD-402.” | Match the 60-ft weir; provide a real detail; G-4 and C-6/SD-402.
+8 | Detail — Emergency Spillway | No apron hydraulics stated. | Add: “Toe velocity 19.98 fps; y₁ = 0.0879 ft; Fr₁ = 11.88; y₂ = 1.433 ft; jump length ≈ 9.89 ft < 15 ft.” | G-4 requires erosion protection design.
+9 | Detail — Emergency Spillway | “Design overflow discharge ... flow spreads to downstream open swale in Common-Area Parcel ‘E’ and exits at Windmill Ln. gutter line.” | Retain destination; add: “Overflow swale shown on C-6/C-9: 12-ft bottom, 3H:1V side slopes, 2.0-ft depth, capacity ≥ 88.4 cfs; discharge to Windmill Lane gutter line at approved outlet; drainage easement / outlet agreement as required.” | G-4 and Condition 3; current note does not define or size the path.
+10 | Detail — Emergency Spillway | No record note on amendment. | Add: “Spillway crest and top of berm unchanged from accepted Master Drainage Study; 100-year WSEL 2,857.91 ft and 6.4 acre-feet allocation unchanged; no Master Drainage Study amendment required.” | Confirms no-change basis for RFCD.
+11 | Section A-A′ | Top of berm 2,859.20′ and 100-year WSEL 2,857.91′ shown as elevations, no dimension. | Add dimension: “1.29 ft freeboard (2,859.20 − 2,857.91).” | G-4 requires freeboard dimensioning.
+12 | Section B-B | No freeboard dimension; QA/QC calls it an outlet swale section. | Add dimension: “1.29 ft freeboard.” Label it “Transverse basin section.” Add a separate outlet swale section. | G-4; corrects QA/QC mislabel.
+13 | Basin Notes | “0.60′ above the 100-year water surface.” | “0.59 ft above the 100-year water surface.” | 2,858.50 − 2,857.91 = 0.59 ft.
+14 | Basin Notes | “Freeboard ... is 1.29′, meeting the CCRFCD minimum freeboard requirement of 1.0 foot.” | Retain and add: “The 1.29-ft dimension is shown on Section A-A′.” | G-4 requires dimensioning.
+15 | Basin Notes | No spillway capacity stated. | Add: “Emergency spillway 60.0-ft broad-crested weir; capacity 105.42 cfs at 0.70 ft head; design overflow 88.4 cfs.” | G-4 sizing.
+16 | Basin Notes | Overflow note is one line in the detail only. | Add: “Overflow path: east berm → apron toe 2,853.00 ft → Parcel E overflow swale → Windmill Lane gutter line; not connected to shared 30-in RCP outfall.” | G-4; answers overflow-path question.
+17 | Basin Notes | No amendment statement. | Add: “No Master Drainage Study amendment required; 6.4 acre-feet at 2,857.91 ft, 42 percent impervious, 40.0 acres, 78 cfs cap unchanged.” | RFCD no-change basis.
+18 | Storage Summary Table | 7.12 acre-feet labeled “(freeboard reserve).” | “7.12 acre-feet (emergency storage to spillway crest).” Add: “Freeboard storage to top of berm = 8.02 − 6.40 = 1.62 acre-feet.” | Terminology correction.
+19 | Outlet Control Structure Detail | “4′ wide × 4′ tall”; wall top 2,859.20′; footing 2,850.00′. | “4 ft wide × 9.20 ft tall” (2,859.20 − 2,850.00 = 9.20 ft), or clarify the 4-ft dimension. | Internal consistency; avoid a new comment.
+20 | C-6 plan | “20′ wide broad-crested weir.” | “60-ft-long broad-crested weir; see Detail 4/C-9.” | Cross-sheet consistency.
+21 | QA/QC Checklist items 27 and 29 | Presence-only check; Section B-B mislabeled as outlet swale. | Require freeboard dimension, capacity calculation, and actual outlet swale section; add RFCD criteria check. | Internal correction; not transmitted.
+22 | Storm Drain HGL Inputs, Sensitivity note | “2,858.50 ft ... highest water surface the basin can physically hold.” | “2,859.20 ft top of berm is the highest water surface the basin can physically hold; emergency spillway crest is 2,858.50 ft.” Rerun sensitivity at 2,859.20 ft if relied on. | Correct physical limit.
+
+===== TABLE 11 (2x4) =====
+Comment | Proposed response | Sheet reference | Status
+G-4 | The emergency spillway has been revised on Sheet C-9 (Revision 1) to provide freeboard dimensioning, a spillway section, sizing calculations, and downstream apron/erosion protection. The revised 60.0-ft broad-crested weir at crest 2,858.50 ft passes 105.42 cfs at the maximum head of 0.70 ft, exceeding the Phase 3 design overflow of 88.4 cfs (Master Drainage Study Revision 1, Appendix C-2). Freeboard from the 100-year WSEL 2,857.91 ft to top of berm 2,859.20 ft is 1.29 ft, exceeding the 1.0-ft minimum and is dimensioned on Section A-A′. The downstream apron and overflow swale are shown on C-9. No change to the accepted Master Drainage Study allocation (6.4 acre-feet) or outfall cap (78 cfs) is proposed; no Master Drainage Study amendment is required. | C-9 (Detail 4, Section A-A′, Basin Notes); C-6 | Revised per comment

@@ -1,0 +1,297 @@
+Public Works · Comprehensive Planning                                                   CLARK COUNTY, NEVADA
+Procedure Handout — Land Development Applications                           500 S. Grand Central Parkway · Las Vegas, NV
+
+
+
+
+MAP AMENDMENT AND VACATION PROCEDURES
+Amended Final Maps · Vacation and Abandonment · Realignment within Project Design
+
+  At a glance. A recorded final map is a public record. The dedications, easements, and property lines
+  shown on it may only be modified through one of three routes: Amended Final Map, Vacation and
+  Abandonment, or an internal Realignment that does not touch a recorded right. Choose the correct route
+  at the start of the project to avoid duplicate submittals and lost recordation dates.
+
+
+
+1. PURPOSE
+This handout summarizes the routes available in Clark County for altering rights, easements, dedications, boundary
+lines, lot configurations, or other features that appear on a subdivision map already recorded with the Clark County
+Recorder. It is issued jointly by the Clark County Department of Public Works (Development Review and the Office
+of the County Surveyor) and the Clark County Department of Comprehensive Planning as evergreen guidance for
+owners, engineers, surveyors, and their counsel.
+A recorded final map is a public record. The dedications, easements, and property lines shown on it may only be
+modified through one of the procedures below. Choosing the correct route at the start of a project avoids duplicate
+submittals, wasted review cycles, and lost recordation dates.
+The three routes are:
+ • Amended Final Map — for corrections and modifications that keep the subdivision in place but revise
+    recorded easements, lot lines, or map features. Utility rights are relinquished and re-granted on the amended plat
+    itself.
+ • Vacation and Abandonment — for the elimination of previously dedicated public rights (streets, alleys,
+    drainage easements, or portions thereof). The action is legislative and requires public hearings.
+ • Realignment within the applicant's own project design — an in-house design change that does not touch any
+    recorded right or dedication. No County land action is required, but revised plan sheets and an additional plan
+    check cycle are.
+Applicants unsure which route applies should schedule a pre-application conference with the Office of the County
+Surveyor before preparing exhibits.
+
+2. AMENDED FINAL MAP
+An Amended Final Map is used to revise a recorded final map without extinguishing the underlying subdivision.
+Typical uses include:
+ • Correcting scrivener's errors or bearing/distance ties disclosed after recordation.
+ • Adjusting interior lot lines between adjoining lots under common ownership.
+ • Relocating, widening, narrowing, or vacating and re-granting private utility easements.
+ • Adding easements not shown on the original recorded map (for example, a public utility easement needed to
+    serve a later phase).
+
+
+Clark County · Department of Public Works · Department of Comprehensive Planning
+                                                                                                                  Page 1
+Evergreen procedural guidance — verify current forms and fees at intake.
+Map Amendment and Vacation Procedures                               Clark County · Public Works · Comprehensive Planning
+
+
+
+
+ • Modifying private street or common-area boundaries within the subdivision.
+
+The Amended Final Map is prepared on the Clark County Amended Final Map form. Applicants must use the
+current form; earlier versions will be rejected at intake.
+
+2.1 Form Layout and Key Characteristics
+(a) Certificate sheet. The certificate sheet of the Amended Final Map reproduces the entire certificate set from the
+original recorded map — Owner's Certificate and Dedication, Nevada notary acknowledgment, Utility/Agency
+Approvals, Surveyor's Certificate, County Surveyor's Certificate, Zoning Approval, Division of Water Resources
+approval, and Southern Nevada Health District certificate — updated for the current signatories, together with an
+additional OWNER'S CERTIFICATE OF AMENDMENT executed by the current fee owner(s). The Certificate
+of Amendment recites the recording reference (book and page) of the map being amended and identifies, by short
+description, what is being changed on each affected sheet.
+(b) Utility Relinquishment Block. A dedicated utility relinquishment block is provided on the amended final map
+form. In this block the named utility companies whose easements appear on the recorded plats being amended
+formally relinquish their rights in those easements in favor of the easements granted (or re-granted) on the new
+amended plat. Each named utility executes the block through its authorized right-of-way representative. Where an
+easement is being reduced, relocated, or reconfigured, the relinquishment operates concurrently with the new grant
+on the same instrument, so that at no point is the utility left without a recorded easement over its facilities.
+The utility relinquishment block replaces separate quitclaims and quitclaim deeds for the affected easements. This is
+the operative feature of the amended final map route: the map itself is the instrument of both surrender and re-grant.
+(c) Other map elements. The Amended Final Map otherwise retains the standard Clark County final map elements
+— title block identifying the subdivision, section/township/range, and M.D.M.; vicinity map; basis of bearings
+statement; Recorder's note citing N.R.S. 278.5695; and filing block with book and page for the amended recording.
+
+2.2 Submittal and Review
+Amended Final Map submittals follow the current Public Works submittal guidelines. The package is filed with the
+Office of the County Surveyor for technical review. In parallel with the County Surveyor's technical review, the
+applicant is responsible for circulating the mylar or its digital equivalent to each named utility to obtain the required
+signatures in the utility relinquishment block.
+Required items at submittal:
+ • One completed Amended Final Map Application form.
+ • Amended Final Map mylars (or approved digital submittal) on the current County form.
+ • Original recorded final map with the sheets being amended clearly indexed.
+ • Updated title report (or title update endorsement) dated within thirty (30) days of submittal, disclosing current
+    fee ownership and any recorded encumbrances affecting the area being amended. Signatures on the Owner's
+    Certificate of Amendment must correspond to the vesting shown in the updated title report.
+ • Legal descriptions of any easements being relinquished or granted.
+ • Closure calculations for revised boundaries.
+ • Traverse and boundary files in the format specified by the County Surveyor.
+ • Executed relinquishment/consent letters from any beneficiary whose interest is not covered by the utility
+    relinquishment block (for example, private easement holders of record).
+ • Fees per the current fee schedule.
+
+
+
+
+Clark County · Department of Public Works · Department of Comprehensive Planning
+                                                                                                                  Page 2
+Evergreen procedural guidance — verify current forms and fees at intake.
+Map Amendment and Vacation Procedures                               Clark County · Public Works · Comprehensive Planning
+
+
+
+
+The County Surveyor reviews for form, mathematical closure, correspondence with the original recorded map,
+adequacy of the Certificate of Amendment, and completeness of the utility relinquishment block. Comments are
+returned to the applicant's surveyor of record for correction. Utility signatures are gathered in parallel with technical
+review so that mylars are ready for recordation as soon as County review clears.
+
+2.3 Typical Processing Time
+5 weeks to recordation from a complete submittal, assuming (i) a first submittal that meets the checklist, (ii) all
+utility signatures returned within the same period, and (iii) title update and ownership signatures in hand at first
+submittal. Incomplete submittals, holds for utility responses, and title updates that must be pulled during review are
+the most common causes of schedule slip.
+The Office of the County Surveyor endorses the mylar on completion of technical review. The mylar is then
+transmitted to the Clark County Recorder for recording. Recordation is the operative event: the amended easements
+and lot configurations take effect only upon recording.
+
+3. VACATION AND ABANDONMENT
+Vacation and Abandonment is used when the intent is to extinguish a previously dedicated public right — most
+commonly a public street or alley, a portion of public right-of-way, or a public drainage or utility easement — rather
+than to relocate or reconfigure it on a new plat. Because the action extinguishes a public right, it is a legislative
+decision requiring public hearings; it cannot be accomplished through the amended final map route.
+A vacation application is filed with the Department of Comprehensive Planning on the current Vacation and
+Abandonment Application form. It is a separate application from any concurrent Amended Final Map or
+Improvement Plans submittal, and it runs on its own schedule.
+
+3.1 Required Elements
+Every complete vacation application includes, at minimum:
+ • Completed Vacation and Abandonment Application form, signed by all fee owners of record within the area
+    proposed to be vacated and of any parcel whose access, drainage, or utility service is affected.
+ • Legal description and exhibit map of the area to be vacated, prepared and stamped by a Nevada Professional
+    Land Surveyor.
+ • Copy of the recorded instrument that created the right proposed to be vacated (recorded final map, dedication
+    instrument, or separate easement grant), with recording reference.
+ • Statement of justification addressing why the public right is no longer needed for the purpose for which it was
+    dedicated and how access, drainage, and utility service to adjacent parcels will be preserved.
+ • Written comments or non-objection from each affected utility, franchise holder, and County department (Public
+    Works, Fire Department, Water Reclamation District, Regional Flood Control District, and any other agency of
+    record).
+ • Current title report for the underlying and abutting parcels.
+ • Fees per the current Comprehensive Planning fee schedule, including public hearing and Recorder fees.
+
+3.2 Public Hearing Sequence
+Every vacation application must be scheduled through the following sequence before an order of vacation can issue:
+(a) Town Advisory Board. The application is set as a public hearing item on the agenda of the applicable Town
+Advisory Board (or Citizens Advisory Council, as applicable) for the geographic area in which the vacation is
+proposed. The Advisory Board takes public comment and forwards a recommendation to the Planning Commission.
+
+
+Clark County · Department of Public Works · Department of Comprehensive Planning
+                                                                                                                  Page 3
+Evergreen procedural guidance — verify current forms and fees at intake.
+Map Amendment and Vacation Procedures                               Clark County · Public Works · Comprehensive Planning
+
+
+
+
+Applicants should confirm the meeting calendar and posting deadlines with Comprehensive Planning at the time of
+intake; the Advisory Board meets on a fixed monthly schedule and posting deadlines close well in advance of the
+meeting date.
+(b) Planning Commission. Following the Town Advisory Board recommendation, the application is set for a public
+hearing before the Clark County Planning Commission. The Planning Commission acts on the vacation, either
+approving (with or without conditions), continuing, or denying. Approval by the Planning Commission is the
+operative land use decision.
+(c) Order of Vacation. Upon Planning Commission approval and satisfaction of any conditions imposed, staff
+prepares an Order of Vacation describing the right being extinguished, referencing the underlying dedication
+instrument, and reciting the conditions of approval. The Order of Vacation is executed and recorded with the Clark
+County Recorder. The vacation takes effect on recordation of the Order.
+
+3.3 Typical Processing Time
+12 weeks from a complete application to recordation of the Order of Vacation, comprising intake and completeness
+review, referral to affected agencies, Town Advisory Board hearing, Planning Commission hearing, satisfaction of
+any conditions, and preparation and recordation of the Order. Incomplete applications, agency objections requiring
+redesign, and hearing continuances extend the schedule. Applicants should build float into project schedules and
+should not commit to recordation dates dependent on the vacation until the Planning Commission has acted.
+Vacation applications running concurrently with a related Amended Final Map — for example, where public
+right-of-way is being vacated and re-dedicated as private street on the amended plat — must sequence so that the
+vacation records first (or concurrently, at the Recorder's window), so that title flows correctly.
+
+4. OTHER — REALIGNMENT WITHIN THE APPLICANT'S OWN PROJECT
+DESIGN
+A realignment or reconfiguration made entirely within the applicant's own project design — one that does not affect
+any right, easement, dedication, or lot line shown on a recorded map — does not require a County land action.
+Examples include:
+ • Shifting the horizontal alignment of a proposed storm drain within the applicant's own project boundary, where
+    no recorded easement is impacted.
+ • Adjusting the footprint of a detention basin within a parcel dedicated to that purpose, where the parcel boundary
+    is not moved.
+ • Relocating a proposed dry utility trench within an easement already granted on the recorded map, where the
+    easement itself is not changed.
+No amended final map and no vacation is required. However, the applicant must:
+ • Prepare and submit revised improvement plan sheets reflecting the new alignment;
+ • Submit an additional plan check cycle for the affected sheets, at the applicable resubmittal fee;
+ • Reconcile the revision against the current title report and dry utility composite to confirm no recorded easement
+    has, in fact, been affected. Where a recorded easement is impacted, the applicant must return to Section 2
+    (Amended Final Map) or Section 3 (Vacation and Abandonment), as applicable.
+Applicants and their engineers are cautioned that a design revision that appears purely internal on the CAD base may
+in fact cross a recorded easement not carried on the base file. When in doubt, pull the current title report and
+reconcile against the recorded map before committing to the in-house route.
+
+
+
+Clark County · Department of Public Works · Department of Comprehensive Planning
+                                                                                                                  Page 4
+Evergreen procedural guidance — verify current forms and fees at intake.
+Map Amendment and Vacation Procedures                               Clark County · Public Works · Comprehensive Planning
+
+
+
+
+5. FEES, APPLICATION FORMS, AND SUBMITTAL CHECKLIST
+5.1 Fees
+Fees for all three routes are set by the current Clark County fee schedules adopted by the Board of County
+Commissioners:
+ • Amended Final Map — Office of the County Surveyor technical review fee, per sheet; Recorder fees at
+    recordation.
+ • Vacation and Abandonment — Comprehensive Planning application fee, public hearing fee, notice/posting
+    fee, and Recorder fees for the Order of Vacation.
+ • Realignment plan check — Public Works resubmittal fee per plan check cycle for the affected sheets.
+
+Applicants should confirm current fees at intake. Fees are payable at submittal; incomplete fee payment prevents
+intake.
+
+5.2 Application Forms
+Current forms are available at the Clark County Development Services counter and on the Clark County website.
+The forms most commonly required are:
+ • Amended Final Map Application (Public Works · Office of the County Surveyor).
+ • Vacation and Abandonment Application (Comprehensive Planning).
+ • Owner's Consent and Authorization (both routes).
+ • Utility Concurrence / Non-Objection Form (vacation route; not required for amended final map, where
+    signatures are on the mylar itself).
+ • Resubmittal Transmittal (realignment plan check cycles).
+
+Only current forms are accepted. Applicants using downloaded forms should verify the revision date at the footer
+against the current form on file at Development Services before signing.
+
+5.3 Submittal Checklist (Common to All Routes)
+ ■ Correct application form, current revision, fully executed by all fee owners of record.
+ ■ Legal description(s) and exhibit map(s) stamped by a Nevada Professional Land Surveyor.
+ ■ Copy of the recorded instrument(s) affected, with recording reference (book and page).
+ ■ Updated title report or title endorsement, dated within thirty (30) days of submittal.
+ ■ Fees per the current fee schedule, paid at submittal.
+ ■ Contact information for the surveyor of record, engineer of record, and owner's representative.
+ ■ For Amended Final Map: mylars on the current County form; closure calculations; traverse files.
+ ■ For Vacation and Abandonment: agency and utility concurrences (or open items list with contact information);
+     statement of justification.
+ ■ For Realignment: marked-up sheet index showing which sheets are affected and reference to the recorded map,
+     title report, and dry utility composite verifying that no recorded right is affected.
+Incomplete submittals are returned at intake without review.
+
+6. CONTACTS
+
+
+
+
+Clark County · Department of Public Works · Department of Comprehensive Planning
+                                                                                                                  Page 5
+Evergreen procedural guidance — verify current forms and fees at intake.
+Map Amendment and Vacation Procedures                               Clark County · Public Works · Comprehensive Planning
+
+
+
+
+ Public Works — Office of the                  Amended Final Map technical review; boundary and closure questions.
+ County Surveyor
+
+ Public Works — Development                    Improvement plans; realignment plan check cycles.
+ Review
+
+ Department of Comprehensive                   Vacation and Abandonment applications; Town Advisory Board and
+ Planning                                      Planning Commission scheduling.
+
+ Clark County Recorder                         Recordation of Amended Final Maps and Orders of Vacation.
+
+Applicants are strongly encouraged to schedule a pre-application conference before preparing amended map exhibits
+or filing a vacation application. Early identification of the correct route prevents duplicate work and holds project
+schedules together.
+
+
+  This handout is issued as general procedural guidance. It does not modify Clark County Code, Nevada Revised
+  Statutes, or the requirements of any individual conditions of approval. Where a conflict appears between this handout
+  and the governing code or statute, the code or statute controls.
+
+
+
+
+Clark County · Department of Public Works · Department of Comprehensive Planning
+                                                                                                                  Page 6
+Evergreen procedural guidance — verify current forms and fees at intake.
+

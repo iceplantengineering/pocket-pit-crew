@@ -1,0 +1,44 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 13
+enough that the stratum is treated as an effective aquitard between the shallow (unconfined) and deep (confined)
+groundwater regimes. Undrained shear strength Su interpreted from field vane and unconsolidated-undrained
+(UU) triaxial testing on companion Shelby-tube samples is in the range Su = 900 to 1,100 psf, corresponding to
+a stiff clay.
+6.4  Stratum 3 — Dense Sand and Gravel Aquifer (SW-GW)
+Stratum 3 is a very dense well-graded sand and gravel (SW-GW) below El. 720.0. Borings advanced into
+Stratum 3 to a maximum depth El. 648.2 (Boring B-04) confirmed at least 60 ft of continuous dense sand and
+gravel, with SPT N-values consistently at refusal (N ≥ 50 blows per 6 inches). Total unit weight is 130 pcf. This
+stratum is the recommended pile-bearing stratum for deep foundations at Block B (see Section 9). It is a
+confined aquifer beneath the clay aquitard, with a piezometric head substantially above the top of the stratum
+(see Section 7.2).
+7.  GROUNDWATER CONDITIONS
+7.1  Design Water Table — Upper Sand
+Groundwater within the upper SP-SM sand is unconfined, hosted between the top of the clay at El. 738.0 (as its
+lower boundary) and a phreatic surface at approximately El. 742.0. Piezometer readings from the three shallow
+standpipes (B-01, B-03, B-09) taken during the 11/2024 through 02/2025 monitoring period range from
+El. 741.6 to El. 742.4, essentially stable across the record. Groundwater seepage was observed during
+exploratory test-pit excavation in the Block A area at El. 741.8 to El. 742.2.
+The design water table for the Package A project is set at El. 742.0. This elevation is to be used by the
+Structural Engineer of Record and the Architect of Record for hydrostatic uplift on the basement mat, for
+hydrostatic head on the below-grade waterproofing system and for design of the temporary sheeting and
+dewatering system during construction. Because the design water table is stable across a full year of monitoring
+and is consistent with regional experience, no seasonal adjustment or design margin is added above El. 742.0
+for this project.
+7.2  Confined Piezometric Head — Deep Aquifer
+Groundwater within the deep SW-GW sand and gravel aquifer is confined by the CL clay aquitard. Piezometric
+head measured in the two deep piezometers (screened below El. 720.0 in Borings B-04 and B-08) is at El. 738.0
+— essentially at the top of the clay, or about 18 ft above the top of the aquifer itself. Individual readings range
+from El. 737.7 to El. 738.3 across the monitoring period, with no discernible trend and no seasonal variation
+exceeding a few tenths of a foot.
+The physical interpretation is that the deep aquifer is recharged upstream of the site at a higher elevation and
+discharges downstream through the same continuous outwash body; the clay acts as an aquitard that prevents
+equalization of the two heads. The confined piezometric head of El. 738.0 is the elevation to which water will
+rise in any well, boring or excavation that penetrates the clay and exposes the underlying aquifer. Any
+excavation that either (a) penetrates the clay and enters the aquifer, or (b) reduces the effective weight of the
+clay plug between the excavation subgrade and the top of the aquifer, will be subject to upward hydrostatic
+pressure equal to the confined head above the point in question.
+7.3  Monitoring Record and Interpretation
+Table 7-1 — Summary of Groundwater Monitoring, 11/22/2024 through 02/03/2025 (11 rounds; monitoring
+continues)

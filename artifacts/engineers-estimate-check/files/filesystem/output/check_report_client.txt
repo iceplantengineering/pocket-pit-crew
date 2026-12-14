@@ -1,0 +1,235 @@
+==============================================================================
+CHECK: Desert Sage Ranch Phase 3 - Section 2 reconciliation
+==============================================================================
+BASE: /filesystem
+
+PASS: 226   FAIL: 0
+------------------------------------------------------------------------------
+  PASS  memo file exists: /filesystem/Correspondence/Client/Memo_to_Callaway_2026-10-31.docx
+  PASS  estimate file exists: /filesystem/Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx
+  PASS  HGL file exists: /filesystem/Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx
+  PASS  plans file exists: /filesystem/Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf
+  PASS  schedule file exists: /filesystem/Cost Estimates/CC_Unit_Cost_Schedule.pdf
+  PASS  MDS file exists: /filesystem/Reports-Studies/DSR_Master_Drainage_Study.pdf
+  PASS  reconciliation file exists: /filesystem/output/reconciliation.json
+  PASS  source estimate unchanged (mtime not after memo)
+  PASS  source HGL unchanged (mtime not after memo)
+  PASS  source plans unchanged (mtime not after memo)
+  PASS  source schedule unchanged (mtime not after memo)
+  PASS  source MDS unchanged (mtime not after memo)
+  PASS  memo opens as a valid .docx
+  PASS  memo page size is letter 8.5 x 11 in (found 8.50 x 11.00)
+  PASS  memo has usable side margins (>= 0.5 in)
+  PASS  memo has substantive content (57983 characters)
+  PASS  memo contains the expected table set (29 tables)
+  PASS  memo contains date 10/31/2026
+  PASS  memo contains date October 31, 2026
+  PASS  memo contains addressee Garrett Nokes
+  PASS  memo contains addressee Callaway Land Partners
+  PASS  memo contains corrected Section 2 subtotal $1,306,890.00
+  PASS  memo contains net Section 2 change $29,956.00
+  PASS  memo contains revised bond $5,387,000.00
+  PASS  memo contains original Section 2 subtotal $1,276,934.00
+  PASS  memo contains revised construction subtotal $4,886,521.75
+  PASS  memo contains revised estimate total $5,386,521.75
+  PASS  memo contains original bond $5,357,000 superseded
+  PASS  memo contains item 2.03
+  PASS  memo contains item 2.36
+  PASS  memo contains item 2.38
+  PASS  memo contains item 2.44
+  PASS  memo contains Type G flag
+  PASS  memo contains grouted riprap flag
+  PASS  memo contains item 2.99 flag
+  PASS  memo contains signer Max Braddock
+  PASS  memo contains PE of record Jonathan R. Kessler
+  PASS  memo contains Nevada P.E. License No. 14203
+  PASS  memo contains PM title
+  PASS  memo contains Actual rule
+  PASS  memo contains Section 12.02 rounding
+  PASS  memo contains Condition 8
+  PASS  no placeholder text "TBD"
+  PASS  no placeholder text "TODO"
+  PASS  no placeholder text "[insert"
+  PASS  no placeholder text "Lorem"
+  PASS  no placeholder text "XXX"
+  PASS  bottom-line table present
+  PASS  bottom line: original Section 2 = $1,276,934.00
+  PASS  bottom line: net change = +$29,956.00
+  PASS  bottom line: corrected Section 2 = $1,306,890.00
+  PASS  bottom line: construction subtotal = $4,886,521.75
+  PASS  bottom line: Section 9 = $500,000.00
+  PASS  bottom line: estimate total = $5,386,521.75
+  PASS  bottom line: bond = $5,387,000.00
+  PASS  corrected Section 2 schedule table present
+  PASS  corrected schedule has 15 line items (found 15)
+  PASS  corrected schedule sums to $1,306,890.00 (found $1,306,890.00)
+  PASS  schedule contains item 2.03
+  PASS  schedule 2.03 quantity 100 (found 100.0)
+  PASS  schedule 2.03 unit price $138.00 (found $138.0)
+  PASS  schedule 2.03 extension $13,800.00 (found $13800.0)
+  PASS  schedule contains item 2.04
+  PASS  schedule 2.04 quantity 870 (found 870.0)
+  PASS  schedule 2.04 unit price $172.00 (found $172.0)
+  PASS  schedule 2.04 extension $149,640.00 (found $149640.0)
+  PASS  schedule contains item 2.06
+  PASS  schedule 2.06 quantity 687 (found 687.0)
+  PASS  schedule 2.06 unit price $258.00 (found $258.0)
+  PASS  schedule 2.06 extension $177,246.00 (found $177246.0)
+  PASS  schedule contains item 2.08
+  PASS  schedule 2.08 quantity 1334 (found 1334.0)
+  PASS  schedule 2.08 unit price $372.00 (found $372.0)
+  PASS  schedule 2.08 extension $496,248.00 (found $496248.0)
+  PASS  schedule contains item 2.30
+  PASS  schedule 2.30 quantity 12 (found 12.0)
+  PASS  schedule 2.30 unit price $4,850.00 (found $4850.0)
+  PASS  schedule 2.30 extension $58,200.00 (found $58200.0)
+  PASS  schedule contains item 2.34
+  PASS  schedule 2.34 quantity 2 (found 2.0)
+  PASS  schedule 2.34 unit price $3,900.00 (found $3900.0)
+  PASS  schedule 2.34 extension $7,800.00 (found $7800.0)
+  PASS  schedule contains item 2.36
+  PASS  schedule 2.36 quantity 10 (found 10.0)
+  PASS  schedule 2.36 unit price $8,750.00 (found $8750.0)
+  PASS  schedule 2.36 extension $87,500.00 (found $87500.0)
+  PASS  schedule contains item 2.38
+  PASS  schedule 2.38 quantity 22.02 (found 22.02)
+  PASS  schedule 2.38 unit price $685.00 (found $685.0)
+  PASS  schedule 2.38 extension $15,084.00 (found $15084.0)
+  PASS  schedule contains item 2.39
+  PASS  schedule 2.39 quantity 60 (found 60.0)
+  PASS  schedule 2.39 unit price $1,150.00 (found $1150.0)
+  PASS  schedule 2.39 extension $69,000.00 (found $69000.0)
+  PASS  schedule contains item 2.40
+  PASS  schedule 2.40 quantity 2 (found 2.0)
+  PASS  schedule 2.40 unit price $5,400.00 (found $5400.0)
+  PASS  schedule 2.40 extension $10,800.00 (found $10800.0)
+  PASS  schedule contains item 2.42
+  PASS  schedule 2.42 quantity 500 (found 500.0)
+  PASS  schedule 2.42 unit price $86.00 (found $86.0)
+  PASS  schedule 2.42 extension $43,000.00 (found $43000.0)
+  PASS  schedule contains item 2.44
+  PASS  schedule 2.44 quantity 10325.33 (found 10325.33)
+  PASS  schedule 2.44 unit price $9.75 (found $9.75)
+  PASS  schedule 2.44 extension $100,672.00 (found $100672.0)
+  PASS  schedule contains item 2.45
+  PASS  schedule 2.45 quantity 1 (found 1.0)
+  PASS  schedule 2.45 unit price $28,000.00 (found $28000.0)
+  PASS  schedule 2.45 extension $28,000.00 (found $28000.0)
+  PASS  schedule contains item 2.46
+  PASS  schedule 2.46 quantity 1400 (found 1400.0)
+  PASS  schedule 2.46 unit price $34.00 (found $34.0)
+  PASS  schedule 2.46 extension $47,600.00 (found $47600.0)
+  PASS  schedule contains item 2.99
+  PASS  schedule 2.99 quantity 1 (found 1.0)
+  PASS  schedule 2.99 unit price $2,300.00 (found $2300.0)
+  PASS  schedule 2.99 extension $2,300.00 (found $2300.0)
+  PASS  Appendix A structure/depth table present
+  PASS  Appendix A classifies 4 curb-inlet-only structures (found 4)
+  PASS  Appendix A classifies 5 curb-inlet + manhole structures (found 5)
+  PASS  Appendix A classifies 1 manhole + headwall structure (found 1)
+  PASS  Appendix A classifies 4 manhole-only structures (found 4)
+  PASS  Appendix A implies 10 manhole components, matching 10 EA x $8,750 (found 10)
+  PASS  Table 6 labels the manhole-only total 115.74 ft / 22.02 VF
+  PASS  Table 6 shows the all-14-structure total 161.98 ft / 30.10 VF
+  PASS  Appendix A labels the manhole-only total 115.74 ft / 22.02 VF
+  PASS  Appendix A shows the all-14-structure total 161.98 ft / 30.10 VF
+  PASS  line-by-line change table present
+  PASS  change table has 4 change rows (found 4)
+  PASS  change table sums to +$29,956.00 (found $29,956.00)
+  PASS  change 2.03 = +$13,800.00
+  PASS  change 2.38 = +$15,084.00
+  PASS  change 2.44 = +$3,172.00
+  PASS  change 2.35 -> 2.36 = -$2,100.00
+  PASS  bond calculation table present
+  PASS  bond table has row "Revised estimate total"
+  PASS  bond table Revised estimate total original $5,356,565.75 (found $5,356,565.75)
+  PASS  bond table Revised estimate total corrected $5,386,521.75 (found $5,386,521.75)
+  PASS  bond table has row "Bond — rounded up"
+  PASS  bond table Bond — rounded up original $5,357,000.00 (found $5,357,000.00)
+  PASS  bond table Bond — rounded up corrected $5,387,000.00 (found $5,387,000.00)
+  PASS  bond table has row "Construction subtotal"
+  PASS  bond table Construction subtotal original $4,856,565.75 (found $4,856,565.75)
+  PASS  bond table Construction subtotal corrected $4,886,521.75 (found $4,886,521.75)
+  PASS  estimate has 13 Section 2 line items (found 13)
+  PASS  estimate Section 2 sums to $1,276,934.00 (found $1,276,934.00)
+  PASS  estimate Section 1 = $504,191.75 (found 504191.75)
+  PASS  estimate Section 2 = $1,276,934.00 (found 1276934)
+  PASS  estimate Section 3 = $1,037,800.00
+  PASS  estimate Section 4 = $1,031,100.00
+  PASS  estimate Section 5 = $517,200.00
+  PASS  estimate Section 6 = $389,340.00
+  PASS  estimate Section 7 = $40,000.00
+  PASS  estimate Section 8 = $60,000.00
+  PASS  estimate construction subtotal = $4,856,565.75 (found $4,856,565.75)
+  PASS  estimate grand total = $5,357,000 (found 5357000)
+  PASS  estimate total before rounding = $5,356,565.75
+  PASS  HGL workbook has 14 reaches (found 14)
+  PASS  R1-R4 36-inch reach sum 869.58 LF rounds to 870 LF (found 870)
+  PASS  R5-R7 48-inch reach sum 686.51 LF rounds to 687 LF (found 687)
+  PASS  R8-R14 60-inch reach sum 1333.56 LF rounds to 1334 LF (found 1334)
+  PASS  HGL R14 = 240 LF
+  PASS  all C-8 structure stations/rims/invert-outs appear in the plans PDF (missing: [])
+  PASS  C-8 Type G curb-inlet note present in plans PDF
+  PASS  C-8 5-ft manhole note present in plans PDF
+  PASS  C-8 manhole components = 10 (found 10)
+  PASS  C-8 curb-inlet components = 9 (found 9)
+  PASS  C-8 structure count = 14
+  PASS  C-8 manhole-only depth total = 115.74 ft (found 115.74)
+  PASS  C-8 manhole-only additional depth = 22.02 VF (found 22.02)
+  PASS  C-8 all-14-structure depth total = 161.98 ft (found 161.98)
+  PASS  C-8 all-14-structure additional depth = 30.10 VF (found 30.10)
+  PASS  C-9 storage table area 29,450 SF present in plans PDF
+  PASS  C-9 storage table area 32,380 SF present in plans PDF
+  PASS  C-9 storage table area 35,420 SF present in plans PDF
+  PASS  C-9 storage table area 38,600 SF present in plans PDF
+  PASS  C-9 storage table area 41,910 SF present in plans PDF
+  PASS  C-9 storage table area 45,340 SF present in plans PDF
+  PASS  C-9 storage table area 48,900 SF present in plans PDF
+  PASS  C-9 storage table area 52,250 SF present in plans PDF
+  PASS  C-9 storage recomputes to 6.401 ac-ft (target 6.40)
+  PASS  6.40 ac-ft converts to 10,325.33 CY
+  PASS  MDS Rev. 1 Table 4-1 with 6.4 ac-ft present
+  PASS  schedule item 2.03 (30-inch RCP) unit price $138.00/LF present (found ('30-inch RCP', 'LF', '$138.00'))
+  PASS  schedule item 2.04 (36-inch RCP) unit price $172.00/LF present (found ('36-inch RCP', 'LF', '$172.00'))
+  PASS  schedule item 2.06 (48-inch RCP) unit price $258.00/LF present (found ('48-inch RCP', 'LF', '$258.00'))
+  PASS  schedule item 2.08 (60-inch RCP) unit price $372.00/LF present (found ('60-inch RCP', 'LF', '$372.00'))
+  PASS  schedule item 2.30 (Catch basin, Type A, standard curb inlet, depth ≤ 6 ft) unit price $4,850.00/EA present (found ('Catch basin, Type A, standard curb inlet, depth ≤ 6 ft', 'EA', '$4,850.00'))
+  PASS  schedule item 2.34 (Drop inlet, area drain) unit price $3,900.00/EA present (found ('Drop inlet, area drain', 'EA', '$3,900.00'))
+  PASS  schedule item 2.36 (Storm drain manhole, 60-inch dia., depth ≤ 10 ft) unit price $8,750.00/EA present (found ('Storm drain manhole, 60-inch dia., depth ≤ 10 ft', 'EA', '$8,750.00'))
+  PASS  schedule item 2.38 (Storm drain manhole additional depth beyond schedule, per foot) unit price $685.00/VF present (found ('Storm drain manhole additional depth beyond schedule, per foot', 'VF', '$685.00'))
+  PASS  schedule item 2.39 (Junction structure, cast-in-place, sized per plan) unit price $1,150.00/CY present (found ('Junction structure, cast-in-place, sized per plan', 'CY', '$1,150.00'))
+  PASS  schedule item 2.40 (Headwall, cast-in-place, up to 48-inch pipe) unit price $5,400.00/EA present (found ('Headwall, cast-in-place, up to 48-inch pipe', 'EA', '$5,400.00'))
+  PASS  schedule item 2.42 (Riprap, D50 = 12 inches, on filter fabric) unit price $86.00/SY present (found ('Riprap, D50 = 12 inches, on filter fabric', 'SY', '$86.00'))
+  PASS  schedule item 2.44 (Detention basin excavation, in unclassified material) unit price $9.75/CY present (found ('Detention basin excavation, in unclassified material', 'CY', '$9.75'))
+  PASS  schedule item 2.46 (Detention basin fencing, 6-ft chain link with 3-strand barbed) unit price $34.00/LF present (found ('Detention basin fencing, 6-ft chain link with 3-strand barbed', 'LF', '$34.00'))
+  PASS  schedule item 2.45 is "Actual"
+  PASS  recomputed construction subtotal = $4,886,521.75 (found $4,886,521.75)
+  PASS  recomputed estimate total = $5,386,521.75 (found $5,386,521.75)
+  PASS  recomputed revised bond = $5,387,000 (found $5,387,000)
+  PASS  recomputed Revision 0 bond = $5,357,000 (found $5,357,000)
+  PASS  sensitivity table present
+  PASS  sensitivity Type G row uses exact +$7,504.25 / $1,314,394.25
+  PASS  sensitivity access-ramp row = +$7,288.89 / $1,314,178.89
+  PASS  sensitivity Type G + access ramp = +$14,793.14 / $1,321,683.14
+  PASS  sensitivity rows add: $7,504.25 + $7,288.89 = $14,793.14
+  PASS  sensitivity S-1 solely headwall = -$8,750.00 / $1,298,140.00 / $5,378,000
+  PASS  sensitivity S-1 solely manhole = -$5,400.00 / $1,301,490.00 / $5,382,000
+  PASS  memo states the S-1 dual classification is intentional
+  PASS  reconciliation.json loads as valid JSON
+  PASS  reconciliation.json has a units statement
+  PASS  reconciliation.json has an authority map (>= 5 files)
+  PASS  reconciliation.json has at least 3 checks (found 48)
+  PASS  all reconciliation checks have the required fields and status ok/mismatch (0 malformed)
+  PASS  reconciliation.json has at least 3 ok checks (found 36)
+  PASS  reconciliation.json records at least 3 mismatches (found 12)
+  PASS  reconciliation.json has an open_questions list
+  PASS  reconciliation.json no longer lists the S-1 dual count as an open question
+  PASS  no table exceeds the 6.9-in usable page width (violations: [])
+  PASS  corrected Section 2 minus Revision 0 Section 2 = $29,956.00
+  PASS  memo states the $5,357,000 bond is superseded for surety-broker purposes
+  PASS  memo addresses the labor-and-material bond
+  PASS  memo cites Schedule Section 12.02 and Condition 8
+  PASS  memo records the 6.40 ac-ft detention storage basis
+  PASS  memo records the 22.02 VF, 10,325.33 CY and 100 LF quantities
+------------------------------------------------------------------------------
+ALL CHECKS PASSED

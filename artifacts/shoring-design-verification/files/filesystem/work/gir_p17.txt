@@ -1,0 +1,43 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 16
+subgrade elevation without pressure-relief or aquifer-drawdown. The Structural Engineer of Record and the
+Contractor’s dewatering designer are advised that:
+1.  A rigorous base-heave analysis for the plant-room excavation must be performed, comparing the total
+uplift on the base of the clay plug against the total resisting weight of the plug (accounting for the plug’s
+saturated unit weight, its shear strength around the perimeter, and any sheet-pile toe embedment
+penetrating the clay), using an appropriate factor of safety;
+2.  If the base-heave factor of safety is inadequate, pressure-relief wells or vacuum-well
+pressure-drawdown of the confined aquifer are the standard remedies. The relief wells must be located,
+screened and pumped so as to reduce the aquifer head at the excavation subgrade to a value that provides
+an adequate factor of safety against
+for the intended excavation duration; and
+3.  Any temporary sheeting extending into the clay must be designed for the differential head across the
+sheet, which is not the same as the shallow-aquifer head across the shoring above the clay.
+This is the controlling constructability issue for the Block B plant-room and is called out here in the Rev.2 issue
+so that it is explicitly transmitted to the Structural Engineer of Record, the Contractor’s shoring designer and the
+Contractor’s dewatering designer at the earliest possible stage of design.
+8.3  Downdrag on Deep Foundations
+The Block B footprint is raised approximately 12 ft above its natural surface by engineered fill placed
+over a normally-consolidated CLAY 18 ft thick and of low permeability. Primary consolidation of that
+clay under the weight of the new fill was in progress at the date of this issue and, on the coefficients
+measured in the laboratory series, is expected to continue for a period measured in years rather than
+months.
+Deep foundations driven from the raised working grade pass through that consolidating layer. Where the
+surrounding soil settles more than the pile, the relative movement at the pile-soil interface reverses:
+the soil moves down past the shaft instead of the shaft moving down past the soil.
+Over the depth in which that condition applies the interface shear acts downward on the pile. It is an
+additional axial load carried by the pile, not a component of its resistance, and it is superimposed on
+the structural load for as long as consolidation continues.
+The magnitude depends on the thickness of the still-consolidating layer, the interface shear available
+within it and the depth of the neutral plane. Requirements for its treatment in design are set out in
+Section 9.3.
+9.  RECOMMENDATIONS
+9.1  Block C — Spread Footings
+Block C is at existing grade El. 750.0 and requires no engineered fill of consequence. Spread footings founded
+within the upper SP-SM sand may be used. However, the underlying compressible CL clay from El. 738.0 to
+El. 720.0 governs long-term settlement:
+•  Design bearing pressures must be evaluated against both bearing capacity (of the upper sand) and against
+consolidation settlement of the underlying clay. Because the clay is normally-consolidated, the Structural
+base heave

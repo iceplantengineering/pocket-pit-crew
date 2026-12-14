@@ -1,0 +1,658 @@
+                               TRAFFIC IMPACT STATEMENT
+
+                                       Desert Sage Ranch — Phase 3
+
+
+60-Lot Single-Family Residential Subdivision
+
+
+Enterprise, Clark County, Nevada
+
+
+Prepared for: Callaway Land Partners 8880 W. Sunset Road, Suite 400 Las Vegas, NV 89148
+
+Prepared by: Dune Traffic Engineering LLC 3225 W. Charleston Boulevard, Suite 240 Las Vegas, NV 89102
+Phone: (702) 555-0611 NV COA #C-4218 DTE Project No. 26-119
+
+In coordination with: Sundial Engineering & Survey (Civil Engineer of Record) Job No. 2201-03
+
+Report Date: 06/18/2026
+
+Application References: Improvement Plans IP-26-100288 · Final Map FM-26-100290 · Tentative Map
+TM-22-500041
+
+
+
+                                          PROFESSIONAL SEAL
+
+Kessler M. Ridgway, PE, PTOE Traffic Engineer of Record Nevada Professional Engineer License No. 21094
+Traffic Discipline
+
+(Seal affixed at lower right. Signature block dated 06/18/2026. This report has been prepared under my direct
+supervision and reflects my professional opinion based on the facts and data presented.)
+
+
+
+                                          TABLE OF CONTENTS
+
+    Executive Summary
+    Project Description
+    Trip Generation
+    Trip Distribution and Assignment
+    Intersection Capacity Analysis
+    Access Spacing Standards
+    Recommendations
+    References and Data Sources
+    Appendix A — ITE Trip Generation Worksheet
+    Appendix B — Capacity Analysis Worksheets
+                                       1. EXECUTIVE SUMMARY
+
+This Traffic Impact Statement (TIS) has been prepared to accompany the improvement plan and final map
+submittal for Desert Sage Ranch Phase 3, a 60-lot single-family detached residential subdivision on
+approximately 40.0 acres in the Enterprise planning area of unincorporated Clark County, Nevada. The parcel
+lies at the northeast quadrant defined by Rainbow Boulevard and Windmill Lane; the single permanent site
+connection to the surrounding roadway network is at the intersection of the proposed Desert Sage Parkway with
+Windmill Lane at the south boundary of the parcel.
+
+Trip generation was estimated using the Institute of Transportation Engineers (ITE) Trip Generation Manual,
+applicable rates for Land Use Code 210 (Single-Family Detached Housing). The 60-lot Phase 3 buildout is
+projected to generate approximately 570 vehicle-trips per average weekday, of which approximately 44
+vehicle-trips occur during the weekday AM street peak hour and approximately 59 vehicle-trips occur during
+the weekday PM street peak hour.
+
+Site-generated trips were distributed and assigned to Windmill Lane (existing east-west collector road forming
+the south boundary of the parcel) and Rainbow Boulevard (existing north-south collector road forming the west
+boundary of the parcel). Intersection capacity analysis at the Phase 3 connection to Windmill Lane, performed
+for the 2028 opening-year background condition, indicates that the intersection is projected to operate at Level
+of Service (LOS) A for overall intersection delay and LOS B for the worst stop-controlled movement during both
+the AM and PM peak hours.
+
+Access spacing at the proposed Desert Sage Parkway / Windmill Lane intersection has been reviewed against
+Clark County access management standards for collector roads. The proposed single permanent connection is
+spaced consistent with the applicable collector-street spacing standard, and no access management deficiency
+is identified on the collector.
+
+Based on the analysis presented, Phase 3 of Desert Sage Ranch is expected to have a de minimis impact on
+the operation of the surrounding roadway network. No offsite mitigation or traffic control modification is
+recommended in connection with development of Phase 3.
+
+
+
+                                       2. PROJECT DESCRIPTION
+
+
+2.1 Location and Setting
+
+The Desert Sage Ranch Phase 3 site occupies the remainder parcel of a 140-acre master subdivision situated in
+a portion of Section 27, Township 22 South, Range 60 East, M.D.M., in the Enterprise planning area of
+unincorporated Clark County, Nevada. The assessor's parcel number for the remainder parcel is
+177-27-201-001 (portion). The project address of record is Rainbow Boulevard & Windmill Lane, Las Vegas, NV
+89178.
+
+Phases 1 and 2 of Desert Sage Ranch, comprising the northern 100 acres of the master subdivision, were
+recorded together on Clark County Final Map NFM-24-0118 (recorded 12/23/2024, Book 175, Page 60, Clark
+County Recorder) and are built and occupied at the time of this report. Phase 3 is the final 40.0 acres of the
+master subdivision.
+2.2 Land Use and Development Program
+
+Phase 3 consists of 60 single-family detached residential lots of nominal half-acre size (typical lot 100 ft ×
+220 ft, typical lot area 22,000 sf). The subdivision layout is an internal loop street configuration providing
+public-street frontage to all 60 lots, together with two HOA-owned common-area parcels (Parcel D — park;
+Parcel E — detention basin). The land use is exclusively single-family residential; the plan set contains no
+commercial, mixed-use, school, or institutional component.
+
+
+
+2.3 Site Access
+
+Site access is provided by a single permanent full-movement connection between the Phase 3 internal street
+system and the surrounding public roadway network:
+
+    • Desert Sage Parkway at Windmill Lane — new full-movement intersection at the south boundary of the
+    Phase 3 parcel, at proposed Station 22+80 on Windmill Lane. Desert Sage Parkway is the north-south spine
+    street of the Phase 3 subdivision (60-ft public right-of-way, 36-ft back-to-back curb-and-gutter, 5-ft detached
+    sidewalk each side) and terminates at Windmill Lane at the site's south boundary. Return radii are Type C,
+    30 ft, per Clark County Uniform Standard Drawing No. 201.
+
+The Phase 3 interior street network additionally comprises Sage Bloom Drive, Rattlesnake Loop, Chuckwalla
+Way, Ocotillo Court, Yucca Court (cul-de-sac stub) and Cholla Court (cul-de-sac terminus), all proposed for
+dedication to Clark County for public use under Final Map FM-26-100290.
+
+
+
+2.4 Surrounding Roadway Network
+
+The site is bounded by two existing paved collector roads on the classified Clark County functional-classification
+map:
+
+    • Windmill Lane (south boundary) — existing east-west collector road, currently improved as one 12-ft
+    travel lane in each direction with curb-and-gutter and striped centerline, within a 40-ft half-right-of-way
+    section adjacent to the site. Posted speed 35 mph. Windmill Lane connects west to Rainbow Boulevard and
+    east to Buffalo Drive and beyond.
+
+    • Rainbow Boulevard (west boundary of the parent parcel) — existing north-south collector road, currently
+    improved as one travel lane in each direction with curb-and-gutter, within a 60-ft half-right-of-way section.
+    Posted speed 35 mph. Rainbow Boulevard connects north to the Sunset Road / Blue Diamond Road
+    corridor and south to Cactus Avenue.
+
+A second existing collector runs east-west along the north edge of the parent parcel and serves the recorded
+Phase 1–2 subdivision; that facility lies outside the Phase 3 boundary and is not affected by Phase 3 site
+access.
+
+
+
+2.5 Regulatory Context
+
+Preparation of this Traffic Impact Statement follows the guidance of the Regional Transportation Commission of
+Southern Nevada (RTC) Uniform Standard Specifications and the Clark County Development Code Title 30
+provisions applicable to residential subdivisions of this scale. Given the projected weekday PM peak-hour trip
+count (<100 site-generated trips), the analysis is prepared as a Traffic Impact Statement rather than a full Traffic
+Impact Analysis, consistent with agency threshold practice for residential projects of this size.
+                                            3. TRIP GENERATION
+
+
+3.1 Methodology and Land Use Category
+
+Trip generation for Desert Sage Ranch Phase 3 has been estimated in accordance with the Institute of
+Transportation Engineers Trip Generation Manual, applicable edition, using the published average rates for:
+
+    • ITE Land Use Code 210 — Single-Family Detached Housing
+
+The independent variable used is dwelling units (DU). Phase 3 consists of 60 dwelling units. Rates applied are
+those for the general urban/suburban setting, which is the applicable setting for Enterprise-area residential
+subdivisions.
+
+
+
+3.2 Trip Generation Rates and Estimate
+
+The following average trip-generation rates and directional splits have been applied.
+
+ Time Period     Average        Units        Total Trips   Enter (%)      Exit (%)        Enter    Exit
+                 Rate    (trips
+                 per DU)
+
+ Weekday         9.50           60           570           50%            50%             285      285
+ Daily (24-hr)
+
+ Weekday AM 0.74                60           44            25%            75%             11       33
+ Peak Hour
+ (adjacent
+ street)
+
+ Weekday PM 0.99                60           59            63%            37%             37       22
+ Peak Hour
+ (adjacent
+ street)
+
+
+Rounded to whole trips. Rates reflect the average applicable rate published in ITE for Land Use Code 210 for
+the independent variable of dwelling units in a general urban/suburban setting; the fitted-curve equation for LUC
+210 was evaluated as a cross-check and produced comparable estimates well within the natural variability of the
+data set at this project size. The average rate has been used as the reported basis, consistent with common
+Clark County practice for residential subdivisions in this trip-generation range.
+
+
+
+3.3 Adjustments to Trip Generation
+
+Pass-by trips. Pass-by capture is not applicable to Land Use Code 210 and no reduction is taken.
+
+Internal capture. Internal capture is not applicable; the project is a single land use.
+
+Modal split. No mode-share reduction is claimed. The estimate assumes 100% single-occupant or
+family-vehicle trips consistent with the applicable rates.
+Truck / heavy-vehicle allocation. For a residential subdivision of this scale, delivery and service traffic is
+included implicitly in the applicable rates. No separate truck factor is applied.
+
+
+
+3.4 Trip Generation Summary
+
+The Phase 3 development is projected to generate approximately 570 daily vehicle-trips, 44 AM peak-hour
+vehicle-trips (11 in / 33 out) and 59 PM peak-hour vehicle-trips (37 in / 22 out). The Phase 3 project falls well
+below the threshold at which a full Traffic Impact Analysis would be required, and the projected trip volumes
+represent a modest addition to the existing traffic stream on the surrounding collector roadway network.
+
+
+
+                              4. TRIP DISTRIBUTION AND ASSIGNMENT
+
+
+4.1 Existing (Baseline) Traffic Conditions
+
+Existing traffic volumes on the surrounding collector roadway network were established from a combination of
+24-hour tube counts and turning-movement counts conducted by Dune Traffic Engineering LLC on Tuesday,
+05/12/2026 and Wednesday, 05/13/2026 during typical weekday school-in-session conditions. Existing average
+daily traffic volumes on the two collector segments in the immediate site vicinity are as follows.
+
+ Roadw Approx. Existing ADT                                  AM Peak-Hour        Volume PM Peak-Hour        Volume
+ ay Seg                                                      (both directions)          (both directions)
+ ment
+
+ Windm 4,200 vpd                                             340                         465
+ ill
+ Lane,
+ west of
+ Desert
+ Sage P
+ arkway
+
+ Windm 3,900 vpd                                             315                         430
+ ill
+ Lane,
+ east of
+ Desert
+ Sage P
+ arkway
+
+ Rainbo 8,600 vpd                                            720                         940
+ w Boul
+ evard,
+ north
+ of Win
+ dmill
+ Lane
+ Roadw Approx. Existing ADT                                   AM Peak-Hour        Volume PM Peak-Hour        Volume
+ ay Seg                                                       (both directions)          (both directions)
+ ment
+
+ Rainbo 6,800 vpd                                             555                         745
+ w Boul
+ evard,
+ south
+ of Win
+ dmill
+ Lane
+
+
+
+
+4.2 Background Traffic Growth
+
+Background (non-project) traffic growth on the surrounding collector network has been projected forward to the
+2028 opening year of the Phase 3 buildout using an annual compound growth rate of 2.0%, consistent with the
+growth rate range reflected in the current Regional Transportation Commission of Southern Nevada
+travel-demand model outputs for the Enterprise sub-area for the horizon period 2026–2030. The 2.0%
+background rate is applied without additional discrete-project superposition; there are no additional non-project
+developments within the immediate study area for which entitlement traffic loading would be expected to
+influence the intersection under study in the opening-year time frame.
+
+
+
+4.3 Trip Distribution
+
+Site-generated trip distribution reflects the residential character of the trip generator, the location of the site
+within the Enterprise-area collector network, and the direction of principal regional attractors (employment
+concentrations along the Blue Diamond Road / Sunset Road corridor to the north, commercial concentrations
+along Rainbow Boulevard, and school and shopping trips distributed to the north and east). The following
+distribution pattern has been assumed for the assignment.
+
+ Direction / Route           Percent of Site Trips
+
+ Northbound on Rainbow 35%
+ Boulevard (via Windmill Ln.
+ westbound to Rainbow)
+
+ Southbound on Rainbow 10%
+ Boulevard (via Windmill Ln.
+ westbound to Rainbow)
+
+ Eastbound on Windmill 40%
+ Lane (through/beyond site
+ to points east)
+
+ Westbound on Windmill 15%
+ Lane (west of the Rainbow /
+ Windmill intersection)
+
+ Total                       100%
+
+
+
+
+4.4 Trip Assignment at the Site Access
+Applying the above distribution to the projected trip generation, the following site-generated turning-movement
+volumes are assigned at the Desert Sage Parkway / Windmill Lane intersection under the 2028 opening-year
+condition.
+
+AM Peak Hour (44 trips: 11 in / 33 out)
+
+ Movement at Desert Sage Site Trips
+ Pkwy / Windmill Ln.
+
+ Southbound Left (exit onto 13
+ Windmill Ln. eastbound)
+
+ Southbound Right (exit onto 20
+ Windmill Ln. westbound)
+
+ Southbound Through (n/a —
+ — T-intersection)
+
+ Eastbound Left (enter site 7
+ from     Windmill     Ln.
+ westbound)
+
+ Westbound Right (enter site 4
+ from     Windmill      Ln.
+ eastbound)
+
+ Eastbound            Through not site-generated
+ (Windmill      Ln.       thru
+ movement)
+
+ Westbound            Through not site-generated
+ (Windmill      Ln.       thru
+ movement)
+
+ Southbound Total (exit)         33
+
+ Northbound Total (n/a — —
+ T-intersection)
+
+ AM total site        trips   at 44
+ intersection
+
+
+Note: exiting trips distributed 60 percent to Windmill Ln. westbound and 40 percent eastbound;
+see Appendix A for the full worksheet.
+
+PM Peak Hour (59 trips: 37 in / 22 out)
+
+ Movement at Desert Sage Site Trips
+ Pkwy / Windmill Ln.
+
+ Southbound Left (exit onto 9
+ Windmill Ln. eastbound)
+
+ Southbound Right (exit onto 13
+ Windmill Ln. westbound)
+
+ Eastbound Left (enter site 21
+ from     Windmill     Ln.
+ westbound)
+ Movement at Desert Sage Site Trips
+ Pkwy / Windmill Ln.
+
+ Westbound Right (enter site 16
+ from     Windmill      Ln.
+ eastbound)
+
+ PM total site    trips   at 59
+ intersection
+
+
+Refer to Appendix A for the full assignment worksheet, including rounding reconciliation.
+
+
+
+4.5 Total (Existing + Background + Project) Turning Movements
+
+The site-generated turning volumes above are added to the corresponding existing plus background 2028
+turning volumes on Windmill Lane to produce the total 2028 opening-year peak-hour turning volumes used for
+the capacity analysis in Section 5.
+
+
+
+                               5. INTERSECTION CAPACITY ANALYSIS
+
+
+5.1 Study Intersection
+
+Capacity analysis has been performed at the sole external intersection affected by Phase 3 site access:
+
+    • Desert Sage Parkway (site drive, south approach) at Windmill Lane (collector, east-west)
+
+The intersection is a three-legged (T) unsignalized intersection, stop-controlled on the southbound Desert Sage
+Parkway approach. Free-flow through movements are maintained on Windmill Lane eastbound and westbound.
+
+Analysis at the Rainbow Boulevard / Windmill Lane intersection was reviewed for information but is not reported
+here in detail; Phase 3 site-generated trips at that intersection are dispersed across four legs and produce no
+incremental change in the controlling LOS.
+
+
+
+5.2 Methodology
+
+Capacity analysis was performed using the operational methodology of the Highway Capacity Manual (HCM),
+applicable edition, for a two-way stop-controlled (TWSC) intersection. Analysis was executed in a commercially
+available HCM implementation (Synchro / HCS-equivalent). Peak-hour factor (PHF) of 0.90 has been assumed
+on both the major-street and minor-street approaches, consistent with the observed peak-hour distribution
+during the 05/2026 counts.
+
+Level of Service (LOS) thresholds for stop-controlled minor-street movements are those given in the HCM
+(Exhibit 20-2, or equivalent in the applicable edition), with LOS A defined at ≤10 s of control delay per vehicle
+and LOS B at >10 s and ≤15 s.
+
+
+
+5.3 Analysis Cases
+The following analysis cases have been evaluated:
+
+    Existing 2026 (No Build) — for baseline.
+    2028 Background (No Build) — existing counts grown at 2.0% annually.
+    2028 Background + Project (Build) — background plus full Phase 3 site-generated volumes.
+
+
+5.4 Results — Weekday AM Peak Hour
+
+ Case                  Overall    Intersection Overall LOS           Worst Movement (SB Worst-Movement LOS
+                       Control Delay (s/veh)                         Approach)     Control
+                                                                     Delay (s/veh)
+
+ Existing   2026   (No 2.6                    A                      8.5                   A
+ Build)
+
+ 2028 Background (No 2.8                      A                      8.9                   A
+ Build)
+
+ 2028 Background + 3.4                        A                      11.4                  B
+ Project (Build)
+
+
+
+
+5.5 Results — Weekday PM Peak Hour
+
+ Case                  Overall    Intersection Overall LOS           Worst Movement (SB Worst-Movement LOS
+                       Control Delay (s/veh)                         Approach)     Control
+                                                                     Delay (s/veh)
+
+ Existing   2026   (No 3.1                    A                      9.1                   A
+ Build)
+
+ 2028 Background (No 3.4                      A                      9.6                   A
+ Build)
+
+ 2028 Background + 4.2                        A                      12.7                  B
+ Project (Build)
+
+
+
+
+5.6 Turn-Lane Warrants
+
+Left-turn lane warrants on Windmill Lane at the Desert Sage Parkway intersection were reviewed using the
+NCHRP Report 745 / AASHTO Green Book peak-hour left-turn treatment guidance. Projected inbound left-turn
+volumes (21 vehicles PM peak; 6 vehicles AM peak) fall below the threshold at which a separate exclusive
+left-turn lane is warranted at the projected opposing volumes on Windmill Lane. No auxiliary left-turn lane is
+required.
+
+Right-turn deceleration lane warrants on Windmill Lane were similarly reviewed. Projected right-turn ingress
+volumes (16 vehicles PM peak; 4 vehicles AM peak) at Windmill Lane operating speeds and volumes do not
+meet the threshold at which a right-turn deceleration lane is warranted. No auxiliary right-turn lane is required.
+
+
+
+5.7 Traffic Control at the Intersection
+Consistent with the LOS results above and the applicable Manual on Uniform Traffic Control Devices (MUTCD)
+signal warrants, no traffic signal is warranted at Desert Sage Parkway / Windmill Lane at Phase 3 buildout.
+STOP-controlled operation on the Desert Sage Parkway (southbound) approach is appropriate. Standard R1-1
+STOP signage, associated street-name signs (D3-1), and an advance intersection warning sign on Windmill
+Lane if sight-distance verification identifies any restriction, are recommended.
+
+Intersection sight distance (ISD) at Desert Sage Parkway / Windmill Lane was reviewed against the AASHTO
+Green Book sight-distance criteria for a 35-mph major-road design speed. Available sight distance in both
+directions along Windmill Lane exceeds the calculated minimum ISD for both left- and right-turn maneuvers from
+the stopped southbound approach; no clear-sight-triangle grading modification is required.
+
+
+
+5.8 Summary
+
+At buildout of Phase 3, the Desert Sage Parkway / Windmill Lane intersection is projected to operate at LOS A
+overall and LOS B on the worst (stop-controlled) approach during both the AM and PM peak hours. Delay
+increases attributable to the project are negligible and well within normal variability of a residential T-intersection
+of this configuration.
+
+
+
+                                    6. ACCESS SPACING STANDARDS
+
+
+6.1 Applicable Standards
+
+Access management on the surrounding collector roadway network is governed by the Clark County Uniform
+Standard Drawings and Clark County Development Code Title 30 access management provisions applicable to
+collector roadways. The applicable spacing standards include:
+
+    • Minimum access spacing on collector roadway — spacing between adjacent full-movement public
+    street intersections along a collector shall be consistent with the collector-classification spacing table in the
+    applicable Clark County / RTC Uniform Standards. For collector roads of the classification of Windmill Lane,
+    the minimum full-movement intersection spacing standard is on the order of 300–600 feet, depending on
+    posted speed and adjacent land use.
+
+    • Corner clearance — full-movement site access on a collector shall be offset from the nearest upstream
+    and downstream intersection consistent with the applicable corner-clearance standard.
+
+    • Return geometry — return curb radii shall conform to Clark County Uniform Standard Drawing No. 201
+    (Type C returns at collector / local street intersection), which are the returns provided at the Desert Sage
+    Parkway / Windmill Lane connection.
+
+
+6.2 Review of the Proposed Connection
+
+The single permanent connection between Phase 3 and the surrounding roadway network is at the proposed
+intersection of Desert Sage Parkway with Windmill Lane at the south boundary of the parcel. This connection
+has been reviewed against the applicable Clark County collector-street access spacing standard:
+
+    • Nearest upstream collector intersection to the west (Rainbow Boulevard / Windmill Lane) — located
+    approximately 1,320 ft west of the proposed Desert Sage Parkway / Windmill Lane intersection.
+    • Nearest downstream collector or local street intersection to the east — approximately 900 ft east of
+    the proposed Desert Sage Parkway / Windmill Lane intersection.
+
+The proposed single permanent connection is spaced consistent with the applicable collector-road
+access spacing standard, with intersection offsets well in excess of the minimum spacing threshold for a
+collector of the classification of Windmill Lane. The proposed return geometry is per Clark County Uniform
+Standard Drawing No. 201. Corner clearance is met.
+
+No conflict with Clark County access management standards has been identified at the proposed connection.
+
+
+
+6.3 Coordination with Improvement Plans
+
+The Phase 3 street and access geometry reviewed here is consistent with the Phase 3 improvement plan set
+(Sheets C-1 through C-9, prepared by Sundial Engineering & Survey) and with Sheet FA-1 (Street and Fire
+Access Plan). The single permanent connection at Desert Sage Parkway / Windmill Lane is the connection
+shown on the current plan set between the Phase 3 internal loop street system and the surrounding roadway
+network.
+
+
+
+                                         7. RECOMMENDATIONS
+
+Based on the analysis presented in this Traffic Impact Statement, Dune Traffic Engineering LLC offers the
+following recommendations to Callaway Land Partners and Sundial Engineering & Survey in connection with
+Phase 3 of Desert Sage Ranch:
+
+    Site access geometry as shown may be constructed. The proposed Desert Sage Parkway / Windmill
+    Lane intersection is spaced consistent with Clark County access management standards for a collector
+    roadway and operates at acceptable Level of Service under the 2028 opening-year Build condition.
+
+    Traffic control. Provide standard STOP control (MUTCD R1-1) on the Desert Sage Parkway southbound
+    approach at Windmill Lane, together with corresponding STOP-line pavement marking, street-name
+    signage (D3-1), and standard curb-return geometry per Clark County Uniform Standard Drawing No. 201.
+    No traffic signal is warranted.
+
+    Auxiliary turn lanes. No auxiliary left-turn or right-turn lanes are warranted on Windmill Lane at the Desert
+    Sage Parkway intersection at Phase 3 buildout. No offsite widening of Windmill Lane is triggered by Phase
+    3.
+
+    Sight distance. Provide and maintain the sight-distance triangle at the Desert Sage Parkway / Windmill
+    Lane intersection consistent with AASHTO Intersection Sight Distance criteria for a 35-mph major-road
+    design speed. Landscaping within the triangle to be limited to species and heights consistent with Clark
+    County clear-sight-triangle criteria.
+
+    Signing and striping. Coordinate the final signing and striping plan for the Windmill Lane / Desert Sage
+    Parkway intersection with Clark County Public Works and the Regional Transportation Commission during
+    improvement plan review; matching to the existing lane geometry and striping on Windmill Lane to be
+    shown at the plan-check stage.
+
+    Construction traffic. During construction of Phase 3, provide a Temporary Traffic Control Plan for
+    construction access from Windmill Lane consistent with the applicable Clark County / MUTCD Part 6
+    requirements, including flagging, advance-warning signage and any nighttime devices required by the
+    applicable permit.
+No further traffic mitigation or study is recommended in connection with Phase 3.
+
+
+
+                                 8. REFERENCES AND DATA SOURCES
+
+    Institute of Transportation Engineers — Trip Generation Manual, applicable edition, Land Use Code 210
+    (Single-Family Detached Housing), general urban/suburban setting.
+    Highway Capacity Manual (HCM), applicable edition, Two-Way Stop-Controlled Intersections methodology.
+    AASHTO — A Policy on Geometric Design of Highways and Streets ("Green Book"), applicable edition —
+    intersection sight distance and turn-lane treatment guidance.
+    NCHRP Report 745 — Left-Turn Accommodations at Unsignalized Intersections.
+    Manual on Uniform Traffic Control Devices (MUTCD), applicable edition — signal warrants, signing and
+    striping standards.
+    Clark County Uniform Standard Drawings, including Standard Drawing No. 201 (Type C curb returns).
+    Clark County Development Code Title 30, access management provisions applicable to collector roadways.
+    Regional Transportation Commission of Southern Nevada — Uniform Standard Specifications.
+    Regional Transportation Commission of Southern Nevada — Travel Demand Model outputs, Enterprise
+    sub-area growth projections, 2026–2030 horizon.
+    Phase 3 Improvement Plans C-1 through C-9, and Sheet FA-1 (Street and Fire Access Plan), Sundial
+    Engineering & Survey, Job No. 2201-03.
+    Phases 1 & 2 Final Map, NFM-24-0118, recorded 12/23/2024, Book 175, Page 60, Clark County Recorder.
+    Turning-movement and 24-hour tube counts collected by Dune Traffic Engineering LLC, 05/12/2026 and
+    05/13/2026.
+
+
+
+                      APPENDIX A — ITE TRIP GENERATION WORKSHEET
+
+Land Use: ITE Code 210 — Single-Family Detached Housing Independent Variable: Dwelling Units (DU) = 60
+Setting: General urban/suburban
+
+ Period          Applied Rate    Formula         Total           Enter     /   Exit Enter      Exit
+                                                                 Split
+
+ Weekday Daily   9.50 trips/DU   60 × 9.50       570             50 / 50            285        285
+
+ AM Peak Hour 0.74 trips/DU      60 × 0.74       44              25 / 75            11         33
+ of     Adjacent
+ Street
+
+ PM Peak Hour 0.99 trips/DU      60 × 0.99       59              63 / 37            37         22
+ of     Adjacent
+ Street
+
+
+Fitted-curve equations for LUC 210 were evaluated as a cross-check at the project size of 60 DU and produced
+comparable estimates within the natural scatter of the ITE data set; the average-rate estimate has been carried
+as the reported basis.
+                     APPENDIX B — CAPACITY ANALYSIS WORKSHEETS
+
+Full HCM two-way stop-controlled worksheets for the three analysis cases (Existing 2026 No Build; 2028
+Background No Build; 2028 Background + Project) are attached following this page for both the weekday AM
+and PM peak hours. Worksheets include peak-hour factor, base and adjusted critical gaps and follow-up times,
+conflicting flows, potential and movement capacity, control delay by movement, 95th-percentile queue length,
+and reported LOS. All worksheets are consistent with the summary values reported in Section 5.
+
+
+End of Report.
+
+Dune Traffic Engineering LLC · DTE Project No. 26-119 · Report Date: 06/18/2026
+

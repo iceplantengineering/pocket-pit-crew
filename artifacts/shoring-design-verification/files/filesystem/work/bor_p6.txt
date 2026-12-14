@@ -1,0 +1,90 @@
+KELBROOK GEOTECHNICAL, INC.
+Appendix A — Boring Logs & Groundwater Monitoring
+KGI-2024-0417 — Birchwood Village Package A Prepared by Thomas Kilbray, Geotechnical Field Technician
+Page 6
+BORING LOG — B-03
+Project
+Birchwood Village Package A — KGI-2024-0417
+Location
+Block A / Block B transition, podium bay 3
+Ground Surface Elevation
+El. 745.4 ft
+Total Depth
+60 ft (Total Depth El. 685.4 ft)
+Date Drilled
+11/01/2024 – 11/02/2024
+Drilling Method
+4¼-in ID HSA to El. 720; mud-rotary below
+Hammer
+140-lb automatic, ASTM D1586
+Water Level on Drilling
+Encountered El. 742.1 (24-hr stab. El. 742.0)
+Logged By
+Thomas Kilbray, Geotechnical Field Technician
+Depth (ft)
+Elev (ft)
+Sample
+N (bpf)
+W (%)
+USCS
+Description
+0.0–3.0
+745.4–742.4
+S-1
+7
+12
+—
+Topsoil / fill; silty topsoil
+3.0–7.5
+742.4–737.9
+S-2, S-3
+15, 19
+11, 20
+SP-SM
+SP-SM upper sand; medium-dense; wet below El. 742
+7.5–12.5
+737.9–732.9
+S-4, S-5
+8, 9
+25, 26
+CL
+CL clay aquitard; stiff
+12.5–17.5
+732.9–727.9
+S-6
+10
+27
+CL
+CL; stiff
+17.5–22.5
+727.9–722.9
+S-7
+11
+26
+CL
+CL; stiff
+22.5–25.4
+722.9–720.0
+S-8
+13
+25
+CL
+Base of clay El. 720.0
+25.4–30.0
+720.0–715.4
+S-9
+REF
+7
+SW-GW
+SW-GW dense sand and gravel
+30.0–60.0
+715.4–685.4
+S-10 to
+S-15
+REF
+5–8
+SW-GW
+SW-GW; N ≥ 50/6 in throughout; drilling terminated 60
+ft
+Instrumentation: Shallow standpipe piezometer, 2-in ID PVC, 10-ft slotted screen set El. 745 to El. 735 in upper SP-SM
+sand; sand-pack filter, bentonite seal; flush-mount monument box at grade.

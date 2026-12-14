@@ -1,0 +1,23 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 20
+The professional services described herein were performed in accordance with generally accepted geotechnical
+engineering practice in the State of Ohio at the time this report was prepared. No other warranty, express or
+implied, is made.
+11.  APPENDICES
+The following appendices are furnished as separate deliverables in support of this report:
+Appendix A — Boring Logs and Groundwater Monitoring Record
+Appendix B — Laboratory Consolidation Test Data (ASTM D2435)
+Vantree Materials Testing, LLC laboratory report on one-dimensional consolidation testing of Shelby-tube
+samples B-06 U3 and B-08 U2, including e-log p' plots, Casagrande construction for σ'p, and
+time-consolidation curves. Reference: Consolidation_Test_Data_D2435.xlsx.
+End of Report — Kelbrook Project No. KGI-2024-0417, Rev.2, dated 02/14/2025.
+This Revision 2 issue of the Geotechnical Investigation Report for Birchwood Village Package A supersedes
+Revision 1 dated December 12, 2024, in its entirety, and has been prepared by Kelbrook Geotechnical, Inc.,
+1120 Kinnear Road, Columbus, Ohio 43212, for the use of Thornbury State University and its authorized
+representatives on the Birchwood Village Expansion Program.
+Individual logs for Borings B-01 through B-09, including SPT records, sample recovery, soil classifications
+and installation details of the shallow standpipe and deep piezometers, together with the tabulated groundwater
+monitoring readings from 11/22/2024 through the current monitoring round, and a schematic boring-location
+plan for the site. Reference: Boring_Logs_and_GW_Monitoring_B01-B09.pdf.

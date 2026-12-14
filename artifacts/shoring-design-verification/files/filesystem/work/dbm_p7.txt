@@ -1,0 +1,50 @@
+Calloway Braddock Structural Engineers, LLC
+CB-DBM-001  Rev.2  |  11/14/2025
+Design Basis Memorandum — Birchwood Village Expansion, Package A
+Page 7
+Interstory drift limits per Table 12.12-1 (0.015hsx for Risk Category III) apply at each Block; wind drift limit
+h/400 at cladding interfaces per project criterion.
+6.4 Soil and Foundation Combinations
+Bearing pressure at spread footings and pile-cap contact stresses are checked under ASCE 7-16 §2.4.1 ASD
+combinations. Downward pile service load 180 kips per pile is checked against allowable geotechnical capacity
+as established in CB-GEO-004; net uplift under 0.9D combinations is checked separately.
+7. STRUCTURAL SYSTEMS SUMMARY
+7.1 Basement Mat under Blocks A and B
+A cast-in-place reinforced concrete mat foundation supports Blocks A and B and the shared basement level.
+• Underside of mat: El. 731.5 ft
+• Top of mat: El. 734.5 ft
+• Thickness: 3.0 ft (nominal, uniform beneath both blocks)
+• Concrete: f′c = 5,000 psi (Mix 03-CD-A)
+• Reinforcement: ASTM A706/A706M Grade 60, top and bottom mats
+• Self-weight 450 psf; superimposed permanent load 250 psf (floor topping 50 psf + basement fitout 200 psf)
+• Design water table El. 742.0 → 10.5 ft head above mat underside
+• The mat is checked for flexure, one-way and two-way shear at column locations, and for stability against
+calculation.
+7.2 Deep Foundations — Block B
+Because Block B founds over engineered fill placed on normally-consolidated clay, Block B loads are transferred
+through driven pipe piles to the dense sand-and-gravel bearing stratum below El. 720.0.
+Parameter
+Value
+Pile type
+Closed-end driven pipe pile, ASTM A252 Grade 3
+Pile diameter
+16 in
+Nominal wall thickness
+0.500 in (structural), with corrosion allowance
+Pile length
+62 ft (from cut-off El. ≈ 748 to tip)
+Tip elevation range
+El. 686 to El. 690
+Bearing stratum
+Dense SW-GW sand and gravel below El. 720.0
+Design service load per pile
+180 kips
+Number of piles (Block B group)
+48
+Installation criteria
+Pile design (CB-GEO-004) shall address end bearing, shaft resistance in the confined aquifer below the neutral
+Section 6.2 applied to check net uplift under wind and seismic.
+plane. Load effects associated with the recently placed engineered fill and
+the underlying clay shall be evaluated per the delegated pile design. Load combinations for pile design use ASCE 7-16 §2.3 with the counteracting combination in
+stability per the applicable code combinations. See CB-STR-011 for the
+Driving resistance and PDA per the delegated pile-installation criteria

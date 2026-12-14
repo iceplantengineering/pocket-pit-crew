@@ -1,0 +1,89 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 6
+SECTION 3 — SUBSURFACE CONDITIONS AND SOIL PARAMETERS
+3.1 Stratigraphy
+The subsurface profile in the Block B plant-room excavation footprint is taken from the Geotechnical Report
+(R-1), specifically borings B-04 and B-06, which fall within the footprint, and borings B-07 and B-08 adjacent to
+the basement mat. The profile adopted for design is summarized as follows:
+Stratum
+Elevation Range
+USCS
+Description
+Engineered structural fill
+(Block B footprint)
+El. 750.0 to El. 738.0
+—
+Compacted granular fill placed
+over stripped clay, 10–11/2025
+Upper Sand
+Absent beneath Block B
+SP-SM
+Present over Blocks A and C only
+Compressible Clay Aquitard
+El. 738.0 to El. 720.0
+CL
+Normally-consolidated, medium
+plasticity clay, 18 ft thick
+Deep Sand and Gravel
+Below El. 720.0
+SW-GW
+Dense sand and gravel
+The full 24 ft of excavation from El. 750.0 to El. 726.0 removes the engineered fill and the upper 12 ft of the CL
+clay aquitard. The sheet-pile toe at El. 722.0 sits within the CL clay stratum, 2 ft above its base.
+3.2 Soil Design Properties
+The design values below are adopted from the Geotechnical Report (R-1), Section 6 and Table 6.2, together with
+the total unit weights carried forward on the Design Basis Memorandum (R-6) as governing profile values.
+Stratum
+γ_total (pcf)
+φ' (deg)
+c' (psf)
+s_u (psf)
+Ka
+Kp
+Engineered Fill (SP-SM)
+118
+32
+0
+—
+0.307
+3.25
+Clay Aquitard (CL) — long-term drained
+120
+26
+100
+—
+0.390
+2.56
+Clay Aquitard (CL) — short-term undrained
+120
+—
+—
+1,400
+—
+—
+Blended profile above subgrade (12 ft fill /
+12 ft clay)
+119 (avg)
+30 (avg)
+0 (design)
+—
+0.333
+3.00
+3.3 Design Approach — Blended Profile
+For the calculation of the active pressure diagram behind the wall from working grade El. 750.0 down to
+subgrade El. 726.0, a blended profile is adopted using a weighted average total unit weight of 119 pcf and an
+equivalent effective friction angle of 30° (giving Ka = 0.333, Kp = 3.00). The blended profile provides a
+conservative envelope that:
+• (a) does not credit any cohesion contribution from the clay,
+• (b) treats both strata as frictional with a single unified Ka, and
+• (c) reproduces the vertical stress at subgrade within 1% of the layered calculation.
+This is a standard simplification for the design of temporary sheet-pile walls of this proportion. The
+blended-profile assumption is checked against a layered calculation in Section 5.3.
+3.4 Groundwater Assumption for the Design Case
+Per Section 2 above, and consistent with Reference R-3 (Contractor's dewatering plan, Submittal 31-DW-A), the
+excavation is to be drawn down per Contractor's dewatering plan. Accordingly, the design case treated in
+these calculations assumes dry conditions from working grade El. 750.0 down to subgrade El. 726.0 for the
+duration of the temporary works. No pore water pressure is carried in the active or passive earth-pressure
+diagrams below.

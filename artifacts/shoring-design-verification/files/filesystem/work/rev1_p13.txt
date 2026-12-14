@@ -1,0 +1,32 @@
+Kesterline Engineering, PC
+Submittal 31-SH-B  |  Rev.1  |  Block B Plant-Room Shoring Calculations
+Birchwood Village Expansion Program — Package A
+Page 13
+SECTION 8 — SLIDING AND OVERTURNING CHECK
+8.1 Sliding
+The wall does not translate horizontally as a rigid body because it is restrained by the tieback anchor at El. 745.5
+(see Section 10) and by the passive block below subgrade. The tieback horizontal reaction (15.4 kips/ft, per
+Section 7.3) is the direct restraint against horizontal translation of the upper wall; the passive block restrains
+translation of the toe. Sliding is therefore not a rigid-body failure mode for this wall configuration; the applicable
+checks are the anchor pull-out (Section 10) and the toe embedment (Section 9).
+For completeness, and treating the sheet-pile section conservatively as a floating rigid strip with only the passive
+block available for restraint (i.e., without any tieback contribution), the sliding factor of safety is:
+FS_sliding = P_p / P_A = 3,740 / (17,844 − 4,120 − 332)
+           = 3,740 / 13,392 = 0.28
+This is the "wall-free" sliding number and confirms that the tieback is essential to global stability. With the
+tieback engaged (Section 10), sliding is fully restrained.
+8.2 Overturning About the Toe
+The wall as a rigid strip pivots about the toe at El. 722.0. Taking moments about the toe:
+Total driving moment M_o about toe:
+Earth pressure triangle:      11,400 · 12.0 = 136,800 ft-lb/ft
+Surcharge rectangle above:     1,992 · 16.0 =  31,872 ft-lb/ft
+Earth pressure below subgrade: 4,120 · 2.0  =   8,240 ft-lb/ft
+Surcharge below subgrade:        332 · 2.0  =     664 ft-lb/ft
+                                 M_o        = 177,576 ft-lb/ft
+Total resisting moment M_r about toe:
+Tieback reaction (15,354 lb/ft at El. 745.5):  arm = 23.5 ft
+   Moment = 15,354 · 23.5 = 360,819 ft-lb/ft
+Passive block (2,490 lb/ft at El. 724.0):  arm = 2.0 ft
+   Moment = 2,490 · 2.0    =   4,980 ft-lb/ft
+                              M_r = 365,799 ft-lb/ft
+FS_overturning = M_r / M_o = 365,799 / 177,576 = 2.06 > 1.5 required — OK

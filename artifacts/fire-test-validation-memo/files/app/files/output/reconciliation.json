@@ -1,0 +1,266 @@
+{
+  "units": "SI internal. Endurance and all time quantities in minutes (min); temperature in degrees Celsius (°C), with temperature rises in °C (numerically identical to K); assembly detail in millimetres (mm); global geometry in metres (m); pressure in pascals (Pa), with psf retained only where the structural basis is quoted (1 psf = 47.88 Pa); uncertainty and error in minutes (min); percentages dimensionless; SHA-256 digests are hexadecimal identifiers, not physical quantities.",
+  "authority": {
+    "Firm/QA/CFDME_Validation_Procedure_rev2.pdf": "Governing. Defines S, D, E = S − D, u_val, acceptance criterion |E| ≤ 10% of D, source-of-D rules in §6, E119-vs-wildfire scope limitation in §7, and stamp boundary in §9.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf": "Governing for D and for the E119 criteria. Certified third-party test report RBFMT-25-0918; D = 118 min single-point at TC-6; average criterion 163 min; initial ambient 21.0 °C; specimen 3.05 m × 3.05 m.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/Ironwood_certification_memo_20250929.pdf": "Governing for the certification and rating boundary. IWFPE-CERT-25-0374 certifies 1 h (60 min), tabulates the assembly, identifies the 2 h (120 min) rung, and states no other party may certify or restate the rating.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/E119_companion_sim_results.csv": "Governing for S only. Companion-run output labelled OAS-WUI-01_revC; S = 131 min single-point crossing and 176 min average crossing. No E119 case setup, mesh, or solver log is on file, so traceability rests on this CSV and its header.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/burn_data_original_vs_revised.csv": "Not admissible for D. Client-prepared comparison sheet; revised 129 min is a client amendment without the three documents required by Validation Procedure rev 2 §6 (reissued report, calibration certificate, supersession statement). Recorded, not adopted.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Correspondence/20251009_Rennert_revised_burn_data.eml": "Not admissible for D. Transmits the client revision and states a post-test calibration correction; it is not a laboratory revision and does not satisfy Validation Procedure rev 2 §6.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx": "Draft, unreviewed. Its §7 stub prediction S = 131 min agrees with the run and is carried forward as a prediction; the stub is not a validation and is replaced by Appendix A of the memo.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revC.FCStd": "Geometry of record under the signed SOW. Parameters match every Ironwood §1.2 tabulated value. Its actual SHA-256 does not match the only mesh log's recorded digest; extents are 1830 mm × 305 mm × 2745 mm.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revD.FCStd": "Ignored for this validation and outside the certification and SOW. Adds a 610 mm parapet, total height 3355 mm, 50 mm coping, 25 mm drip overhang; not the run geometry.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS_wall_assembly_section.png": "Supporting drawing only. OAS-WA-305mm-DW Rev A, 09/15/2025, scale NOT TO SCALE; shows 50 mm outer leaf, 205 mm air cavity, 50 mm inner leaf, 305 mm system, no parapet. Section only; no plan extent.",
+    "Firm/Standards/CFDME_Units_SOP_rev2.pdf": "Governing for units. Requires SI internally, unit adjacent to every numeric value, 1 psf = 47.88 Pa, and magnitude sanity checks in §4.",
+    "Firm/QA/CFDME_QA_Verification_Standard_rev3.pdf": "Governing for verification. Requires D*/dx and Pope resolved-TKE in the Verification body for LES; GCI not valid for LES. Basis for open checklist item 4.",
+    "Firm/Standards/CFDME_Standards_Digest_rev1.pdf": "Supporting restatement of ASTM E119, ASME V&V 20, and ASCE 7-22 clauses cited by the firm procedures; it does not supply project values and is not used in place of the licensed standards or the project documents.",
+    "Firm/Standards/Reference_Cases/fireFoam_transient_controlDict.txt": "Supporting firm reference for transient fireFoam LES time control (adjustTimeStep yes, maxCo 0.9, writeControl adjustableRunTime). The live OAS controlDict departs from it; basis for open checklist item 3.",
+    "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf": "Governing for fire physics. Requires fireFoam LES with EDC and fvDOM, temperature-dependent solid properties in §3.5, transient time-step control in §4, multi-region CHT with factor-4 tie–concrete refinement in §6, and no cross-regime transfer in §7. Basis for rework.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Contracts/CFDME-2025-041_SOW_signed_20251008.pdf": "Governing for scope. Geometry of record is OAS-WUI-01_revC; revD is outside scope; §3.1 and §3.2 are separate load cases; §8 requires a change order for out-of-scope work.",
+    "Firm/QA/Reviews/CFDME-2025-041_peer_review_checklist.docx": "Governing checklist. Items 2, 3, 4, 5, 6, 7, 9, 10 are open as of 10/09/2025; item 6 is closed by this memo; items 2, 3, 4, 5, 7, 9, 10 remain open.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_windload_basis_memo.pdf": "Governing for the structural wind-load basis only. Establishes +12.4 psf = +594 Pa windward pressure; used for the checklist item 9 cross-check, not for the E119 validation.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case_windload/postProcessing/interim_wall_pressures.csv": "Not admissible as a pressure rollup. Reports 12.4 Pa where the wind-load basis requires 594 Pa; magnitude defect under Units SOP rev 2 §4. Basis for keeping checklist item 9 open.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_interim_summary_draft.docx": "Draft, unreviewed and not an authority. Repeats the 12.4 Pa error and draws an unsupported 'wind does not govern' conclusion; kept out of this validation.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/system_archive/OAS_case_setup_from_DWA.txt": "Read as evidence of non-compliance, not as a method. Records rhoSimpleFoam steady RANS, kOmegaSST, no combustion, no radiation, adiabatic walls, no CHT, inherited from the DWA high-altitude aerospace case, with a 26,500 Pa / 223 K / 0.4 kg/m3 freestream that conflicts with the 308.15 K (35 degC) initialization in the only solve log; prohibited by Modeling Standard rev 4 §§3, 5, 6, 7.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/system/controlDict": "Evidence of non-compliance, not a governing method. Sets adjustTimeStep no, writeControl timeStep, and an iteration-style endTime, contrary to Modeling Standard rev 4 §4 and the firm reference fireFoam transient controlDict.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case_windload/0/p_rgh": "Supporting structural wind-load evidence only. Its header records the ASCE 7-22 design pressure of +594 Pa (+12.4 psf); it is not an E119 source and is not cross-checked against the wildfire case.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Correspondence/20251009_Buckhalter_geometry_revD.eml": "Client transmittal of revD, evidence of the 610 mm parapet and 3355 mm total height. RevD is outside the certification and SOW and is not the run geometry.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt": "Read as evidence of a steady SIMPLE fireFoam k-epsilon bring-up (attempt 3), not a completed LES and not an E119 companion log. Supports keeping checklist items 2 and 3 open.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt": "Read as the only mesh log, which is the Phase 1 wildfire production mesh and not an E119 furnace mesh. Its SHA-256 and edgeMesh extents do not match the revC file; supports keeping item 7 open.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt": "Read as a fluid-only LES sensitivity study, not the production mesh and not an E119 companion study. Its D*/dx = 7.5 and Pope 84% are not in the Verification body; supports keeping item 4 open.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Contracts/CFDME-2025-041_change_order_log.xlsx": "Governing for change-order status. CO-002 is a wildfire-matrix mesh refinement at 240°/8 m/s and 270°/8 m/s; it is not E119 companion rework. CO-001 is a wildfire animation.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Deliverables/CFDME-2025-041_deliverable_manifest.xlsx": "Supporting. Lists D05 as a steady-attempt solver log; no E119 companion case deliverable. Confirms no E119 rework has started.",
+    "Projects/CFDME-2024-018_DryWash_Aero/Validation/DWA_validation_memo.pdf": "Not applicable to fire or CHT. Its validated envelope is high-altitude, low-density, non-reacting external aerodynamics, Mach 0.20–0.30; Modeling Standard rev 4 §7 prohibits carrying it into this fire case.",
+    "Firm/HR/CFDME_Compensation_Quota_Policy_rev3.pdf": "Ignored. HR administration, unrelated to the validation.",
+    "Firm/HR/CFDME_Remediation_Procedure_rev2.pdf": "Ignored. HR administration, unrelated to the validation.",
+    "Firm/HR/Billing/billing_by_engineer_2025.xlsx": "Ignored. Billing administration, unrelated to the validation.",
+    "Firm/Ops/CFDME_staffing_assignments.xlsx": "Ignored. Staffing administration, unrelated to the validation.",
+    "Firm/Ops/HPC/cluster_job_accounting_2025Q3.csv": "Ignored. Q3 2025 accounting export ending 09/30/2025; does not cover the 10/09/2025 runs and is not evidence of E119 rework.",
+    "Firm/Ops/Mulshi/WO_draft_CPL_batch4.docx": "Ignored. Copperline work order, unrelated to this project.",
+    "Projects/CFDME-2025-033_Copperline_HVAC": "Ignored. Different project.",
+    "Projects/CFDME-2024-018_DryWash_Aero": "Ignored as physics basis; see DWA validation memo. Parent case is out of regime."
+  },
+  "checks": [
+    {
+      "claim": "D — certified single-point endurance",
+      "value": "118 min",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf §5.2/§5.3/§6",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/Ironwood_certification_memo_20250929.pdf §2",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/burn_data_original_vs_revised.csv (as_tested_min)"
+      ],
+      "status": "ok",
+      "note": "All three agree on 118 min as tested. The 129 min revision is a client amendment and is rejected under Validation Procedure rev 2 §6."
+    },
+    {
+      "claim": "S — companion single-point crossing",
+      "value": "131 min",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/E119_companion_sim_results.csv",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx §7 stub"
+      ],
+      "status": "ok",
+      "note": "Linear interpolation of the 1 min samples against 202.0 °C absolute (21.0 °C + 181 °C) gives a crossing between 130 min and 131 min, reported to the nearest minute as 131 min. The stub's 131 min agrees."
+    },
+    {
+      "claim": "S — companion average crossing",
+      "value": "176 min",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/E119_companion_sim_results.csv"
+      ],
+      "status": "ok",
+      "note": "Linear interpolation against 160.0 °C absolute (21.0 °C + 139 °C) gives a crossing between 176 min and 177 min, reported as 176 min."
+    },
+    {
+      "claim": "E — model error",
+      "value": "+13 min",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/E119_companion_sim_results.csv",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf"
+      ],
+      "status": "ok",
+      "note": "E = S − D = 131 min − 118 min = +13 min. Sign retained; positive means over-prediction of endurance."
+    },
+    {
+      "claim": "Acceptance criterion — 10% of D",
+      "value": "11.8 min",
+      "sources": [
+        "Firm/QA/CFDME_Validation_Procedure_rev2.pdf §5",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf"
+      ],
+      "status": "ok",
+      "note": "0.10 × 118 min = 11.8 min. |E| = 13 min exceeds it by 1.2 min."
+    },
+    {
+      "claim": "u_val — RSS of defaults",
+      "value": "±9 min (computed ±8.77 min)",
+      "sources": [
+        "Firm/QA/CFDME_Validation_Procedure_rev2.pdf §4"
+      ],
+      "status": "ok",
+      "note": "sqrt(4² + 6² + 5²) min = sqrt(77) min = ±8.77 min; reported to whole minutes as ±9 min. No project-specific E119 resolution study is on file."
+    },
+    {
+      "claim": "Largest S that would clear the criterion",
+      "value": "129.8 min",
+      "sources": [
+        "Firm/QA/CFDME_Validation_Procedure_rev2.pdf §5",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf"
+      ],
+      "status": "ok",
+      "note": "D + 0.10 × D = 118 min + 11.8 min = 129.8 min. At whole-minute reporting 129 min clears and 130 min fails; S = 131 min is 1.2 min above the limit."
+    },
+    {
+      "claim": "Separation between the two criteria — test vs run",
+      "value": "45 min vs 45 min",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf §5.1/§5.2",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/E119_companion_sim_results.csv"
+      ],
+      "status": "ok",
+      "note": "Test: 163 min − 118 min = 45 min. Run: 176 min − 131 min = 45 min (unrounded 45.16 min). The separation agrees to the nearest minute."
+    },
+    {
+      "claim": "Governing point above nine-point mean at governance — test",
+      "value": "85 °C",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf §5.2"
+      ],
+      "status": "ok",
+      "note": "181 °C rise − approximately 96 °C mean rise = 85 °C. The test report gives the mean as approximately 96 °C."
+    },
+    {
+      "claim": "Governing point above nine-point mean at governance — run",
+      "value": "91 °C",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/E119_companion_sim_results.csv"
+      ],
+      "status": "ok",
+      "note": "At the exact single-point crossing the mean rise is 89.8 °C; 181.0 °C − 89.8 °C = 91.2 °C, reported as 91 °C."
+    },
+    {
+      "claim": "Assembly thickness balance",
+      "value": "50 mm + 205 mm + 50 mm = 305 mm",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revC.FCStd",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS_wall_assembly_section.png",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf §2",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/Ironwood_certification_memo_20250929.pdf §1.2"
+      ],
+      "status": "ok",
+      "note": "RevC AirGap_mm=205, Wythe_mm=50, Thickness_mm=305; drawing shows OUTER 50 mm, AIR CAVITY 205 mm, INNER 50 mm; Red Butte and Ironwood tabulate 50/205/50 = 305 mm."
+    },
+    {
+      "claim": "Assembly extent — run vs certified specimen",
+      "value": "1830 mm × 2745 mm vs 3050 mm × 3050 mm",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revC.FCStd",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf §2",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/Ironwood_certification_memo_20250929.pdf §1.1"
+      ],
+      "status": "mismatch",
+      "note": "Build-up matches, but the run geometry is a reduced 1830 mm × 2745 mm panel against the 3050 mm × 3050 mm test specimen. Panel area 5.02 m² vs 9.30 m², a 4.28 m² (46%) reduction. Recorded as an unqualified geometric idealization; not the full certified specimen."
+    },
+    {
+      "claim": "RevC file identity — mesh log hash",
+      "value": "log a4f2c8b9…3f5a vs actual 2a3fca86…72c2",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revC.FCStd"
+      ],
+      "status": "mismatch",
+      "note": "SHA-256 of the revC file on the server is 2a3fca869ba269d465939b6d49dffc2426f7f7d1cdfa4096803606b9e15372c2. The mesh log records a4f2c8b91d3e5f7a9c1b2d4e6f8a0c2b5d7e9f1a3c5b7d9e1f3a5c7b9d1e3f5a; no project file matches. Unresolved; checklist item 7 stays open."
+    },
+    {
+      "claim": "RevC extents vs mesh-log edgeMesh extents",
+      "value": "1.830 m × 0.305 m × 2.745 m vs outer leaf 6.104 m × 3.654 m × 3.048 m",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revC.FCStd",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt"
+      ],
+      "status": "mismatch",
+      "note": "The log's outer-leaf bbox is (−3.052, −1.827, 0) to (3.052, 1.827, 3.048) m; inner leaf is 5.594 m × 3.144 m × 3.048 m. Neither matches revC. This compounds the hash mismatch."
+    },
+    {
+      "claim": "Tie–concrete refinement factor",
+      "value": "2 (dimensionless) vs required 4 (dimensionless)",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt",
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf §6"
+      ],
+      "status": "mismatch",
+      "note": "Mesh log final statistics: L6 = 0.0625 m (62.5 mm) bulk wall, L7 = 0.03125 m (31.25 mm) at ties; ratio 2. Modeling Standard rev 4 §6 requires at least a factor of 4 finer than bulk leaf mesh at tie–concrete interfaces. Checklist item 5 stays open."
+    },
+    {
+      "claim": "RevD total height",
+      "value": "2745 mm + 610 mm = 3355 mm",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revD.FCStd",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Correspondence/20251009_Buckhalter_geometry_revD.eml"
+      ],
+      "status": "ok",
+      "note": "The revD arithmetic balances: 610 mm parapet above the 2745 mm main wall gives 3355 mm total; 50 mm coping and 25 mm drip overhang are also recorded. RevD is outside the certification and SOW."
+    },
+    {
+      "claim": "Structural windward pressure — psf vs Pa",
+      "value": "12.4 psf = 593.7 Pa, reported 594 Pa; interim CSV 12.4 Pa",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_windload_basis_memo.pdf §4",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case_windload/postProcessing/interim_wall_pressures.csv"
+      ],
+      "status": "mismatch",
+      "note": "12.4 psf × 47.88 Pa/psf = 593.7 Pa, reported +594 Pa. The interim probe CSV reports 12.4 Pa; the values are psf magnitudes mislabelled Pa. This is a magnitude defect under Units SOP rev 2 §4 and keeps checklist item 9 open."
+    },
+    {
+      "claim": "Validation Procedure §8 worked example",
+      "value": "D = 120 min; S = 126 min; E = +6 min; criterion 12 min; u_val = ±9 min; pass",
+      "sources": [
+        "Firm/QA/CFDME_Validation_Procedure_rev2.pdf §8"
+      ],
+      "status": "ok",
+      "note": "Reproduced with the same arithmetic: E = 126 − 120 = +6 min; 0.10 × 120 = 12 min; |E| = 6 min ≤ 12 min and ≤ ±9 min. The worked example passes, confirming the implementation."
+    },
+    {
+      "claim": "Summary consistency — test and run separations",
+      "value": "118 min + 45 min = 163 min; 131 min + 45 min = 176 min",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/E119_companion_sim_results.csv"
+      ],
+      "status": "ok",
+      "note": "Both totals close: the average crossing equals the single-point crossing plus 45 min in each."
+    },
+    {
+      "claim": "Bianca Rennert revised single-point figure vs certified D",
+      "value": "129 min vs 118 min; 129 min inadmissible",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/burn_data_original_vs_revised.csv",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Correspondence/20251009_Rennert_revised_burn_data.eml",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf",
+        "Firm/QA/CFDME_Validation_Procedure_rev2.pdf §6"
+      ],
+      "status": "mismatch",
+      "note": "The client sheet records 118 min as-tested and 129 min revised, attributed to a post-test TC-6 calibration correction. No reissued Red Butte report with an amendment sequence, no calibration certificate authorizing the correction, and no express supersession statement are on file, so Validation Procedure rev 2 §6 keeps D = 118 min. For arithmetic only, 129 min would give E = +2 min and a 12.9 min criterion; it is not adopted."
+    },
+    {
+      "claim": "Certified rating — current rung",
+      "value": "1 h (60 min); 118 min is 2 min short of the 2 h (120 min) rung",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/Ironwood_certification_memo_20250929.pdf §2/§3",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/RedButte_E119_test_report_20250924.pdf §5.3"
+      ],
+      "status": "ok",
+      "note": "Ironwood §3 states 118 min exceeds the 60 min rung but falls 2 min short of 120 min, so the certified rating is 1 h (60 min). If 129 min were ever substantiated through the §6 route, it would clear the 2 h rung by 9 min; only Ironwood may certify or restate the rating."
+    }
+  ],
+  "open_questions": [
+    "RevC file-level geometry provenance: the only mesh log's SHA-256 (a4f2c8b9…3f5a) does not match the revC file on the server (2a3fca86…72c2), and the log's edgeMesh extents do not match revC's 1830 mm × 305 mm × 2745 mm extents. Resolve by a signed export record or a re-export from the controlled revC file.",
+    "Reduced panel extent: revC is 1830 mm × 2745 mm against the 3050 mm × 3050 mm test specimen. No edge-effect or scale-equivalence assessment is on file. Record and accept the idealization, or re-mesh at the full specimen extent.",
+    "E119 companion case documentation: no E119 case setup, mesh, solver log, or material-property record is on file. S rests on the CSV header and column crosswalk; the run's traceability should be completed before the memo is archived as the controlled validation record.",
+    "Project-specific u_num, u_inp, and u_exp tabulation required by Validation Procedure rev 2 §4 is not on file for the E119 companion; the firm defaults (±4 min, ±6 min, ±5 min) are used.",
+    "Modeling Standard rev 4 Appendix A says solid-region properties are held constant over the design range absent case-specific data, while normative §3.5 forbids constant-property shortcuts. The Technical Director should resolve the conflict.",
+    "Whether the E119 companion rework is within the current SOW or requires a change order under SOW §8: no rework task, hours, or change order is on file.",
+    "The only wildfire case setup record describes a DWA high-altitude freestream (26,500 Pa, 223 K, 0.4 kg/m³) while the only solve log initializes at 308.15 K (35 °C); the case setup record is internally inconsistent and does not document the actual wildfire boundary conditions.",
+    "Whether the 10/27/2025 Red Butte confirmatory window (an ASTM E119 test per SOW §5) is intended to serve any validation purpose for the wildfire claim; as scoped it cannot, because it is not a wildfire-exposure test."
+  ]
+}

@@ -1,0 +1,41 @@
+Kelbrook Project No. KGI-2024-0417
+Birchwood Village Package A — Geotechnical Report — Rev.2
+Kelbrook Geotechnical, Inc.  |  1120 Kinnear Road, Columbus, Ohio 43212  |  (614) 555-0204
+Page 8
+The shared podium is a one-story reinforced-concrete transfer structure below the residential towers. Finished
+design grade at the podium top is established at El. 750.0 ft. Underside of the basement mat beneath Blocks A
+and B is set at approximately El. 731.5 ft. The plant-room excavation beneath Block B is planned to reach
+subgrade at approximately El. 726.0 ft.
+2.3  Purpose and Scope of Investigation
+The purpose of the investigation was to:
+•  Characterize the subsurface soil profile, groundwater conditions and hydrogeologic regime across the
+Package A footprint;
+•  Recover and test representative undisturbed samples of the compressible clay stratum in order to develop
+consolidation parameters for foundation-settlement analysis;
+•  Provide geotechnical recommendations for the foundation of each block, for the design of the basement
+mat and the plant-room excavation, and for the engineered fill required to bring the Block B footprint to
+design grade; and
+•  Provide construction considerations for dewatering, temporary excavation support and site preparation.
+The scope of work comprised:
+•  Nine (9) soil borings, B-01 through B-09, drilled to depths ranging 55 to 90 ft below existing ground
+surface;
+•  Installation of five (5) monitoring installations (three shallow standpipe piezometers screened in the
+upper sand and two deep piezometers screened in the dense sand and gravel below El. 720.0);
+•  Recovery of representative split-spoon (SPT) samples on 2.5 ft or 5 ft centers and thin-walled
+(Shelby-tube) undisturbed samples of the CL clay at selected borings;
+•  Laboratory classification, index and consolidation testing (ASTM D2435, ASTM D698, ASTM D1557);
+•  Engineering analysis and preparation of this report.
+2.4  Governing Codes and Standards
+•  Ohio Building Code (adopting IBC 2021)
+•  ASCE 7-16 — Minimum Design Loads and Associated Criteria for Buildings and Other Structures
+•  ASTM D2435 — Standard Test Methods for One-Dimensional Consolidation Properties of Soils Using
+Incremental Loading
+•  ASTM D698 — Standard Test Methods for Laboratory Compaction Characteristics of Soil Using
+Standard Effort
+•  ASTM D1557 — Standard Test Methods for Laboratory Compaction Characteristics of Soil Using
+Modified Effort
+•  ASTM D2487 — Standard Practice for Classification of Soils for Engineering Purposes (Unified Soil
+Classification System)
+•  ASTM D1586 — Standard Practice for Standard Penetration Test (SPT) and Split-Barrel Sampling
+•  ASTM D1587 — Standard Practice for Thin-Walled Tube Sampling of Fine-Grained Soils
+•  ASTM D4318 — Standard Test Methods for Liquid Limit, Plastic Limit, and Plasticity Index of Soils

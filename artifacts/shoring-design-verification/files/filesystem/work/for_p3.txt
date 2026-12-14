@@ -1,0 +1,62 @@
+Kelbrook Geotechnical, Inc.
+Report No. KGI-FO-2026-0528
+Field Observation Report — Excavation and Groundwater — Package A
+Page 3
+3.1 Design Water Table — Upper Sand (Shallow Standpipe Piezometers)
+The design water table in the upper SP-SM sand, established at El. 742.0 in the reference report, is confirmed
+by the extended monitoring record. Readings from the three shallow standpipe piezometers (B-01, B-03, B-09),
+taken across the 07/2025 through 05/2026 observation period at locations outside the Block A dewatered
+footprint, remain in the range El. 741.6 to El. 742.4, with individual monthly means clustered within a few
+tenths of a foot of El. 742.0. No systematic trend, no seasonal excursion beyond that range and no departure
+from the design elevation was recorded.
+3.2 Confined Piezometric Head — Deep Aquifer (Deep Piezometers)
+The confined piezometric head in the deep SW-GW sand-and-gravel aquifer below El. 720.0, established at El.
+738.0 in the reference report, is likewise confirmed. Readings from the two deep piezometers (B-04 and B-08),
+both screened below El. 720.0 within the Block B footprint, remain in the range El. 737.7 to El. 738.3 across
+the full extended record. The head is stable, without trend, and consistent with the value carried forward from
+the Rev.2 investigation.
+3.3 Summary of Extended Monitoring Range
+Piezometer
+Screen zone
+Extended range
+(07/2025 – 05/2026)
+Representative
+reading
+B-01 (shallow standpipe)
+Upper sand
+El. 741.7 – 742.3
+El. 742.0
+B-03 (shallow standpipe)
+Upper sand
+El. 741.6 – 742.4
+El. 742.0
+B-09 (shallow standpipe)
+Upper sand
+El. 741.8 – 742.2
+El. 742.0
+B-04 (deep piezometer)
+Deep aquifer (below El. 720.0)
+El. 737.7 – 738.3
+El. 738.0
+B-08 (deep piezometer)
+Deep aquifer (below El. 720.0)
+El. 737.8 – 738.2
+El. 738.0
+Both regimes — the shallow phreatic surface at El. 742.0 in the upper sands and the confined piezometric head
+at El. 738.0 in the deep aquifer below El. 720.0 — remain consistent with KGI-2024-0417 Rev.2. The
+eighteen-foot separation between the top of the clay aquitard and the top of the deep aquifer continues to isolate
+the two regimes.
+4. Seepage Observations — Block A Excavation and Dewatering Response
+4.1 Seepage into the Cut Face
+During the Block A basement excavation, groundwater seepage was observed entering the excavation at the
+exposed cut face where the upper SP-SM sand was cut below the design water table. Seepage was concentrated
+at elevations El. 741.8 to El. 742.2, corresponding to the top of the phreatic surface in the upper sand. The
+seepage was clear (non-turbid after brief initial flushing), sustained rather than intermittent, and distributed
+along the cut face rather than emerging from a discrete conduit or seam. No seepage was observed emerging
+from the top of the CL clay at El. 738.0; the clay presented no visible cracks or fissures and no seepage exit
+points at or below its exposed face.
+The observed seepage elevations (El. 741.8 to El. 742.2) reproduce the range recorded in exploratory
+test-pitting during the original 2024 investigation and are consistent with the shallow standpipe piezometer
+readings from stations outside the dewatered footprint (Section 3.1). The two independent measurements —
+piezometer standpipe readings and cut-face seepage entry — corroborate each other and confirm the design
+water table elevation.

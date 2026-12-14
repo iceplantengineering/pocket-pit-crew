@@ -1,0 +1,72 @@
+R2.2 — Excavation Base Heave Verification (Supersedes Rev.1 Section 5)
+With final excavation subgrade at El. 726.0 and the top of the confined dense sand and gravel aquifer at El. 720.0, a 6.0 ft clay plug remains below
+the excavation base. Base heave stability against artesian uplift is verified in accordance with DBM §6.2 at the controlled piezometric head of El.
+726.5 (representing a piezometric head hw = 726.5 − 720.0 = 6.5 ft above the aquifer top at El. 720.0):
+• Unfactored Clay Plug Weight (W): For the 6.0 ft clay plug at saturated unit weight γclay = 120 pcf:
+W = 6.0 ft × 120 pcf ⇒ W = 720 psf
+• Factored Resisting Plug Weight (0.9W): Per DBM §6.2, applying the 0.90 resistance factor to total soil plug weight:
+0.9W = 648 psf
+• Controlled Upward Water Pressure (u): At the controlled confined head of El. 726.5 (γw = 62.4 pcf):
+u = (726.5 − 720.0) ft × 62.4 pcf = 6.5 ft × 62.4 pcf ⇒ u = 405.6 psf
+• Base Heave Factor of Safety:
+FSheave = 0.9W / u = 648 psf / 405.6 psf = 1.60 (FS 1.60 ≥ 1.50 required per DBM §6.2 — OK)
+R2.3 — Layered Effective-Stress Lateral Loading Above Subgrade (Supersedes Rev.1 Section 4.3)
+Active lateral earth pressures and hydrostatic water pressures acting on the exposed wall height (H = 24.0 ft, from ground surface El. 750.0 to final
+subgrade El. 726.0) are computed using a layered effective-stress analysis behind the wall combined with full hydrostatic water pressure below the
+design water table at El. 742.0. Soil unit weights carried from Submittal 31-SH-B Rev.1 are 118 / 120 / 130 pcf (118 pcf for the upper granular fill
+from El. 750.0 to El. 738.0; 120 pcf for the stiff clay aquitard from El. 738.0 to El. 720.0; and 130 pcf for the dense sand and gravel stratum below El.
+720.0), with a uniform surface surcharge of 250 psf per Rev.1 Section 4.1.
+Table 2 — Layered Active Earth & Hydrostatic Loading Summary (El. 750.0 to El. 726.0)
+Load Component (El. 750.0 to El. 726.0)
+Horizontal Line Load
+(lb/ft)
+Moment Arm About Anchor at
+El. 745.5 (ft)
+Driving Moment About El.
+745.5 (ft-lb/ft)
+Layered Effective-Stress Soil + 250 psf Surcharge (Psoil)
+11,622.8 lb/ft
+10.681 ft (effective resultant)
+124,141 ft-lb/ft
+Hydrostatic Water Pressure, El. 742.0 to El. 726.0 (Pw =
+½γwhw
+2)
+7,987.2 lb/ft
+14.167 ft (at El. 731.33)
+113,152 ft-lb/ft
+Total Horizontal Driving Load & Moment Above
+Subgrade
+19,610 lb/ft
+—
+237,293 ft-lb/ft
+Total vertical overburden stress behind the wall at subgrade El. 726.0 is:
+σv0 = 250 psf + (12.0 ft × 118 pcf) + (12.0 ft × 120 pcf) = 250 + 1,416 + 1,440 = 3,106 psf
+R2.4 — Sheet-Pile Toe Embedment Check (Supersedes Rev.1 Section 6)
+The steel sheet-pile wall is embedded a depth of D = 6.5 ft below final excavation subgrade (El. 726.0) to a sheet-pile tip elevation of El. 719.5 (total
+sheet-pile length = 30.5 ft from El. 750.0 to El. 719.5; the toe is lowered from the Rev.1 tip elevation of El. 722.0, and Rev.1 Section 13.1, item 3 is
+amended to the revised tip elevation). Below subgrade the wall is embedded in the CL clay aquitard, whose permeability is of the order of 10−8
+cm/s, and the embedment is checked in the undrained condition using the total-stress net passive pressure formulation (U.S. Steel Sheet Piling
+Design Manual, anchored bulkhead in clay). The retained side above subgrade is carried drained, with full water pressure, as the conservative
+envelope. The revised 30.5 ft sheets are driven with the equipment of Rev.1 Section 11.3 (ICE 44B vibratory hammer with Delmag D19 finish),
+which is adequate for the revised tip elevation.
+Using the undrained shear strength su = 1,400 psf carried from Rev.1 Section 3.2 and the total overburden pressure σv0 = 3,106 psf at subgrade
+El. 726.0 from Section R2.3, the uniform net passive resistance below subgrade is:
+pn = 4su − σv0 = 4(1,400 psf) − 3,106 psf = 5,600 psf − 3,106 psf = 2,494.0 psf
+Over the embedment depth D = 6.5 ft, the unfactored passive toe force and stabilizing moment about the ground anchor elevation at El. 745.5 are:
+• Unfactored Passive Toe Resistance (Pp): Pp = 2,494.0 psf × 6.5 ft = 16,211 lb/ft acting at mid-embedment El. 722.75.
+• Moment Arm About Anchor (El. 745.5): zp = 745.5 − 722.75 = 22.75 ft.
+• Resisting Passive Moment (MR): MR = 16,211 lb/ft × 22.75 ft = 368,800 ft-lb/ft.
+• Rotational Toe Factor of Safety: Against the driving moment of 237,293 ft-lb/ft from Section R2.3:
+FStoe = MR / MD = 368,800 ft-lb/ft / 237,293 ft-lb/ft = 1.55 (FS 1.55 ≥ 1.50 required — OK)
+The free-earth support formulation adopted presumes full mobilisation of the net passive resistance over the embedded length, consistent with the
+anchored-bulkhead analysis of the U.S. Steel manual, and the factor of safety of 1.50 applied to the resisting moment covers the mobilisation
+required.
+At tip elevation El. 719.5, the sheet-pile toe extends 0.5 ft into the SW-GW stratum below El. 720.0 so that the tips bear below the base of the clay,
+as contemplated in Geotechnical Report Section 9.4. The penetration is nominal and the sheet-pile wall is not credited as a cutoff against
+confined aquifer flow; the aquifer is continuous beneath the pit and is controlled by the relief wells of R2.1, and the sheet interlocks are sealed over
+the aquitard interval in accordance with Geotechnical Report Section 9.6.
+R2.5 — Tieback Ground Anchor Design (Supersedes Rev.1 Section 7)
+Lateral support near the top of the sheet-pile wall is provided by a single row of multi-strand tieback ground anchors installed at waler elevation El.
+745.5 at an inclination of 20° below horizontal and spaced horizontally at 6 ft centres. Each ground anchor is detailed with a 25 ft free length and
+a 24 ft bond length (49 ft total anchor length).
+KE-L-2026-0713 | Submittal 31-SH-B Rev.2 | Birchwood Village Expansion Program, Package A | Page 3 of 5

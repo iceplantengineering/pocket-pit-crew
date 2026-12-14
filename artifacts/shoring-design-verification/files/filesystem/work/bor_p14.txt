@@ -1,0 +1,30 @@
+KELBROOK GEOTECHNICAL, INC.
+Appendix A — Boring Logs & Groundwater Monitoring
+KGI-2024-0417 — Birchwood Village Package A Prepared by Thomas Kilbray, Geotechnical Field Technician
+Page 14
+  •  Shallow standpipe piezometers (P-01, P-03, P-09): El. 741.6 to El. 742.4
+  •  Deep piezometers (P-04, P-08): El. 737.7 to El. 738.3
+  •  Seepage observed at Block A excavation face during open-excavation period (rounds 15–16): El. 741.8 to El. 742.2
+No monitoring round produced a reading outside the ranges reported in Rev.2 of the companion report (Table 7-1).
+Individual round-to-round variation is within a few tenths of a foot and shows the expected mild seasonal signal (winter low;
+spring high) about a stable central tendency. No trend attributable to fill placement, pile installation or basement excavation
+is evident in the deep-aquifer piezometers; the confined regime is behaving independently of surface activity, as expected
+from the aquitard behavior of the CL clay.
+5. SUMMARY
+Design water table adopted El. 742.0 ft; confined piezometric head El. 738.0 ft — both stable across monitoring
+period.
+The shallow SP-SM upper sand hosts an unconfined phreatic surface centered on El. 742.0, with all 57 individual
+shallow-piezometer readings (three piezometers × 19 rounds) falling within El. 741.6 to El. 742.4 across the 19-month
+monitoring period. The confined SW-GW sand and gravel aquifer below El. 720.0 exhibits a piezometric head centered on
+El. 738.0, with all 38 individual deep-piezometer readings (two piezometers × 19 rounds) falling within El. 737.7 to El.
+738.3 across the same period. The 18-ft-thick CL clay aquitard from El. 738.0 down to El. 720.0 separates the two
+regimes, and the two regimes have behaved independently across the monitoring record without evidence of hydraulic
+short-circuiting through the aquitard.
+End of Appendix A — Kelbrook Project No. KGI-2024-0417.
+Compiled and transmitted by:
+Thomas Kilbray
+Thomas Kilbray
+Geotechnical Field Technician
+Kelbrook Geotechnical, Inc.
+1120 Kinnear Road, Columbus, Ohio 43212
+(614) 555-0204 x214   •   tkilbray@kelbrookgeo.com

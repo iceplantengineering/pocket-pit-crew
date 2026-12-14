@@ -1,0 +1,54 @@
+Calloway Braddock Structural Engineers, LLC
+CB-DBM-001  Rev.2  |  11/14/2025
+Design Basis Memorandum — Birchwood Village Expansion, Package A
+Page 10
+pressure distribution.
+10. REFERENCED DOCUMENTS AT DATE OF ISSUE
+• Kelbrook Geotechnical Investigation Report — Package A, Rev.2, 02/14/2025.
+• Kelbrook Boring Logs and Groundwater Monitoring Records B-01 through B-09.
+• Vantree Materials Testing — Consolidation Test Data D2435 (samples B-06 U3, B-08 U2), 01/09/2025.
+• Vantree Materials Testing — Modified Proctor D1557 Package A structural fill, 09/18/2025.
+• Calloway Braddock Pile Design Calculations CB-GEO-004, sealed 08/22/2025.
+• Calloway Braddock Foundation Settlement Calculations — Block C, CB-GEO-007, 09/30/2025.
+Subordinate calculations (CB-STR-011 basement mat; CB-STR-018 podium slab; CB-STR-020 shear walls)
+shall demonstrate compliance with this Design Basis Memorandum.
+REVISION BLOCK
+Rev.
+Date
+Description
+Prepared
+Sealed
+0
+05/16/2025
+Initial issue for coordination
+G. Nash, PE
+G. Nash, PE
+1
+07/18/2025
+Wind parameters updated to ASCE 7-16 Directional
+Procedure; Risk Category confirmed III; snow importance
+factor updated
+G. Nash, PE
+G. Nash, PE
+2
+11/14/2025
+Confined piezometric head added (El. 738.0); site
+conditions summary expanded to include aquifer top El.
+720.0; Block B pipe pile parameters (16-in dia., 62 ft, tips
+El. 686–690, 180 kips service, 48 piles) added; ASCE 7-16
+G. Nash, PE
+G. Nash, PE
+Sealed:
+Gregory Nash, PE
+Date: 11/14/2025
+Ohio Professional Engineer #E-63421
+Calloway Braddock Structural Engineers, LLC
+812 East Broad Street, Columbus, OH 43205
+slab deflection limit referenced per ACI
+318-19 Table 24.2.2.
+§2.3.1(6)?(7) counteracting language added to Section 6.2;
+podium
+STATE OF OHIO
+GREGORY NASH
+E-63421
+PROFESSIONAL ENGINEER

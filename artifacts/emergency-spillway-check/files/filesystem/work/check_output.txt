@@ -1,0 +1,344 @@
+==============================================================================
+G-4 SPILLWAY MEMORANDUM — VERIFICATION REPORT
+==============================================================================
+Deliverable: /filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx
+Paragraphs: 315   Tables: 24
+
+  [PASS] Deliverable exists
+  [PASS] Deliverable is non-empty
+  [PASS] Deliverable opens as .docx
+  [PASS] Dated October 31, 2026
+  [PASS] Addressed to Callaway / Garrett Nokes
+  [PASS] Subject identifies CC-PW Comment G-4
+  [PASS] Names Dale Yeoman, PE
+  [PASS] Signature block for Max Braddock
+  [PASS] Signature block for Jonathan R. Kessler, PE
+  [PASS] States it is for signature / not a sealed design
+  [PASS] Has Question 1
+  [PASS] Has Question 2
+  [PASS] Has Question 3
+  [PASS] Has Question 4
+  [PASS] Has Question 5
+  [PASS] Q1 answer: G-4 cannot be answered with current C-9
+  [PASS] Q2 answer: spillway as drawn does not hold up
+  [PASS] Q3 answer: amendment required
+  [PASS] Q4 answer: revised detail and notes content present
+  [PASS] Q5 answer: overflow path and undefined swale
+  [PASS] G-4 verbatim text is quoted
+  [PASS] Cites G-4 Letter dated 10/09/2026
+  [PASS] Cites Master Drainage Study Revision 1 February 2022
+  [PASS] Cites CCRFCD Acceptance Letter 02/28/2022
+  [PASS] Cites Conditions of Approval 03/14/2022
+  [PASS] Cites QA/QC Checklist 08/18/2026
+  [PASS] Cites HGL Workbook 07/2026
+  [PASS] Cites Hydrology Worksheet
+  [PASS] Cites Phase 2 comments
+  [PASS] Cites Final Map FM-26-100290
+  [PASS] Cites CC&Rs 12/23/2024
+  [PASS] C-9 contains crest 2,858.50
+  [PASS] C-9 contains top of berm 2,859.20
+  [PASS] C-9 contains 100-year WSEL 2,857.91
+  [PASS] C-9 contains 20-ft weir length
+  [PASS] C-9 contains 0.71-ft detail offset
+  [PASS] C-9 contains 0.60-ft Basin Note offset
+  [PASS] C-9 contains 1.29-ft freeboard
+  [PASS] C-9 contains 15 x 20 apron callout
+  [PASS] C-9 contains D50 = 12 in
+  [PASS] C-6 states exterior berm slopes 3H:1V
+  [PASS] 0.70^1.5 exact
+  [PASS] Q20 at Cb=2.6 exact
+  [PASS] Q20 at Cb=3.0 exact
+  [PASS] Q60 at Cb=2.6 exact
+  [PASS] Q60 at Cb=2.5 exact
+  [PASS] Q80 at Cb=2.6 exact
+  [PASS] Q80 at Cb=2.5 exact
+  [PASS] Q80 at Cb=3.0 exact
+  [PASS] Q80 at Cb=3.33 exact
+  [PASS] Lreq at Cb=2.6 exact
+  [PASS] Lreq at Cb=2.5 exact
+  [PASS] Lreq at Cb=3.0 exact
+  [PASS] H80 at 88.4 exact
+  [PASS] WS80 exact
+  [PASS] RES80 exact
+  [PASS] RES80 inches exact
+  [PASS] 60-ft at Cb=2.6 residual exact
+  [PASS] 60-ft at Cb=2.5 fails
+  [PASS] RES80 at Cb=2.5 exact
+  [PASS] RES80 at Cb=3.0 exact
+  [PASS] Memo contains exact value 30.45442496584035 (Q20 Cb=2.6)
+  [PASS] Memo contains exact value 35.139721114431173 (Q20 Cb=3.0)
+  [PASS] Memo contains exact value 58.0539610248134 (Lreq Cb=2.6)
+  [PASS] Memo contains exact value 50.31343288817162 (Lreq Cb=3.0)
+  [PASS] Memo contains exact value 60.37611946580594 (Lreq Cb=2.5)
+  [PASS] Memo contains exact value 91.36327489752105 (Q60 Cb=2.6)
+  [PASS] Memo contains exact value 87.84930278607793 (Q60 Cb=2.5)
+  [PASS] Memo contains exact value 121.8176998633614 (Q80 Cb=2.6)
+  [PASS] Memo contains exact value 117.13240371477058 (Q80 Cb=2.5)
+  [PASS] Memo contains exact value 140.5588844577247 (Q80 Cb=3.0)
+  [PASS] Memo contains exact value 0.5652743596640105 (H80)
+  [PASS] Memo contains exact value 2,859.065274359664 (WS80)
+  [PASS] Memo contains exact value 0.1347256403359895 (RES80 ft)
+  [PASS] Memo contains exact value 1.616707684031874 (RES80 in)
+  [PASS] Memo contains exact value 0.1826265636362004 (60-ft residual)
+  [PASS] Freeboard = 1.29 ft
+  [PASS] Crest offset = 0.59 ft
+  [PASS] Crest below top of berm = 0.70 ft
+  [PASS] Memo states 1.29 ft
+  [PASS] Memo states 0.59 ft
+  [PASS] Memo states 0.70 ft
+  [PASS] Memo identifies 0.71 ft as wrong
+  [PASS] Memo identifies 0.60 ft as rounded
+  [PASS] Memo commits to 1.0 ft above 100-year WSEL criterion
+  [PASS] C-9 exact storage at 2,857.91 = 6.401475 ac-ft
+  [PASS] C-9 exact storage at 2,858.50 = 7.124279 ac-ft
+  [PASS] C-9 exact storage at 2,859.20 = 8.021455 ac-ft
+  [PASS] Freeboard storage = 1.619980 ac-ft
+  [PASS] Memo contains exact storage value 6.401475
+  [PASS] Memo contains exact storage value 7.124279
+  [PASS] Memo contains exact storage value 8.021455
+  [PASS] Memo contains exact storage value 1.619980
+  [PASS] Memo contains exact storage value 0.722804
+  [PASS] Table A-4 C-9 column has 0.71
+  [PASS] Table A-4 C-9 column has 1.49
+  [PASS] Table A-4 C-9 column has 2.34
+  [PASS] Table A-4 C-9 column has 3.26
+  [PASS] Table A-4 C-9 column has 4.26
+  [PASS] Table A-4 C-9 column has 5.34
+  [PASS] Table A-4 C-9 column has 6.40
+  [PASS] Table A-4 C-9 column has 7.12
+  [PASS] Table A-4 C-9 column has 8.02
+  [PASS] MDS Table 4-1 allocations sum to 16.4 ac-ft
+  [PASS] MDS Appendix C-2 sum of phase Q = 303.8 cfs
+  [PASS] MDS Appendix C-2 routed sum = 280.9 cfs
+  [PASS] MDS Appendix D-1 outflows sum to 78.0 cfs
+  [PASS] MDS contains 6.4 acre-feet Phase 3
+  [PASS] MDS contains 88.4 cfs Phase 3
+  [PASS] MDS contains 2,857.91 ft WSEL
+  [PASS] MDS contains 41.5 cfs at crest
+  [PASS] FCD letter contains 6.4 acre-feet
+  [PASS] FCD letter contains 78 cfs
+  [PASS] FCD letter contains amendment requirement
+  [PASS] Riprap D50_req exact ft
+  [PASS] Riprap D50_req exact in
+  [PASS] 24-in D50 > D50_req
+  [PASS] 36-in blanket = 1.5 x 24
+  [PASS] Memo contains riprap item 24-in D50
+  [PASS] Memo contains riprap item 36-in blanket
+  [PASS] Memo contains riprap item 22.54545454545455
+  [PASS] Memo contains riprap item 1.878787878787879
+  [PASS] Memo contains riprap item USACE EM 1110-2-1601
+  [PASS] Memo deletes the "or provide" option
+  [PASS] 3H:1V horizontal distance = 16.5 ft
+  [PASS] Apron length 26 ft >= 16.5 ft slope
+  [PASS] 15-ft apron would end at 2,853.50 ft
+  [PASS] Memo contains apron geometry 16.5 ft
+  [PASS] Memo contains apron geometry 26 ft
+  [PASS] Memo contains apron geometry 9.5 ft
+  [PASS] Memo contains apron geometry 2,853.50 ft
+  [PASS] Memo contains apron geometry 3H:1V
+  [PASS] Apron V exact
+  [PASS] Apron q exact
+  [PASS] Apron y1 exact
+  [PASS] Apron Fr exact
+  [PASS] Apron y2 exact
+  [PASS] Apron jump exact
+  [PASS] Apron jump < 9.5 ft flat
+  [PASS] Memo contains apron hydraulic value 0.07620467751506672
+  [PASS] Memo contains apron hydraulic value 12.756162051829185
+  [PASS] Memo contains apron hydraulic value 1.3371531977128524
+  [PASS] Memo contains apron hydraulic value 9.226357064218682
+  [PASS] Orifice at 2,855.00 exact
+  [PASS] Orifice at 2,857.00 exact
+  [PASS] Orifice at 2,857.91 exact
+  [PASS] Orifice at 2,858.50 exact
+  [PASS] Orifice at 2,859.20 exact
+  [PASS] Required weir flow at 2,857.91 exact
+  [PASS] Required weir flow at 2,858.50 exact
+  [PASS] Second-stage weir crest exact
+  [PASS] Second-stage weir length exact
+  [PASS] Second-stage weir total at 2,857.91 = 27.9
+  [PASS] Second-stage weir total at 2,858.50 = 41.5
+  [PASS] Outlet at 2,859.20 exact
+  [PASS] As-drawn combined capacity exact
+  [PASS] As-drawn ratio exact
+  [PASS] Completed combined capacity at Cb=2.6 exact
+  [PASS] Completed combined ratio exact
+  [PASS] Memo contains outlet-works value 18.28582073629729
+  [PASS] Memo contains outlet-works value 19.108846119009907
+  [PASS] Memo contains outlet-works value 20.04152688793945
+  [PASS] Memo contains outlet-works value 9.614179263702709
+  [PASS] Memo contains outlet-works value 22.391153880990093
+  [PASS] Memo contains outlet-works value 2,857.13062603536
+  [PASS] Memo contains outlet-works value 4.657706516946905
+  [PASS] Memo contains outlet-works value 61.63755336797056
+  [PASS] Memo contains outlet-works value 50.4959518537798
+  [PASS] Memo contains outlet-works value 57.12211748165136
+  [PASS] Memo contains outlet-works value 92.09197833381091
+  [PASS] Memo contains outlet-works value 104.1764460789716
+  [PASS] Memo notes MDS D-2 23.1 cfs intermediate mismatch
+  [PASS] Memo notes MDS D-2 12.6 cfs intermediate mismatch
+  [PASS] C-9 detail says 0.71 ft
+  [PASS] C-9 Basin Notes say 0.60 ft
+  [PASS] Memo reconciles 0.71 and 0.60 to 0.59
+  [PASS] HGL sensitivity note says 2,858.50 ft is highest
+  [PASS] Memo identifies 2,859.20 ft as physical limit
+  [PASS] QA/QC item 27 present
+  [PASS] QA/QC item 29 present
+  [PASS] QA/QC calls Section B-B outlet swale
+  [PASS] C-9 Section B-B is transverse basin section
+  [PASS] Memo catches QA/QC Section B-B mislabel
+  [PASS] Transmittal log has CLEARED
+  [PASS] Transmittal log legend defines CLEARED as released
+  [PASS] Memo explains CLEARED is not approval
+  [PASS] Phase 2 G-3 freeboard 1.0 ft dimensioned
+  [PASS] Memo cites Phase 2 G-3 precedent
+  [PASS] Phase 2 G-4 is cross-lot drainage, not spillway
+  [PASS] Memo distinguishes Phase 2 G-4 from Phase 3 G-4
+  [PASS] Final Map Parcel E 2.04 acres
+  [PASS] Final Map drainage easement 15 ft Parcel D
+  [PASS] CC&Rs list Parcel B detention facility
+  [PASS] Memo notes CC&R Exhibit B lists Parcel B not E
+  [PASS] Preliminary calc 65 percent
+  [PASS] Preliminary calc 2.42 in
+  [PASS] Preliminary calc 66.5 ac
+  [PASS] Preliminary calc 8.1 ac-ft
+  [PASS] Preliminary calc 6.0 cfs
+  [PASS] Memo rejects preliminary calc
+  [PASS] Hydrology Worksheet 88.4 cfs
+  [PASS] Hydrology Worksheet 42.05 ac and 2.05 ac
+  [PASS] Memo explains 42.05 vs 40.0 acre basis
+  [PASS] Resubmittal tracker G-4 in progress
+  [PASS] Units present: crest elevation with ft
+  [PASS] Units present: top of berm with ft
+  [PASS] Units present: 100-year WSEL with ft
+  [PASS] Units present: design overflow with cfs
+  [PASS] Units present: Q20 Cb=2.6 with cfs
+  [PASS] Units present: Lreq Cb=2.6 with ft
+  [PASS] Units present: Q80 with cfs
+  [PASS] Units present: freeboard with ft
+  [PASS] Units present: crest offset with ft
+  [PASS] Units present: crest-to-berm with ft
+  [PASS] Units present: residual with in
+  [PASS] Units present: allocation with acre-feet
+  [PASS] Units present: provided storage with acre-feet
+  [PASS] Units present: outfall cap with cfs
+  [PASS] Units present: tributary area with acres
+  [PASS] Units present: impervious with percent
+  [PASS] Units present: toe velocity with fps
+  [PASS] Units present: D50 with in
+  [PASS] Units present: blanket thickness with in
+  [PASS] Units present: swale capacity with cfs
+  [PASS] Units present: swale freeboard with ft
+  [PASS] Units present: apron length with ft
+  [PASS] Units present: flat apron length with ft
+  [PASS] Units present: minimum swale slope with percent
+  [PASS] 80.0-ft weir fits within 195-ft east berm
+  [PASS] C-6 states basin width at top of berm 195 ft
+  [PASS] C-6 states 293 ft x 195 ft footprint
+  [PASS] Apron width 80 ft equals weir length 80 ft
+  [PASS] Swale top width 12 + 2*3*2.5 = 27 ft
+  [PASS] Swale capacity 212.770... > 121.817... cfs
+  [PASS] Swale minimum slope 0.1639% < recommended 0.5%
+  [PASS] 26-ft apron > 16.5-ft 3H:1V slope distance
+  [PASS] 9.5-ft flat apron > 9.226-ft jump
+  [PASS] 80-ft weir plus 15-ft ramp plus 12-ft gate fits 195-ft berm
+  [PASS] 80-ft weir leaves 44 ft clear each side in remaining 168 ft
+  [PASS] does not claim 20-ft passes 88.4
+  [PASS] does not claim 20-ft adequate
+  [PASS] does not claim 8.1 is accepted
+  [PASS] does not claim 65% is accepted
+  [PASS] does not claim CLEARED is approval
+  [PASS] does not claim 0.71 correct
+  [PASS] does not claim 88.4 is the highest peak on the record
+  [PASS] does not claim 20-ft fails under both flow bases
+  [PASS] does not leave riprap as an option
+  [PASS] does not claim no amendment
+  [PASS] does not claim no amendment for the revision
+  [PASS] does not claim blanket matching of MDS D-2
+  [PASS] Memo says 20-ft weir is undersized/fails
+  [PASS] Memo says 60-ft weir is not robust
+  [PASS] Memo states an MDS amendment is required
+  [PASS] Memo states complete multi-stage outlet is required
+  [PASS] Memo requires 100-year 24-hour reroute
+  [PASS] Memo preserves 6.4 acre-foot allocation
+  [PASS] Memo preserves 78 cfs cap
+  [PASS] Memo preserves 40.0-acre / 42 percent basis
+  [PASS] Memo cites Condition 20
+  [PASS] Memo commits to Phase 3 Supplemental Declaration
+  [PASS] Memo commits to updated Exhibit B with Parcel E
+  [PASS] Memo cites CC&R Section 3.3
+  [PASS] Memo has physical fit section
+  [PASS] Memo addresses 15-ft access ramp and 12-ft gate
+  [PASS] Memo requires 10-ft clearance from ramp/gate
+  [PASS] Memo requires Parcel E boundary clearance
+  [PASS] Memo requires Line B/30-in RCP clearance
+  [PASS] Memo states Cb = 2.6 assumption basis
+  [PASS] Memo states Cd = 0.6 assumption basis
+  [PASS] Memo states n = 0.035 assumption basis
+  [PASS] Memo states 36-in blanket = 1.5 D50 basis
+  [PASS] Memo uses 0.8712 cf for 0.000020 acre-feet
+  [PASS] Memo treats 0.60 ft as a 0.01-ft error
+  [PASS] Memo labels 8.02 acre-feet as total storage to top of berm
+  [PASS] Memo reports 1.619980 acre-feet freeboard storage
+  [PASS] Memo flags 2,850.75-ft stub as unconfirmed
+  [PASS] Memo notes Phase 2 as-built SD-1 invert 2,830.67
+  [PASS] Memo includes storage-indication input in amendment reconciliation
+  [PASS] Memo includes hydrologic methodology in amendment reconciliation
+  [PASS] Memo includes phase boundary in amendment reconciliation
+  [PASS] Memo confirms Windmill Lane discharge is not the shared outfall
+  [PASS] Memo requires RFCD confirmation on second outfall
+  [PASS] Has section heading: 1. Purpose
+  [PASS] Has section heading: 2. Authority
+  [PASS] Has section heading: 3. Units
+  [PASS] Has section heading: 4. Requirements
+  [PASS] Has section heading: 5. Can G-4
+  [PASS] Has section heading: 6. Does the Spillway
+  [PASS] Has section heading: 7. Where the Overflow
+  [PASS] Has section heading: 8. Master Drainage Study Amendment
+  [PASS] Has section heading: 9. What the Revised C-9
+  [PASS] Has section heading: 10. Proposed G-4 Response
+  [PASS] Has section heading: 11. Conclusions
+  [PASS] Has section heading: 12. Limitations
+  [PASS] Has Attachment A
+  [PASS] Has Attachment B
+  [PASS] Has Attachment C
+  [PASS] Table captions 1-15 present in order
+  [PASS] Attachment table captions present
+  [PASS] Body reference Table 7 exists
+  [PASS] Body reference Table 9 exists
+  [PASS] Body reference Table 10 exists
+  [PASS] Body reference Table 11 exists
+  [PASS] Body reference Table 13 exists
+  [PASS] Body reference Table 14 exists
+  [PASS] Body reference Table 15 exists
+  [PASS] reconciliation.json exists
+  [PASS] reconciliation.json is valid JSON
+  [PASS] reconciliation has units
+  [PASS] reconciliation has authority map
+  [PASS] reconciliation has at least 3 cross-checks
+  [PASS] reconciliation checks have required fields
+  [PASS] reconciliation status values are ok/mismatch
+  [PASS] reconciliation has open_questions list
+  [PASS] reconciliation contains 1.29 ft
+  [PASS] reconciliation contains 0.59 ft
+  [PASS] reconciliation contains 30.45442496584035
+  [PASS] reconciliation contains 58.0539610248134
+  [PASS] reconciliation contains 121.8176998633614
+  [PASS] reconciliation contains 6.401475
+  [PASS] reconciliation contains 88.4 cfs
+  [PASS] reconciliation contains 6.4 acre-feet
+  [PASS] reconciliation contains 78 cfs
+  [PASS] reconciliation contains 40.0 acres
+  [PASS] reconciliation contains 42 percent
+  [PASS] reconciliation contains 22.54545454545455
+  [PASS] reconciliation contains 2,857.13062603536
+  [PASS] reconciliation contains 50.4959518537798
+  [PASS] reconciliation contains 92.09197833381091
+  [PASS] reconciliation contains 212.7706342443014
+  [PASS] reconciliation contains 0.6369431180236071
+  [PASS] reconciliation contains 9.226357064218682
+
+------------------------------------------------------------------------------
+TOTAL: 333 checks, 333 passed, 0 failed
+------------------------------------------------------------------------------
+ALL CHECKS PASS

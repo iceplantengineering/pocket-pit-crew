@@ -1,0 +1,104 @@
+KELBROOK GEOTECHNICAL, INC.
+Appendix A — Boring Logs & Groundwater Monitoring
+KGI-2024-0417 — Birchwood Village Package A Prepared by Thomas Kilbray, Geotechnical Field Technician
+Page 10
+BORING LOG — B-07
+Project
+Birchwood Village Package A — KGI-2024-0417
+Location
+Adjacent to basement mat perimeter, Block A / Block B side
+Ground Surface Elevation
+El. 750.0 ft
+Total Depth
+65 ft (Total Depth El. 685.0 ft)
+Date Drilled
+11/14/2024 – 11/15/2024
+Drilling Method
+4¼-in ID HSA to El. 720; mud-rotary below
+Hammer
+140-lb automatic, ASTM D1586
+Water Level on Drilling
+Encountered El. 742.0 (24-hr stab. El. 742.0)
+Logged By
+Thomas Kilbray, Geotechnical Field Technician
+Depth (ft)
+Elev (ft)
+Sample
+N (bpf)
+W (%)
+USCS
+Description
+0.0–4.0
+750.0–746.0
+S-1
+6
+13
+—
+Topsoil / fill; silty topsoil with medium sand
+4.0–7.5
+746.0–742.5
+S-2
+13
+11
+SP-SM
+SP-SM upper sand; medium-dense; moist
+7.5–10.0
+742.5–740.0
+S-3
+17
+20
+SP-SM
+SP-SM; wet below El. 742
+10.0–12.5
+740.0–737.5
+S-4
+21
+22
+SP-SM/
+CL
+Contact SP-SM/CL at ~El. 738.0
+12.5–17.5
+737.5–732.5
+S-5
+8
+26
+CL
+CL clay aquitard; stiff
+17.5–22.5
+732.5–727.5
+S-6
+9
+27
+CL
+CL; stiff
+22.5–27.5
+727.5–722.5
+S-7
+11
+26
+CL
+CL; stiff
+27.5–30.0
+722.5–720.0
+S-8
+13
+25
+CL
+Base of clay El. 720.0
+30.0–35.0
+720.0–715.0
+S-9
+REF
+8
+SW-GW
+SW-GW dense sand and gravel
+35.0–65.0
+715.0–685.0
+S-10 to
+S-15
+REF
+5–8
+SW-GW
+SW-GW; N ≥ 50/6 in throughout; drilling terminated 65
+ft
+Instrumentation: None. Borehole grouted from bottom to grade.

@@ -1,0 +1,180 @@
+PASS | Memo file exists | /filesystem/Thelbridge_Verification_Memo_Item048_BlockB.docx
+PASS | Memo opens as a valid DOCX with paragraphs and tables | 192 paragraphs, 17 tables
+PASS | Page size is US Letter 8.5 x 11 in | 8.50 x 11.00
+PASS | Section heading present: 1.  PURPOSE 
+PASS | Section heading present: 2.  DOCUMENTS REVIEWED 
+PASS | Section heading present: 3.  BASIS OF REVIEW 
+PASS | Section heading present: 4.  FINDINGS 
+PASS | Section heading present: 5.  CONCLUSION AND RECOMMENDATION 
+PASS | To field addressed to Rachel Marlbeck 
+PASS | From field is Adrian Vance 
+PASS | Date 07/20/2026 present 
+PASS | Subject identifies Item 048 and 31-SH-B Rev.2 
+PASS | No template placeholder: 'State the verification register item' 
+PASS | No template placeholder: 'List each document relied on' 
+PASS | No template placeholder: 'Cite the governing requirements' 
+PASS | No template placeholder: 'Number each finding' 
+PASS | No template placeholder: 'State the determination' 
+PASS | Determination NOT VERIFIED stated 
+PASS | Item remains Open 
+PASS | Verification date is blank / not verified 
+PASS | Register response by A. Vance dated 07/20/2026 
+PASS | Register status Open recorded 
+PASS | 08/10/2026 start not released 
+PASS | Items 049 and 056 conditioning stated 
+PASS | Products and responsible parties section present 
+PASS | Checks carried forward section present 
+PASS | Permanent-work effects section present 
+PASS | GIR §6.3 gives su = 900 to 1,100 psf 
+PASS | GIR §8.2 requires differential-head design 
+PASS | GIR §9.4 gives subgrade ~726.0 and head 738.0 
+PASS | GIR §9.6 requires sealing of clay penetrations 
+PASS | GIR reports no φ′/c′ table 
+PASS | Boring logs: 19 monitoring rounds 
+PASS | Boring logs: shallow range 741.6 to 742.4 
+PASS | Boring logs: deep range 737.7 to 738.3 
+PASS | Boring logs: B-04 and B-06 inside plant-room footprint 
+PASS | DBM §6.2 minimum FS 1.5 for sliding and base heave 
+PASS | DBM §9 GIR controls soil parameters 
+PASS | Spec 31 20 00 Art. 3.6 total 1.0 in / differential 0.5 in 
+PASS | Spec 31 20 00 Art. 3.4.B 95% D1557 
+PASS | Proctor γd,max 128.4 pcf at wopt 9.2% 
+PASS | Proctor-derived 95% dry density = 122.0 pcf | 121.98
+PASS | Proctor-derived total unit weight at optimum = 133.2 pcf | 133.20
+PASS | Fill records: 12 ft, 14 lifts, 10/06/2025–11/02/2025 
+PASS | Pile records: 48 piles, 16-in, tips 686–690 
+PASS | Consolidation: Cc 0.28, e0 0.92, σ′0 1850 psf 
+PASS | Rev.1 uses su = 1,400 psf 
+PASS | Rev.1 uses 118 pcf fill unit weight 
+PASS | Rev.1 states 68 ft × 44 ft plan 
+PASS | Rev.1 states 25 ft free / 24 ft bond / 20° 
+PASS | Rev.1 states 20 psi bond stress 
+PASS | Rev.1 states FS 2.06 and "no adjacent structures" 
+PASS | Rev.2 contains 726.5 
+PASS | Rev.2 contains 727.0 
+PASS | Rev.2 contains 19,610 
+PASS | Rev.2 contains 237,293 
+PASS | Rev.2 contains 11,622.8 
+PASS | Rev.2 contains 16,211 
+PASS | Rev.2 contains 1.55 
+PASS | Rev.2 contains 56.2 
+PASS | Rev.2 contains 108.6 
+PASS | Rev.2 contains 62.4 
+PASS | Rev.2 contains 1.94 
+PASS | Rev.2 contains 719.5 
+PASS | Rev.2 contains 30.5 
+PASS | Submittal Register logs 31-SH-B under 31 41 00 
+PASS | Submittal Register shows 31-SH-B Rev.1 under review 
+PASS | Submittal Register shows 31-DW-A limited to Block A 
+PASS | Verification Register has Item 048 
+PASS | Register Item 048 is Open and due 07/20/2026 
+PASS | RFI 048 requires 6 in clear and cites SK-S-013 
+PASS | RFI 058 confirms 250 psf surcharge 
+PASS | 31-DW-A Rev.1 excludes Block B 
+PASS | 31-DW-A Rev.1 states no reduction in confined head below 738.0 
+PASS | 31-DW-A Rev.1 prior Block B concept toe El. 722.0 
+PASS | Base heave: W = 720 psf 
+PASS | Base heave: 0.9W = 648 psf 
+PASS | Base heave: u(726.5) = 405.6 psf | 405.60
+PASS | Base heave: FS(726.5) = 1.60 | 1.5976
+PASS | Base heave: u(727.0) = 436.8 psf 
+PASS | Base heave: FS(727.0) = 1.48 | 1.4835
+PASS | Base heave: maximum head El. 726.92 | 726.923
+PASS | Base heave: FS at initial head 738.0 = 0.58 
+PASS | Memo quotes FS 1.60, 1.48 and El. 726.92 
+PASS | R2.3 reproduction at 118 pcf: Psoil ≈ 11,622 lb/ft | 11622.2
+PASS | R2.3 reproduction at 118 pcf: total ≈ 19,610 lb/ft | 19609.4
+PASS | R2.3 at 132 pcf: Psoil ≈ 12,718 lb/ft | 12717.9
+PASS | R2.3 at 132 pcf: total ≈ 20,705 lb/ft | 20705.1
+PASS | R2.3 at 132 pcf: MD ≈ 248,973 ft-lb/ft | 248973
+PASS | Toe case Rev.2 as stated: Pp=16211, MR=368800, FS=1.55 | computed Pp=16211.0, MR=368800, FS=1.554
+PASS | Memo contains toe values for Rev.2 as stated 
+PASS | Toe case GIR high 118: Pp=8411, MR=191350, FS=0.81 | computed Pp=8411.0, MR=191350, FS=0.806
+PASS | Memo contains toe values for GIR high 118 
+PASS | Toe case GIR low 118: Pp=3211, MR=73050, FS=0.31 | computed Pp=3211.0, MR=73050, FS=0.308
+PASS | Memo contains toe values for GIR low 118 
+PASS | Toe case As-placed su1400 D6.5: Pp=15119, MR=343957, FS=1.38 | computed Pp=15119.0, MR=343957, FS=1.382
+PASS | Memo contains toe values for As-placed su1400 D6.5 
+PASS | Toe case As-placed GIR high D6.5: Pp=7319, MR=166507, FS=0.67 | computed Pp=7319.0, MR=166507, FS=0.669
+PASS | Memo contains toe values for As-placed GIR high D6.5 
+PASS | Toe case As-placed GIR low D6.5: Pp=2119, MR=48207, FS=0.19 | computed Pp=2119.0, MR=48207, FS=0.194
+PASS | Memo contains toe values for As-placed GIR low D6.5 
+PASS | Toe case As-placed su1400 D6.0: Pp=13956, MR=314010, FS=1.26 | computed Pp=13956.0, MR=314010, FS=1.261
+PASS | Memo contains toe values for As-placed su1400 D6.0 
+PASS | Toe case As-placed GIR high D6.0: Pp=6756, MR=152010, FS=0.61 | computed Pp=6756.0, MR=152010, FS=0.611
+PASS | Memo contains toe values for As-placed GIR high D6.0 
+PASS | Toe case As-placed su1400 D6.0 varying: Pp=11796, MR=263250, FS=1.06 | computed Pp=11796.0, MR=263250, FS=1.057
+PASS | Memo contains toe values for As-placed su1400 D6.0 varying 
+PASS | Toe case As-placed GIR high D6.0 varying: Pp=4596, MR=101250, FS=0.41 | computed Pp=4596.0, MR=101250, FS=0.407
+PASS | Memo contains toe values for As-placed GIR high D6.0 varying 
+PASS | Toe case As-placed GIR low D6.0 varying: Pp=443, MR=9036, FS=0.04 | computed Pp=442.8, MR=9036, FS=0.036
+PASS | Memo contains toe values for As-placed GIR low D6.0 varying 
+PASS | Anchor bond start El. 736.95 | 736.949
+PASS | Anchor bond end El. 728.74 | 728.741
+PASS | Anchor length to reach El. 720.0 = 74.6 ft | 74.56
+PASS | Anchor angle for 49 ft to reach El. 720.0 = 31.4° | 31.36
+PASS | Anchor horizontal projection 46.0 ft 
+PASS | Bond capacity at 20 psi = 108.6 kips 
+PASS | Bond capacity at 10 psi = 54.3 kips 
+PASS | Bond capacity at 5 psi = 27.1 kips 
+PASS | Memo quotes 736.95, 728.74, 74.6, 31.4, 108.6, 54.3, 27.1 
+PASS | Settlement Δu = 717.6 psf 
+PASS | Settlement average = 2.43 in | 2.425
+PASS | Settlement full = 4.48 in | 4.484
+PASS | Memo quotes settlement 2.43 and 4.48 and 717.6 
+PASS | Mallow = 121.25 kip-ft/ft 
+PASS | Flexure FS values quoted (0.88, 1.45, 0.75, 1.06, 0.63) 
+PASS | Flexure Mmax values quoted (138.4, 83.4, 161.8, 114.6, 193.2) 
+PASS | Differential head: u top 748.8 psf, u bottom 1,154.4 psf 
+PASS | Differential head: F = 6,185 lb/ft | 6185.4
+PASS | Differential head: M = 142,146 ft-lb/ft | 142146
+PASS | Differential head: FS with Rev.2 MR = 0.97 | 0.972
+PASS | Memo quotes 748.8, 1,154.4, 6,185, 142,146, 379,421 and 0.97 
+PASS | Global driving moment about El. 719.5 ≈ 272,569 (118 pcf) | 272569
+PASS | Global driving moment about El. 719.5 ≈ 289,360 (132 pcf) | 289360
+PASS | Memo quotes 272,569 and 289,360 
+PASS | Wale capacity 223 kip-ft exceeds corrected demands 57.8–91.8 kip-ft 
+PASS | Memo quotes 57.8–91.8 and 223 
+PASS | S-101 sheet is 24 in × 18 in at 1 in = 20 ft (480 ft × 360 ft coverage) | 1728.0x1296.0 pt
+PASS | S-101 shows 48 pile locations (6 × 8 grid) | 48 pile markers
+PASS | S-101 pile grid is 6 columns × 8 rows | 6 x 8
+PASS | S-101 plant-room outline found 
+PASS | S-101 basement mat outline found 
+PASS | S-101 plant-room scaled size ≈ 79.7 ft × 77.3 ft | 79.7 x 77.3 ft
+PASS | Rev.1 68 ft × 44 ft conflicts with S-101 outline 
+PASS | Nearest pile row is < 2 ft from the north pit edge | 1.00 ft
+PASS | Pit east edge is < 5 ft from the mat east edge | 3.00 ft
+PASS | Plant-room outline lies within the mat footprint in plan (mat contains pit north/west/east) 
+PASS | Clash: sheet-pile wall on the pit perimeter would cut the continuous 3-ft mat (no blockout shown on S-101) 
+PASS | Clash: 46.0-ft anchor projection exceeds the 3-ft pit-to-east-mat-edge distance (anchors cross the exterior wall) 
+PASS | Clash: 46.0-ft anchor projection lies entirely within the 78-ft-deep pile group on the north side 
+PASS | Memo reports the S-101 geometry and the clashes 
+PASS | Units stated: U.S. Survey Feet, NAVD 88 
+PASS | Units stated: pcf, psf, lb/ft, ft-lb/ft 
+PASS | Water pressure unit conversion stated (62.4 pcf) 
+PASS | Design water table 742.0 and confined head 738.0 stated 
+PASS | Mat elevations 731.5 / 734.5 stated 
+PASS | Plant-room subgrade 726.0 stated 
+PASS | Aquifer top 720.0 stated 
+PASS | Settlement tolerance 1.0 in / 0.5 in stated 
+PASS | Fill unit weight 118 pcf vs 132 pcf discussed 
+PASS | su 1,400 vs 900–1,100 psf discussed 
+PASS | Specification section conflict 31 50 00 vs 31 41 00 discussed 
+PASS | Core title set | Thelbridge Verification Memorandum — Item 048 — Block B Plant-Room Shoring
+PASS | Core subject/comments record NOT VERIFIED 07/20/2026 | subject='Item 048 — NOT VERIFIED — 07/20/2026' comments='Item 048 — NOT VERIFIED — 07/20/2026'
+PASS | reconciliation.json exists in /filesystem/output | /filesystem/output/reconciliation.json
+PASS | reconciliation.json has units, authority, checks and open_questions 
+PASS | reconciliation.json has at least three cross-checks | 19 checks
+PASS | reconciliation.json checks use ok/mismatch status 
+PASS | reconciliation.json has at least 10 authority entries | 22 entries
+PASS | reconciliation.json includes claim: Undrained shear strength 
+PASS | reconciliation.json includes claim: Unit weight 
+PASS | reconciliation.json includes claim: Toe embedment 
+PASS | reconciliation.json includes claim: Base-heave 
+PASS | reconciliation.json includes claim: Tieback 
+PASS | reconciliation.json includes claim: Differential-head 
+PASS | reconciliation.json includes claim: settlement 
+
+==============================================
+176 checks: 176 passed, 0 failed
+ALL CHECKS PASSED

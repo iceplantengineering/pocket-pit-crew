@@ -1,0 +1,161 @@
+{
+  "units": "SI internal per CFDME Units SOP rev 2: lengths m (assembly detail mm), temperature K absolute where the D* relation requires it and °C for site ambient, heat release rate MW (W in the D* formula), density kg/m³, specific heat J/(kg·K), pressure Pa/kPa, time s, D*/dx and Pope fraction dimensionless (Pope reported as %). Every reported value carries its unit adjacent in the note.",
+  "authority": {
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Contracts/CFDME-2025-041_SOW_signed_20251008.pdf": "GOVERNING contract (CFDME-2025-041-SOW-01, signed 10/08/2025). Defines Assembly as OAS-WUI-01_revC, the six-case §3.1 wildfire matrix with ≥20 puffing cycles per case, and the §4(2)/§4(4) LES setup memo and report Verification requirements.",
+    "Firm/QA/CFDME_QA_Verification_Standard_rev3.pdf": "GOVERNING resolution and verification standard (rev 3, effective 07/01/2025, supersedes rev 2). §2 defines D* and D*/dx; §3 requires the Verification section in the body ahead of Results; §4 bars GCI for LES; §5 sets the D*/dx 5–10 band and the Pope ≥80 % criterion; §6 requires Q_dot, D*, dx, D*/dx and Pope with probe location and averaging window in the body and bars appendix-only values.",
+    "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf": "GOVERNING technical standard (rev 4, effective 08/15/2025, supersedes rev 3). §3 fireFoam/EDC/fvDOM/atmBoundaryLayer; §4 time-step controls (adjustTimeStep yes, maxCo 0.9, maxDeltaT typically ≤0.01 s, writeControl adjustableRunTime, ≥25 samples per puffing period, ≥20 puffing periods ≈23.1 s); §5 LES SGS closure dynamic Smagorinsky or WALE; §7 bars carrying the DWA high-altitude aerospace case into a ground-level fire simulation.",
+    "Firm/Standards/CFDME_Units_SOP_rev2.pdf": "GOVERNING units and conventions (rev 2, effective 04/01/2025, supersedes rev 1). SI internal; unit in the same cell or sentence; §5 bars cross-checking the §3.2 structural wind case against the §3.1 wildfire case.",
+    "Firm/QA/CFDME_Validation_Procedure_rev2.pdf": "ADJACENT (rev 2, effective 05/01/2025, supersedes rev 1). Applies to validation and peer-review item 6, not to this resolution note. §6 makes client-amended D inadmissible absent a reissued laboratory report.",
+    "Firm/Standards/CFDME_Standards_Digest_rev1.pdf": "REFERENCE only (rev 1, effective 09/01/2025). Paraphrase, not a substitute for the source standards; not used for any determination in the note.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_scoping_memo_20251008.docx": "SOURCE-TERM BASIS (rev A, 10/08/2025, reviewed/concurred by Marguerite Falk, PE) for Q_dot = 30.1 MW and D* = 3.76 m. Its §5.1 D*/dx = 7.5 is SUPERSEDED by this note's correction: the 0.5 m used there is the mesh-study background, not the representative buoyancy-region cell size. Erratum recommended.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx": "SUBJECT OF REVIEW (rev B, 10/09/2025, draft/unreviewed), not an authority. §6.2 supplies the two-additional-refinement-levels statement; Appendix C supplies the 7.5 and 84 % values being tested.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt": "EVIDENCE, NOT AN APPROVED RECORD (D04, 10/09/2025, manifest status IN REVIEW). Its checkMesh min volumes and fireRefinementZone cell counts establish the 0.125 m fire-zone cell size; its 'PASS on both criteria' statement is SUPERSEDED because D*/dx = 30.1 is outside 5–10.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt": "GOVERNING mesh-build record for the production mesh (10/09/2025). Explicit levels: refinementBox_plume L4 = 0.25 m, plumeSource level 5 within 3.00 m = 0.125 m, wallAssembly L5, ties L6, ties feature L7; L0 = 4.0 m; final cell count 11,214,862. Its final-distribution comment labelling L3 (0.5 m) as 'plume core' is inconsistent with the explicit level-4 assignment and is corrected by this note.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt": "ONLY SOLVER LOG ON FILE (D05, 10/09/2025, manifest IN REVIEW). It is a steady SIMPLE fireFoam run with RAS kEpsilon (800 outer iterations, convergence stalled), not an LES; it provides no LES verification evidence and no probe data at 0.75D*.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/system/controlDict": "EVIDENCE ONLY (undated live case dictionary). fireFoam label but non-compliant: adjustTimeStep no, deltaT 0.01 s, writeControl timeStep, writeInterval 100 (= 1.0 s), endTime 2000 (= 20 s). Does not meet Modeling Standard rev 4 §4.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Case/system_archive/OAS_case_setup_from_DWA.txt": "IGNORED as a case basis: it is the Dry Wash Aerospace high-altitude non-reacting aerospace case (rhoSimpleFoam, kOmegaSST, no combustion, no radiation, T∞ = 223 K, rho∞ = 0.4 kg/m³), carried from another project. Modeling Standard rev 4 §7 prohibits this transfer. Its ambient values are not site values and must not be used.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS-WUI-01_revD.FCStd": "IGNORED for rev B: later geometry (610 mm parapet, 3355 mm total height) received 10/09/2025. SOW §2 defines the Assembly as revC and SOW §8 requires a change order for a geometry revision superseding the record; none exists.",
+    "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/burn_data_original_vs_revised.csv": "IGNORED for item 4 (item 6 only): client-posted revision of D from 118 min to 129 min; Validation Procedure rev 2 §6 makes client-amended D inadmissible absent a reissued laboratory report. Certified Red Butte D = 118 min governs."
+  },
+  "checks": [
+    {
+      "claim": "D* for Q_dot = 30.1 MW with rho_inf = 1.204 kg/m³, c_p = 1005 J/(kg·K), T_inf = 293.15 K, g = 9.81 m/s²",
+      "value": "reported 3.76 m; recomputed 3.7423 m",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx (Appendix C)",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_scoping_memo_20251008.docx (Section 5.1)"
+      ],
+      "status": "mismatch",
+      "note": "Reported 3.76 m is 0.47 % above the 3.7423 m obtained from the stated values. Treated as a rounding/arithmetic slip; 3.76 m retained as the record value. At dx = 0.125 m the recomputed value gives D*/dx = 29.9, still far above the 5–10 band; conclusion unchanged."
+    },
+    {
+      "claim": "Representative cell edge length in the fine-grid fire-source refinement zone",
+      "value": "0.125 m",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx (Section 6.2, Table 4, Appendix C)",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt (header and FINE checkMesh block)"
+      ],
+      "status": "mismatch",
+      "note": "Report Table 4/Appendix C use the 0.5 m background cell size; Section 6.2 and the D04 header state the fire-source zone carries two additional refinement levels, and the D04 fine checkMesh min volume 0.001936 m³ gives a cube root of 0.1246 m (background 0.5 m / 4 = 0.125 m). The fireRefinementZone cell count 1,256,640 × (0.125 m)³ = 2,454 m³ also confirms the zone is refined two levels. The representative fire-zone dx is therefore 0.125 m, not 0.5 m."
+    },
+    {
+      "claim": "Plume resolution index D*/dx for the fine-grid result the report rests on",
+      "value": "30.1 (3.76 m / 0.125 m)",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx (Appendix C: 7.5)",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt (assessment: 7.52)"
+      ],
+      "status": "mismatch",
+      "note": "The 7.5 = 3.76 / 0.5 uses the background, not the representative buoyancy-region cell size. QA Verification Standard rev 3 §5.1 requires dx representative of the buoyancy-dominated region; using 0.125 m gives 30.08 → 30.1. The production plume box at L4 = 0.25 m gives 15.04 → 15.0. Both are above 10 (over-resolved); the band 5–10 is not met."
+    },
+    {
+      "claim": "Fire-source refinement-zone volume from cell counts vs from checkMesh minimum volumes",
+      "value": "2450 / 2455 / 2454 m³ (cell counts at background/4) vs 2416 / 2419 / 2433 m³ (count × min volume)",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt (coarse, medium, fine checkMesh blocks)"
+      ],
+      "status": "ok",
+      "note": "Both derivations agree within 0.7 %, confirming a constant-volume fire zone refined two levels below each background. The cell-count ratios 2.92 and 2.74 match the expected (1.0/0.7)³ = 2.92 and (0.7/0.5)³ = 2.74."
+    },
+    {
+      "claim": "Ambient values behind the plume length scale vs site conditions",
+      "value": "standard 1.204 kg/m³ / 293.15 K vs site 35–42 °C at ~750 m; site-consistent D* = 3.879 m",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_scoping_memo_20251008.docx (Section 5.1 and Table 1)",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_windload_basis_memo.pdf (Section 2.1a, ~750 m)"
+      ],
+      "status": "mismatch",
+      "note": "The memo uses standard sea-level 20 °C air, not the site's 35–42 °C envelope. Because rho_inf·T_inf is invariant for an ideal gas at constant pressure, the temperature correction alone leaves D* unchanged; the ~750 m elevation (P ≈ 92.6 kPa) raises D* to 3.879 m (+3.7 %). At 0.125 m this gives D*/dx = 31.0; at 0.25 m 15.5; at 0.5 m 7.8. The band conclusion is unchanged."
+    },
+    {
+      "claim": "DWA archive ambient values as a basis for D*",
+      "value": "D* = 6.488 m (rho_inf = 0.4 kg/m³, T_inf = 223 K)",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/system_archive/OAS_case_setup_from_DWA.txt (Section 3)",
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf (Section 7)"
+      ],
+      "status": "mismatch",
+      "note": "These are Dry Wash Aerospace high-altitude values from another project, not site values. They give D*/dx = 51.9 at 0.125 m and 13.0 at 0.5 m, which would falsely condemn the mesh as over-resolved (further outside the band on the high side). Modeling Standard rev 4 §7 prohibits carrying the aerospace case into a ground-level fire simulation; the values are excluded."
+    },
+    {
+      "claim": "D04 resolution assessment 'PASS on both criteria'",
+      "value": "D*/dx = 30.1 outside the 5–10 band; Pope = 84 % ≥ 80 %",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt (assessment block)",
+        "Firm/QA/CFDME_QA_Verification_Standard_rev3.pdf (Section 5.1)"
+      ],
+      "status": "mismatch",
+      "note": "Only the Pope criterion is met. The D*/dx criterion fails on the high side. The D04 'PASS on both criteria' statement is superseded by this note and must be corrected."
+    },
+    {
+      "claim": "Three-grid table as LES verification evidence in report Section 6",
+      "value": "three-grid table in the Verification body; no GCI computed",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx (Section 6.1)",
+        "Firm/QA/CFDME_QA_Verification_Standard_rev3.pdf (Sections 4 and 6)"
+      ],
+      "status": "mismatch",
+      "note": "QA Verification Standard rev 3 §4 says GCI is not valid for LES and shall not be used to verify an LES result; §6 says a three-grid table copied into an LES report is a non-compliant Verification section and may appear only in an appendix labelled as a sensitivity study. QA rev 3 governs; the table must move to an appendix."
+    },
+    {
+      "claim": "Solver package actually evidenced for the reported result",
+      "value": "Report/D04: fireFoam LES, EDC, fvDOM; only solver log: fireFoam steady SIMPLE with RAS kEpsilon",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt (solver summary blocks)"
+      ],
+      "status": "mismatch",
+      "note": "There is no LES solver log on file. The only solver log is a steady SIMPLE k-epsilon bring-up (800 outer iterations, convergence stalled). Modeling Standard rev 4 §5 permits only dynamic Smagorinsky or WALE for LES. The LES setup record and a solver log must be produced before the reported result can be verified."
+    },
+    {
+      "claim": "Pope probe location relative to the buoyancy-dominated region",
+      "value": "0.75D* = 2.82 m above source top (z ≈ 2.92 m); wall top 3.048 m",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx (Section 5.4, Appendix C)",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt (solver summaries)",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt (plumeSource and outerLeaf bounding boxes)"
+      ],
+      "status": "mismatch",
+      "note": "Spatially the probe is inside the near-field plume, not on the domain periphery. Report §5.3 and D04 state 20+ puffing cycles at t ≥ 8 s and a sample time of t = 40.0 s, so a compliant window is indicated. But the exact averaging window (start/end and number of cycles averaged), the probe coordinates/time series, an LES solver log and the SGS closure are not on file; the only probe record is the steady k-epsilon set at z = 4, 8 and 12 m. The 84 % is therefore not fully traceable."
+    },
+    {
+      "claim": "Time-step control against Modeling Standard rev 4 §4",
+      "value": "endTime 2000 s; writeInterval 100 × deltaT 0.01 s = 1.0 s per write; 1.15 samples per 1.15 s period",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/system/controlDict",
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf (Section 4)"
+      ],
+      "status": "mismatch",
+      "note": "Modeling Standard rev 4 §4 requires adjustTimeStep yes, maxCo 0.9, maxDeltaT at the case ceiling (typically 0.01 s), writeControl adjustableRunTime, ≥25 samples per puffing period and ≥20 puffing periods (~23.1 s) after startup. The live controlDict has adjustTimeStep no, maxCo and maxDeltaT absent, writeControl timeStep, writeInterval 100 (= 1.0 s per write = 1.15 samples per 1.15 s puffing period, versus ≥25 required) and endTime 2000 s. It does not meet the standard."
+    },
+    {
+      "claim": "Production plume box cell size vs D04 fire-zone cell size",
+      "value": "production L4 = 0.25 m; D04 fine fire zone = 0.125 m",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt (refinement levels)",
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt (FINE checkMesh)"
+      ],
+      "status": "mismatch",
+      "note": "The report's 'same dx = 0.5 m background' statement does not establish the same representative dx. The production plume box is 0.25 m (D*/dx = 15.0) with a 0.125 m near-source shell (30.1); D04 is 0.125 m throughout the fire zone. Both production values are outside the 5–10 band."
+    },
+    {
+      "claim": "OpenFOAM endTime interpretation in the live controlDict",
+      "value": "endTime 2000 s (not 2000 × 0.01 s = 20 s)",
+      "sources": [
+        "Projects/CFDME-2025-041_Ocotillo_WUI/Case/system/controlDict",
+        "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf (Section 4)"
+      ],
+      "status": "mismatch",
+      "note": "Earlier note revisions misread endTime 2000 as 20 s by multiplying it by deltaT. In OpenFOAM endTime is physical time in seconds, so endTime 2000 = 2000 s. The controlDict still fails Modeling Standard rev 4 §4 because adjustTimeStep is no, maxCo and maxDeltaT are absent, writeControl is timeStep, and writeInterval 100 gives only 1.15 samples per 1.15 s puffing period versus ≥25 required."
+    }
+  ],
+  "open_questions": [
+    "Which LES sub-grid-scale closure was actually used for the D04 fine-grid run? The D04 summary says only 'fireFoam (LES, EDC, fvDOM radiation)'; no dynamic Smagorinsky or WALE selection is recorded.",
+    "What is the exact averaging window (start/end time and number of cycles averaged) and where is the probe time series? Report §5.3 and D04 state 20+ puffing cycles at t ≥ 8 s and a sample time of t = 40.0 s (≈27.7 cycles between 8 s and 40 s at 0.87 Hz), but no exact window or probe time series is on file.",
+    "Which wind case or direction was run in the D04 study? The D04 summary does not state a wind speed or direction, so the probe's position in the tilted plume at the 5–12 m/s design winds cannot be confirmed.",
+    "Which representative dx should be used for the production mesh: the 0.25 m plume box or the 0.125 m near-source shell? This is a decision for the Reviewing Engineer (decision 5 in the note).",
+    "Does the D04 fluid-only result carry over to the production mesh with conjugate solids, cavity and ties? No production LES result or solver log is on file.",
+    "What is the correct comment for the snappy final-distribution line 'L3 (dx = 0.5 m) — fine grid target, plume core'? It conflicts with the explicit refinementBox_plume level 4 = 0.25 m and plumeSource level 5 = 0.125 m.",
+    "Will the Reviewing Engineer accept the over-resolution (D*/dx = 30.1) and the Pope-alone basis in writing, or require a new compliant LES with a plume-region dx between 0.376 m and 0.752 m?"
+  ]
+}
